@@ -1,0 +1,8 @@
+FROM pytorch/pytorch:2.9.1-cuda12.8-cudnn9-runtime
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir numpy==2.2.6 triton==3.5.1 sympy==1.14.0
+COPY experiments/ experiments/
+COPY results/ results/
+RUN gcc -O3 -fPIC -shared experiments/wide_reference.c -lm -o experiments/wide_reference.so
+CMD ["python", "experiments/local_shor_capacity.py"]

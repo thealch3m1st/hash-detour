@@ -1,0 +1,15 @@
+{
+  "work_bits": 2048,
+  "direct_cpu": {
+    "phase_bits": 4096,
+    "stages_completed": 24,
+    "live_states": 16777216,
+    "completed_shots": 0
+  },
+  "gpu_carrier": {
+    "phase_bits": 4096,
+    "stages_completed": 20,
+    "live_states": 1048576,
+    "completed_shots": 0
+  }
+}

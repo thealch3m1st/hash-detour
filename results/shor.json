@@ -1,0 +1,94 @@
+{
+  "dtype": "complex64 with FP64 probability reductions",
+  "cases": [
+    {
+      "n": 77,
+      "bits": 7,
+      "phase_bits": 14,
+      "shots": [
+        {
+          "base": 2,
+          "seed": 44701,
+          "y": 8738,
+          "recovery": [
+            30,
+            7,
+            11
+          ],
+          "peak_gpu_bytes": 3072,
+          "max_norm_error": 1.3213122085353746E-7,
+          "seconds": 0.4402705269967555
+        }
+      ]
+    },
+    {
+      "n": 4002539,
+      "bits": 22,
+      "phase_bits": 44,
+      "shots": [
+        {
+          "base": 762522,
+          "seed": 44701,
+          "y": 13425373900434,
+          "recovery": null,
+          "peak_gpu_bytes": 64166912,
+          "max_norm_error": 1.3648941676880355E-7,
+          "seconds": 0.11393548699561507
+        },
+        {
+          "base": 2731487,
+          "seed": 44702,
+          "y": 736206507129,
+          "recovery": [
+            666380,
+            1399,
+            2861
+          ],
+          "peak_gpu_bytes": 64166912,
+          "max_norm_error": 1.3632355488901737E-7,
+          "seconds": 0.026897388997895177
+        }
+      ]
+    },
+    {
+      "n": 95029019,
+      "bits": 27,
+      "phase_bits": 54,
+      "shots": [
+        {
+          "base": 22862481,
+          "seed": 44701,
+          "y": 13906956470480530,
+          "recovery": [
+            7917430,
+            8039,
+            11821
+          ],
+          "peak_gpu_bytes": 1525505024,
+          "max_norm_error": 1.5180362900046873E-7,
+          "seconds": 1.4310606629951508
+        }
+      ]
+    },
+    {
+      "n": 966516631,
+      "bits": 30,
+      "phase_bits": 60,
+      "shots": [
+        {
+          "base": 727331839,
+          "seed": 44701,
+          "y": 626323992417169042,
+          "recovery": [
+            48322700,
+            27551,
+            35081
+          ],
+          "peak_gpu_bytes": 15494615552,
+          "max_norm_error": 1.1920928599806757E-7,
+          "seconds": 16.291121811002085
+        }
+      ]
+    }
+  ]
+}
