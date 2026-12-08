@@ -1,0 +1,259 @@
+{
+  "seed": 19373,
+  "workloads": {
+    "walk": {
+      "rows": [
+        {
+          "writes": 1,
+          "feasible": 8156,
+          "streams": 8192,
+          "avg_bits_when_feasible": 7.5550514958312895,
+          "bits_per_write_when_feasible": 7.5550514958312895,
+          "bits_per_requested_write_including_failures": 7.5218505859375,
+          "decodable_positive_width": 8064,
+          "roundtrips": 256,
+          "verified_side_bits": 1903
+        },
+        {
+          "writes": 2,
+          "feasible": 8148,
+          "streams": 8192,
+          "avg_bits_when_feasible": 16.03240058910162,
+          "bits_per_write_when_feasible": 8.01620029455081,
+          "bits_per_requested_write_including_failures": 7.97314453125,
+          "decodable_positive_width": 8127,
+          "roundtrips": 256,
+          "verified_side_bits": 4097
+        },
+        {
+          "writes": 4,
+          "feasible": 8122,
+          "streams": 8192,
+          "avg_bits_when_feasible": 32.3018960847082,
+          "bits_per_write_when_feasible": 8.07547402117705,
+          "bits_per_requested_write_including_failures": 8.0064697265625,
+          "decodable_positive_width": 8114,
+          "roundtrips": 256,
+          "verified_side_bits": 8329
+        },
+        {
+          "writes": 8,
+          "feasible": 8091,
+          "streams": 8192,
+          "avg_bits_when_feasible": 65.52342108515634,
+          "bits_per_write_when_feasible": 8.190427635644543,
+          "bits_per_requested_write_including_failures": 8.089447021484375,
+          "decodable_positive_width": 8089,
+          "roundtrips": 256,
+          "verified_side_bits": 16701
+        },
+        {
+          "writes": 16,
+          "feasible": 8049,
+          "streams": 8192,
+          "avg_bits_when_feasible": 131.5278916635607,
+          "bits_per_write_when_feasible": 8.220493228972543,
+          "bits_per_requested_write_including_failures": 8.076995849609375,
+          "decodable_positive_width": 8049,
+          "roundtrips": 256,
+          "verified_side_bits": 33469
+        },
+        {
+          "writes": 32,
+          "feasible": 7992,
+          "streams": 8192,
+          "avg_bits_when_feasible": 263.89877377377377,
+          "bits_per_write_when_feasible": 8.24683668043043,
+          "bits_per_requested_write_including_failures": 8.04549789428711,
+          "decodable_positive_width": 7992,
+          "roundtrips": 256,
+          "verified_side_bits": 67542
+        },
+        {
+          "writes": 64,
+          "feasible": 7917,
+          "streams": 8192,
+          "avg_bits_when_feasible": 528.915877226222,
+          "bits_per_write_when_feasible": 8.26431058165972,
+          "bits_per_requested_write_including_failures": 7.986883163452148,
+          "decodable_positive_width": 7917,
+          "roundtrips": 256,
+          "verified_side_bits": 135485
+        },
+        {
+          "writes": 128,
+          "feasible": 7809,
+          "streams": 8192,
+          "avg_bits_when_feasible": 1059.248047125112,
+          "bits_per_write_when_feasible": 8.275375368164937,
+          "bits_per_requested_write_including_failures": 7.888477325439453,
+          "decodable_positive_width": 7809,
+          "roundtrips": 256,
+          "verified_side_bits": 270975
+        }
+      ],
+      "example": {
+        "stream": 0,
+        "writes": 8,
+        "capacity": 69,
+        "words_hex": [
+          "17c16d4b",
+          "0e716d47",
+          "7a116d4b",
+          "b8a16d4d",
+          "da116d4e",
+          "37116d4d",
+          "2e616d4b",
+          "a3316d4d",
+          "62e16d4e"
+        ],
+        "decoded_side": "SPICY",
+        "decoded_primary": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    "crc": {
+      "rows": [
+        {
+          "writes": 1,
+          "feasible": 5727,
+          "streams": 8192,
+          "avg_bits_when_feasible": 1.9523310633839706,
+          "bits_per_write_when_feasible": 1.9523310633839706,
+          "bits_per_requested_write_including_failures": 1.3648681640625,
+          "decodable_positive_width": 2852,
+          "roundtrips": 256,
+          "verified_side_bits": 484
+        },
+        {
+          "writes": 2,
+          "feasible": 4385,
+          "streams": 8192,
+          "avg_bits_when_feasible": 3.8823261117445838,
+          "bits_per_write_when_feasible": 1.9411630558722919,
+          "bits_per_requested_write_including_failures": 1.0390625,
+          "decodable_positive_width": 3127,
+          "roundtrips": 256,
+          "verified_side_bits": 1083
+        },
+        {
+          "writes": 4,
+          "feasible": 2772,
+          "streams": 8192,
+          "avg_bits_when_feasible": 7.603174603174603,
+          "bits_per_write_when_feasible": 1.9007936507936507,
+          "bits_per_requested_write_including_failures": 0.6431884765625,
+          "decodable_positive_width": 2442,
+          "roundtrips": 256,
+          "verified_side_bits": 1892
+        },
+        {
+          "writes": 8,
+          "feasible": 1164,
+          "streams": 8192,
+          "avg_bits_when_feasible": 14.987972508591065,
+          "bits_per_write_when_feasible": 1.8734965635738832,
+          "bits_per_requested_write_including_failures": 0.266204833984375,
+          "decodable_positive_width": 1148,
+          "roundtrips": 256,
+          "verified_side_bits": 3903
+        },
+        {
+          "writes": 16,
+          "feasible": 207,
+          "streams": 8192,
+          "avg_bits_when_feasible": 30.14975845410628,
+          "bits_per_write_when_feasible": 1.8843599033816425,
+          "bits_per_requested_write_including_failures": 0.04761505126953125,
+          "decodable_positive_width": 207,
+          "roundtrips": 207,
+          "verified_side_bits": 6241
+        },
+        {
+          "writes": 32,
+          "feasible": 9,
+          "streams": 8192,
+          "avg_bits_when_feasible": 54.333333333333336,
+          "bits_per_write_when_feasible": 1.6979166666666667,
+          "bits_per_requested_write_including_failures": 0.001865386962890625,
+          "decodable_positive_width": 9,
+          "roundtrips": 9,
+          "verified_side_bits": 489
+        },
+        {
+          "writes": 64,
+          "feasible": 0,
+          "streams": 8192,
+          "avg_bits_when_feasible": null,
+          "bits_per_write_when_feasible": null,
+          "bits_per_requested_write_including_failures": 0.0,
+          "decodable_positive_width": 0,
+          "roundtrips": 0,
+          "verified_side_bits": 0
+        },
+        {
+          "writes": 128,
+          "feasible": 0,
+          "streams": 8192,
+          "avg_bits_when_feasible": null,
+          "bits_per_write_when_feasible": null,
+          "bits_per_requested_write_including_failures": 0.0,
+          "decodable_positive_width": 0,
+          "roundtrips": 0,
+          "verified_side_bits": 0
+        }
+      ],
+      "example": {
+        "stream": 235,
+        "writes": 16,
+        "capacity": 54,
+        "words_hex": [
+          "aaa5b8ca",
+          "2ab1b876",
+          "3a31ae5c",
+          "2ab99c1d",
+          "2ab11f3a",
+          "68b71372",
+          "68b729b8",
+          "68b6b38c",
+          "e8af130e",
+          "b8a3d10f",
+          "b8a55a17",
+          "b4a562c7",
+          "b4a5f40d",
+          "a4e4fc94",
+          "a4dadcc4",
+          "a4d65f0c",
+          "d4575d05"
+        ],
+        "decoded_side": "SPICY",
+        "decoded_primary": [
+          69,
+          118,
+          229,
+          39,
+          13,
+          96,
+          100,
+          3,
+          95,
+          218,
+          207,
+          13,
+          126,
+          118,
+          67,
+          245
+        ]
+      }
+    }
+  }
+}

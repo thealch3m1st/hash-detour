@@ -1,0 +1,107 @@
+{
+  "metrics": {
+    "qubits": 1024,
+    "streams": 8192,
+    "writes_requested": 128,
+    "parent_gate_seed": 41024,
+    "methods": [
+      {
+        "lookahead": 10,
+        "verified_full_rank_writes": 1001742,
+        "side_bits_by_limb": [
+          6984805,
+          7014185
+        ],
+        "mean_writes": 122.282958984375,
+        "full_128": 7511,
+        "side_bits_per_rank_write": 13.97464616637817
+      },
+      {
+        "lookahead": 11,
+        "verified_full_rank_writes": 1001742,
+        "side_bits_by_limb": [
+          6984841,
+          7014185
+        ],
+        "mean_writes": 122.282958984375,
+        "full_128": 7511,
+        "side_bits_per_rank_write": 13.974682103775223
+      },
+      {
+        "lookahead": 12,
+        "verified_full_rank_writes": 1001742,
+        "side_bits_by_limb": [
+          6984856,
+          7014185
+        ],
+        "mean_writes": 122.282958984375,
+        "full_128": 7511,
+        "side_bits_per_rank_write": 13.974697077690664
+      }
+    ]
+  },
+  "cpu_threads": 4,
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "timings": [
+    {
+      "device": "cpu",
+      "lookahead": 10,
+      "seconds": [
+        0.21716264399583451,
+        0.2216120469965972,
+        0.21605682600056753
+      ],
+      "median_seconds": 0.21716264399583451
+    },
+    {
+      "device": "cpu",
+      "lookahead": 11,
+      "seconds": [
+        0.23338663500908297,
+        0.22921717500139493,
+        0.23903581999184098
+      ],
+      "median_seconds": 0.23338663500908297
+    },
+    {
+      "device": "cpu",
+      "lookahead": 12,
+      "seconds": [
+        0.24360582399822306,
+        0.2585956810071366,
+        0.2631031459895894
+      ],
+      "median_seconds": 0.2585956810071366
+    },
+    {
+      "device": "cuda",
+      "lookahead": 10,
+      "seconds": [
+        0.016979551000986248,
+        0.0168199770123465,
+        0.01691956700233277
+      ],
+      "median_seconds": 0.01691956700233277
+    },
+    {
+      "device": "cuda",
+      "lookahead": 11,
+      "seconds": [
+        0.016995359997963533,
+        0.017039625003235415,
+        0.017102401005104184
+      ],
+      "median_seconds": 0.017039625003235415
+    },
+    {
+      "device": "cuda",
+      "lookahead": 12,
+      "seconds": [
+        0.01715439499821514,
+        0.017054267998901196,
+        0.017030717004672624
+      ],
+      "median_seconds": 0.017054267998901196
+    }
+  ]
+}

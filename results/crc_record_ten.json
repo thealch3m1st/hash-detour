@@ -1,0 +1,361 @@
+{
+  "seed_start": 920000,
+  "batches": 4096,
+  "streams_per_batch": 65536,
+  "target": 82,
+  "records": [
+    {
+      "stream": 0,
+      "replays": [
+        {
+          "lookahead": 8,
+          "length": 93,
+          "first_loss_of_depth": null,
+          "side_bits": 180
+        },
+        {
+          "lookahead": 9,
+          "length": 93,
+          "first_loss_of_depth": null,
+          "side_bits": 180
+        },
+        {
+          "lookahead": 10,
+          "length": 93,
+          "first_loss_of_depth": null,
+          "side_bits": 180
+        }
+      ],
+      "decisions": [],
+      "stop": {
+        "stream": 0,
+        "writes": 93,
+        "side_bits": 180,
+        "accepted_tail": [
+          {
+            "write": 90,
+            "byte": "ea",
+            "low": "89d4b",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 91,
+            "byte": "dd",
+            "low": "17963",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 92,
+            "byte": "75",
+            "low": "22e6b",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 93,
+            "byte": "4c",
+            "low": "38b69",
+            "low_flips": 6,
+            "side_bits": 5
+          }
+        ],
+        "stopped_at": {
+          "write": 94,
+          "byte": "9b",
+          "crc_before": "93bd",
+          "crc_after": "3c08",
+          "chosen_low": "38b69",
+          "targets": [
+            "1b535",
+            "6fc22",
+            "c6c33"
+          ],
+          "distances_from_chosen": [
+            10,
+            12,
+            14
+          ],
+          "reachable_distances": {
+            "38b69": [
+              10,
+              12,
+              14
+            ]
+          }
+        },
+        "exact_longest_from_start": 93
+      },
+      "batch_seed": 920393,
+      "screen_index": 58980,
+      "initial_word": 1722127659,
+      "crc_bytes_hex": "3382f9717c1d223ba3a8628d75d63c1c90a0d0c2ddd1804126197cb9060dd6a095d7eb92961bdc072bf52e5cfc6fc4c93d4db5764a09839c8d51b6eb460db7b1d92b07d2162eec4614cd40fa16c2ab7846b76b650452be4340eadd754c9b6641301af37ea3cba4d16a9287a989026fe3a982205883afd793bba85148b35a9066"
+    },
+    {
+      "stream": 0,
+      "replays": [
+        {
+          "lookahead": 8,
+          "length": 84,
+          "first_loss_of_depth": null,
+          "side_bits": 121
+        },
+        {
+          "lookahead": 9,
+          "length": 84,
+          "first_loss_of_depth": null,
+          "side_bits": 121
+        },
+        {
+          "lookahead": 10,
+          "length": 84,
+          "first_loss_of_depth": null,
+          "side_bits": 121
+        }
+      ],
+      "decisions": [],
+      "stop": {
+        "stream": 0,
+        "writes": 84,
+        "side_bits": 121,
+        "accepted_tail": [
+          {
+            "write": 81,
+            "byte": "30",
+            "low": "5565c",
+            "low_flips": 6,
+            "side_bits": 5
+          },
+          {
+            "write": 82,
+            "byte": "5a",
+            "low": "42f55",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 83,
+            "byte": "c1",
+            "low": "5b171",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 84,
+            "byte": "42",
+            "low": "7ad90",
+            "low_flips": 8,
+            "side_bits": 0
+          }
+        ],
+        "stopped_at": {
+          "write": 85,
+          "byte": "02",
+          "crc_before": "5ef2",
+          "crc_after": "6979",
+          "chosen_low": "7ad90",
+          "targets": [
+            "2b857",
+            "80ef5",
+            "d4cca"
+          ],
+          "distances_from_chosen": [
+            10,
+            12,
+            10
+          ],
+          "reachable_distances": {
+            "7ad90": [
+              10,
+              12,
+              10
+            ]
+          }
+        },
+        "exact_longest_from_start": 84
+      },
+      "batch_seed": 921696,
+      "screen_index": 15216,
+      "initial_word": 2063821155,
+      "crc_bytes_hex": "976bf35fb7f01e9a7c5aa1a4a7841c281c3c44311a71ad5da51c6c64740ca9b2bf49d16782e97505cfe6115bb615e6f8e92ff26cf23570c79ef28edcd05c2820884335a1bce68e6b171db67276734a66305ac14202ce30fcfde0e6d39cac0d09dd931b3ae118842a6694495d26cc43f0904b8c01302a26d371d16191d4a72952"
+    },
+    {
+      "stream": 0,
+      "replays": [
+        {
+          "lookahead": 8,
+          "length": 82,
+          "first_loss_of_depth": null,
+          "side_bits": 161
+        },
+        {
+          "lookahead": 9,
+          "length": 82,
+          "first_loss_of_depth": null,
+          "side_bits": 161
+        },
+        {
+          "lookahead": 10,
+          "length": 82,
+          "first_loss_of_depth": null,
+          "side_bits": 161
+        }
+      ],
+      "decisions": [],
+      "stop": {
+        "stream": 0,
+        "writes": 82,
+        "side_bits": 161,
+        "accepted_tail": [
+          {
+            "write": 79,
+            "byte": "51",
+            "low": "5b271",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 80,
+            "byte": "6a",
+            "low": "1bb34",
+            "low_flips": 6,
+            "side_bits": 5
+          },
+          {
+            "write": 81,
+            "byte": "42",
+            "low": "0db8e",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 82,
+            "byte": "71",
+            "low": "85ace",
+            "low_flips": 4,
+            "side_bits": 7
+          }
+        ],
+        "stopped_at": {
+          "write": 83,
+          "byte": "0b",
+          "crc_before": "7460",
+          "crc_after": "ef78",
+          "chosen_low": "85ace",
+          "targets": [
+            "57817",
+            "ac553"
+          ],
+          "distances_from_chosen": [
+            10,
+            12
+          ],
+          "reachable_distances": {
+            "85ace": [
+              10,
+              12
+            ],
+            "d899a": [
+              10,
+              10
+            ]
+          }
+        },
+        "exact_longest_from_start": 82
+      },
+      "batch_seed": 922543,
+      "screen_index": 43518,
+      "initial_word": 1832985085,
+      "crc_bytes_hex": "1eac514607bbf988e913bcf938bdbe896ff220d52ba26c6cb583cb15d7bb92194cb034c9a56aa05153613f17facb1bd51a5a55485a8469e0955bce2e4f1ac9843cebc591ec1fccc0d9a163646d0f516a42710b598fec60b26b83eeef475527848f5dc920dde1b9257e45555f9ef303120300d4876042d38e6e5281d23726396c"
+    },
+    {
+      "stream": 0,
+      "replays": [
+        {
+          "lookahead": 8,
+          "length": 86,
+          "first_loss_of_depth": null,
+          "side_bits": 160
+        },
+        {
+          "lookahead": 9,
+          "length": 86,
+          "first_loss_of_depth": null,
+          "side_bits": 160
+        },
+        {
+          "lookahead": 10,
+          "length": 86,
+          "first_loss_of_depth": null,
+          "side_bits": 160
+        }
+      ],
+      "decisions": [],
+      "stop": {
+        "stream": 0,
+        "writes": 86,
+        "side_bits": 160,
+        "accepted_tail": [
+          {
+            "write": 83,
+            "byte": "9a",
+            "low": "743b2",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 84,
+            "byte": "96",
+            "low": "261f6",
+            "low_flips": 6,
+            "side_bits": 5
+          },
+          {
+            "write": 85,
+            "byte": "92",
+            "low": "e1197",
+            "low_flips": 8,
+            "side_bits": 0
+          },
+          {
+            "write": 86,
+            "byte": "46",
+            "low": "6b523",
+            "low_flips": 8,
+            "side_bits": 0
+          }
+        ],
+        "stopped_at": {
+          "write": 87,
+          "byte": "e8",
+          "crc_before": "2ea3",
+          "crc_after": "1a8a",
+          "chosen_low": "6b523",
+          "targets": [
+            "0eb72",
+            "6583e",
+            "ba271"
+          ],
+          "distances_from_chosen": [
+            10,
+            10,
+            10
+          ],
+          "reachable_distances": {
+            "6b523": [
+              10,
+              10,
+              10
+            ]
+          }
+        },
+        "exact_longest_from_start": 86
+      },
+      "batch_seed": 923716,
+      "screen_index": 21773,
+      "initial_word": 3007555011,
+      "crc_bytes_hex": "1d8e6cf0de4ca87c33a248dc94bbf66923d7253922137366f2c0a5debf486e6d8bfd6df6ab97844f967a7661f2ad8d43a543edca1045359c383ccd3bc5c494f5db9fb08349d5da341c26f0aad1578fb5e2c69a969246e8861fe6d848393039d21c0782fa6c615ce296354cf8f7775d24123160f2725fdb8d50197c52599f7ce9"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "results": [
+    {
+      "qubits": 16,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": 0.09382866509241064,
+          "seconds": 0.0027808809973066673,
+          "peak_mib": 35.1328125,
+          "dense_readout_error": 1.3877787807814457E-16
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": -0.04589789246672485,
+          "seconds": 0.0005915369983995333,
+          "peak_mib": 35.3515625,
+          "dense_readout_error": 1.3877787807814457E-17
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": -0.022608409203853083,
+          "seconds": 0.0005808589921798557,
+          "peak_mib": 34.8125,
+          "dense_readout_error": 9.020562075079397E-17
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": -0.009824890120791463,
+          "seconds": 0.0005156480037840083,
+          "peak_mib": 35.41015625,
+          "dense_readout_error": 1.457167719820518E-16
+        }
+      }
+    },
+    {
+      "qubits": 16,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": 0.030140663610835238,
+          "seconds": 0.02326465399528388,
+          "peak_mib": 35.91015625,
+          "dense_readout_error": 3.122502256758253E-17
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": -0.09361238919065483,
+          "seconds": 0.014157251993310638,
+          "peak_mib": 36.03125,
+          "dense_readout_error": 1.3877787807814457E-17
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": 0.012039402733228281,
+          "seconds": 0.014067652999074198,
+          "peak_mib": 35.95703125,
+          "dense_readout_error": 1.9081958235744878E-17
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": 0.02850910004435368,
+          "seconds": 0.013872765004634857,
+          "peak_mib": 35.640625,
+          "dense_readout_error": 4.5102810375396984E-17
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": 0.16433489517419667,
+          "seconds": 0.04315302699978929,
+          "peak_mib": 40.953125
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": 0.13472406145565818,
+          "seconds": 0.04150817100889981,
+          "peak_mib": 40.90625
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": -0.1633594967193675,
+          "seconds": 0.04331899400858674,
+          "peak_mib": 40.91015625
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": -0.013924905379970626,
+          "seconds": 0.041506805006065406,
+          "peak_mib": 40.46484375
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": 0.03445269578244276,
+          "seconds": 0.05724514598841779,
+          "peak_mib": 41.6171875
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": -0.05259608838624638,
+          "seconds": 0.0570993519941112,
+          "peak_mib": 41.640625
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": 0.08141276556405197,
+          "seconds": 0.05726929700176697,
+          "peak_mib": 41.92578125
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": -0.000638723708413218,
+          "seconds": 0.06062162200396415,
+          "peak_mib": 41.94921875
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": -0.03500546009648836,
+          "seconds": 0.09941836798680015,
+          "peak_mib": 47.31640625
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": -0.0884343639859997,
+          "seconds": 0.10308836700278334,
+          "peak_mib": 48.0
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": 0.1008511767997975,
+          "seconds": 0.10272453998913988,
+          "peak_mib": 47.8359375
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": -0.10337694674510378,
+          "seconds": 0.10473413800355047,
+          "peak_mib": 47.5234375
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "endpoint_x": 0.09281970071109287,
+          "seconds": 0.11375839600805193,
+          "peak_mib": 48.04296875
+        },
+        "812": {
+          "status": "ok",
+          "endpoint_x": -0.009164713621885126,
+          "seconds": 0.11399536400858779,
+          "peak_mib": 48.48046875
+        },
+        "918": {
+          "status": "ok",
+          "endpoint_x": 0.009933179403844116,
+          "seconds": 0.11296456899435725,
+          "peak_mib": 48.30859375
+        },
+        "1037": {
+          "status": "ok",
+          "endpoint_x": 0.07854658506357005,
+          "seconds": 0.11920891600311734,
+          "peak_mib": 48.52734375
+        }
+      }
+    }
+  ],
+  "output": "Pauli X on the last right endpoint only"
+}

@@ -1,0 +1,53 @@
+{
+  "physical_qubits": 30,
+  "packed_qubits": 20,
+  "dense_bytes": 8589934592,
+  "packed_bytes": 8388608,
+  "training_examples": 180,
+  "heldout_gate_pairs": 120,
+  "basis": [
+    536871936,
+    268435458,
+    176226304,
+    68681736,
+    41947253,
+    16778620,
+    8404992,
+    5771273,
+    2232321,
+    557161,
+    262148,
+    133120,
+    73728,
+    32789,
+    4117,
+    596,
+    284,
+    130,
+    116,
+    20
+  ],
+  "training_seed": 71231,
+  "test_seed": 98320,
+  "compile_seconds": 0.00047719500435050577,
+  "parity_break_rejected": true,
+  "unconstrained_single_qubit_flip_rank": 30,
+  "checked_amplitudes": 1048576,
+  "total_mass": 1.0000002107864234,
+  "reachable_mass": 1.0000002107864234,
+  "max_component_error": 1.9208528101444244e-09,
+  "relative_error": 5.434536660686717e-07,
+  "dense_seconds": [
+    3.1547830719937338,
+    3.156008913007099,
+    3.1563610390003305
+  ],
+  "packed_seconds": [
+    0.0012382069980958477,
+    0.001227000990184024,
+    0.0012302100076340139
+  ],
+  "dense_median": 3.156008913007099,
+  "packed_median": 0.0012302100076340139,
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU"
+}

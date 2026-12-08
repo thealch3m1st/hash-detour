@@ -1,0 +1,838 @@
+[
+  {
+    "job": [
+      16,
+      4,
+      1,
+      "scan",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.03145949500321876,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.006320521992165595,
+          "state_bytes": 74240,
+          "max_bond": 16,
+          "peak_mib": 35.640625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 4,
+          "window": 0,
+          "seconds": 0.00743991500348784,
+          "state_bytes": 107008,
+          "max_bond": 32,
+          "peak_mib": 36.203125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 1,
+          "seconds": 0.010984951994032599,
+          "state_bytes": 156160,
+          "max_bond": 32,
+          "peak_mib": 36.63671875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 12,
+          "window": 2,
+          "seconds": 0.015099002994247712,
+          "state_bytes": 441600,
+          "max_bond": 60,
+          "peak_mib": 37.6796875,
+          "fidelity_floor": 0.9999854921883083
+        },
+        {
+          "bridge": 16,
+          "window": 3,
+          "seconds": 0.021863899994059466,
+          "state_bytes": 452992,
+          "max_bond": 62,
+          "peak_mib": 39.51171875,
+          "fidelity_floor": 0.999968295773966
+        },
+        {
+          "bridge": 20,
+          "window": 4,
+          "seconds": 0.028633572001126595,
+          "state_bytes": 862080,
+          "max_bond": 97,
+          "peak_mib": 39.515625,
+          "fidelity_floor": 0.9999105958991464
+        }
+      ],
+      "state_bytes": 862080,
+      "max_bond": 97,
+      "peak_mib": 39.515625,
+      "fidelity_floor": 0.9999105958991464,
+      "retired_left_z_final_right_x": -8.951173136040325E-16,
+      "splits": 47,
+      "dense_fidelity": 0.9999822540315277,
+      "dense_correlation_error": 9.302454639925628E-16,
+      "wall_s": 0.13314267600071616
+    }
+  },
+  {
+    "job": [
+      16,
+      4,
+      1,
+      "scan",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.034212133003165945,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.006101386999944225,
+          "state_bytes": 74240,
+          "max_bond": 16,
+          "peak_mib": 35.44140625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 4,
+          "window": 0,
+          "seconds": 0.007187356008216739,
+          "state_bytes": 107008,
+          "max_bond": 32,
+          "peak_mib": 36.00390625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 1,
+          "seconds": 0.010700635000830516,
+          "state_bytes": 156160,
+          "max_bond": 32,
+          "peak_mib": 36.66015625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 12,
+          "window": 2,
+          "seconds": 0.014858260998153128,
+          "state_bytes": 478912,
+          "max_bond": 63,
+          "peak_mib": 37.515625,
+          "fidelity_floor": 0.9999871583796778
+        },
+        {
+          "bridge": 16,
+          "window": 3,
+          "seconds": 0.022703706999891438,
+          "state_bytes": 484864,
+          "max_bond": 64,
+          "peak_mib": 39.765625,
+          "fidelity_floor": 0.9999871583796778
+        },
+        {
+          "bridge": 20,
+          "window": 4,
+          "seconds": 0.030793892001383938,
+          "state_bytes": 1000704,
+          "max_bond": 109,
+          "peak_mib": 40.5546875,
+          "fidelity_floor": 0.9999441508514592
+        }
+      ],
+      "state_bytes": 1000704,
+      "max_bond": 109,
+      "peak_mib": 40.5546875,
+      "fidelity_floor": 0.9999441508514592,
+      "retired_left_z_final_right_x": 9.367506770274758E-16,
+      "splits": 47,
+      "dense_fidelity": 0.999985944458503,
+      "dense_correlation_error": 9.835882108788496E-16,
+      "wall_s": 0.13908215399715118
+    }
+  },
+  {
+    "job": [
+      18,
+      8,
+      1,
+      "shuffle",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.42136109501007013,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.00664169700758066,
+          "state_bytes": 90624,
+          "max_bond": 16,
+          "peak_mib": 35.81640625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.05415521400573198,
+          "state_bytes": 1555072,
+          "max_bond": 143,
+          "peak_mib": 45.6015625,
+          "fidelity_floor": 0.9999564271937753
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.3820009400078561,
+          "state_bytes": 5580800,
+          "max_bond": 252,
+          "peak_mib": 73.890625,
+          "fidelity_floor": 0.9997736557223471
+        }
+      ],
+      "state_bytes": 5580800,
+      "max_bond": 252,
+      "peak_mib": 73.890625,
+      "fidelity_floor": 0.9997736557223471,
+      "retired_left_z_final_right_x": 1.0733601507606494E-16,
+      "splits": 69,
+      "dense_fidelity": 0.9999816880578288,
+      "dense_correlation_error": 1.1861171766991419E-16,
+      "wall_s": 0.6715236269956222
+    }
+  },
+  {
+    "job": [
+      18,
+      8,
+      1,
+      "shuffle",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.968857162995846,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.006543060997501016,
+          "state_bytes": 90624,
+          "max_bond": 16,
+          "peak_mib": 35.87109375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.10054309299448505,
+          "state_bytes": 2993024,
+          "max_bond": 202,
+          "peak_mib": 53.69140625,
+          "fidelity_floor": 0.999906902678148
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.9387761190009769,
+          "state_bytes": 4787264,
+          "max_bond": 217,
+          "peak_mib": 96.421875,
+          "fidelity_floor": 0.999632926352243
+        }
+      ],
+      "state_bytes": 4787264,
+      "max_bond": 217,
+      "peak_mib": 96.421875,
+      "fidelity_floor": 0.999632926352243,
+      "retired_left_z_final_right_x": -3.37403716077489E-16,
+      "splits": 72,
+      "dense_fidelity": 0.9999778237736485,
+      "dense_correlation_error": 3.616898447411643E-16,
+      "wall_s": 1.2116622339963214
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "scan",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 2.7126267819985515,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.009805709007196128,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.84375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.014704707995406352,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 37.1015625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.02799303700157907,
+          "state_bytes": 500224,
+          "max_bond": 32,
+          "peak_mib": 38.82421875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 24,
+          "window": 2,
+          "seconds": 0.05067053700622637,
+          "state_bytes": 1630720,
+          "max_bond": 64,
+          "peak_mib": 41.2734375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 32,
+          "window": 3,
+          "seconds": 0.1217310770007316,
+          "state_bytes": 1679872,
+          "max_bond": 64,
+          "peak_mib": 47.0859375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 40,
+          "window": 4,
+          "seconds": 0.23854066600324586,
+          "state_bytes": 5743104,
+          "max_bond": 128,
+          "peak_mib": 54.34375,
+          "fidelity_floor": 0.999998734216891
+        },
+        {
+          "bridge": 48,
+          "window": 5,
+          "seconds": 0.5222821409988683,
+          "state_bytes": 5829120,
+          "max_bond": 128,
+          "peak_mib": 77.65625,
+          "fidelity_floor": 0.999998734216891
+        },
+        {
+          "bridge": 56,
+          "window": 6,
+          "seconds": 0.9328680009930395,
+          "state_bytes": 15097792,
+          "max_bond": 251,
+          "peak_mib": 101.01171875,
+          "fidelity_floor": 0.9999799639893482
+        },
+        {
+          "bridge": 64,
+          "window": 7,
+          "seconds": 1.421331416000612,
+          "state_bytes": 15686912,
+          "max_bond": 251,
+          "peak_mib": 112.26953125,
+          "fidelity_floor": 0.9999660627517147
+        },
+        {
+          "bridge": 72,
+          "window": 8,
+          "seconds": 2.00870887900237,
+          "state_bytes": 27165056,
+          "max_bond": 389,
+          "peak_mib": 135.29296875,
+          "fidelity_floor": 0.9999155683253662
+        },
+        {
+          "bridge": 80,
+          "window": 9,
+          "seconds": 2.4917326389986556,
+          "state_bytes": 27729920,
+          "max_bond": 389,
+          "peak_mib": 135.29296875,
+          "fidelity_floor": 0.999892666293657
+        }
+      ],
+      "state_bytes": 27729920,
+      "max_bond": 389,
+      "peak_mib": 135.29296875,
+      "fidelity_floor": 0.999892666293657,
+      "retired_left_z_final_right_x": 1.9255430583342559E-16,
+      "splits": 143,
+      "wall_s": 2.7713635050022276
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "scan",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 2.6697974220005563,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008608579999417998,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.55859375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.013398215000052005,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 36.8203125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.02680882300774101,
+          "state_bytes": 500224,
+          "max_bond": 32,
+          "peak_mib": 38.5078125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 24,
+          "window": 2,
+          "seconds": 0.049948716012295336,
+          "state_bytes": 1620480,
+          "max_bond": 64,
+          "peak_mib": 41.09375,
+          "fidelity_floor": 0.9999996942514499
+        },
+        {
+          "bridge": 32,
+          "window": 3,
+          "seconds": 0.11890248500276357,
+          "state_bytes": 1669632,
+          "max_bond": 64,
+          "peak_mib": 46.34375,
+          "fidelity_floor": 0.9999996942514499
+        },
+        {
+          "bridge": 40,
+          "window": 4,
+          "seconds": 0.23035598000569735,
+          "state_bytes": 5479488,
+          "max_bond": 126,
+          "peak_mib": 54.5390625,
+          "fidelity_floor": 0.9999872655648893
+        },
+        {
+          "bridge": 48,
+          "window": 5,
+          "seconds": 0.49012195800605696,
+          "state_bytes": 5597440,
+          "max_bond": 127,
+          "peak_mib": 77.7890625,
+          "fidelity_floor": 0.9999727662571196
+        },
+        {
+          "bridge": 56,
+          "window": 6,
+          "seconds": 0.8658453250100138,
+          "state_bytes": 14262912,
+          "max_bond": 238,
+          "peak_mib": 103.859375,
+          "fidelity_floor": 0.999928752595641
+        },
+        {
+          "bridge": 64,
+          "window": 7,
+          "seconds": 1.3644476780027617,
+          "state_bytes": 14782080,
+          "max_bond": 247,
+          "peak_mib": 110.62890625,
+          "fidelity_floor": 0.9999172662437638
+        },
+        {
+          "bridge": 72,
+          "window": 8,
+          "seconds": 1.9666488250077236,
+          "state_bytes": 26625664,
+          "max_bond": 398,
+          "peak_mib": 132.65625,
+          "fidelity_floor": 0.9998507569443663
+        },
+        {
+          "bridge": 80,
+          "window": 9,
+          "seconds": 2.456042575009633,
+          "state_bytes": 27127360,
+          "max_bond": 398,
+          "peak_mib": 132.65625,
+          "fidelity_floor": 0.9998344121458752
+        }
+      ],
+      "state_bytes": 27127360,
+      "max_bond": 398,
+      "peak_mib": 132.65625,
+      "fidelity_floor": 0.9998344121458752,
+      "retired_left_z_final_right_x": 1.214306433183765E-16,
+      "splits": 143,
+      "wall_s": 2.7263515740050934
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "shuffle",
+      9037
+    ],
+    "run": {
+      "status": "deadline",
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.009049501008121297,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.9140625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.23954612400848418,
+          "state_bytes": 6403840,
+          "max_bond": 250,
+          "peak_mib": 67.0625,
+          "fidelity_floor": 0.9999991964321413
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 5.054869658008101,
+          "state_bytes": 28349312,
+          "max_bond": 491,
+          "peak_mib": 328.55078125,
+          "fidelity_floor": 0.9999843629774023
+        }
+      ],
+      "wall_s": 10.016317059009452
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "shuffle",
+      9581
+    ],
+    "run": {
+      "status": "deadline",
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008555972992326133,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.8671875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.22239146899664775,
+          "state_bytes": 7638848,
+          "max_bond": 247,
+          "peak_mib": 66.50390625,
+          "fidelity_floor": 0.9999985197909504
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 2.661717700990266,
+          "state_bytes": 11689472,
+          "max_bond": 260,
+          "peak_mib": 179.72265625,
+          "fidelity_floor": 0.9999814360430221
+        }
+      ],
+      "wall_s": 10.014488763001282
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      4,
+      "scan",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.14812513900687918,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008491586006130092,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.69921875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.013466675009112805,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 36.92578125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 4,
+          "seconds": 0.04270471500058193,
+          "state_bytes": 1139200,
+          "max_bond": 64,
+          "peak_mib": 41.12109375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 24,
+          "window": 8,
+          "seconds": 0.08462860700092278,
+          "state_bytes": 2105856,
+          "max_bond": 64,
+          "peak_mib": 46.93359375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 32,
+          "window": 9,
+          "seconds": 0.13669365701207425,
+          "state_bytes": 3265024,
+          "max_bond": 128,
+          "peak_mib": 54.04296875,
+          "fidelity_floor": 0.9999990806014604
+        }
+      ],
+      "state_bytes": 3265024,
+      "max_bond": 128,
+      "peak_mib": 54.04296875,
+      "fidelity_floor": 0.9999990806014604,
+      "retired_left_z_final_right_x": 1.0581813203458523E-16,
+      "splits": 101,
+      "wall_s": 0.20375175500521436
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      4,
+      "scan",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.1432400189951295,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.009096563007915393,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.6875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.014396479004062712,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 37.078125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 4,
+          "seconds": 0.044626319999224506,
+          "state_bytes": 1128960,
+          "max_bond": 64,
+          "peak_mib": 40.83984375,
+          "fidelity_floor": 0.999999116339422
+        },
+        {
+          "bridge": 24,
+          "window": 8,
+          "seconds": 0.08558203400752973,
+          "state_bytes": 2099712,
+          "max_bond": 64,
+          "peak_mib": 46.46484375,
+          "fidelity_floor": 0.999996271339555
+        },
+        {
+          "bridge": 32,
+          "window": 9,
+          "seconds": 0.13274901600379962,
+          "state_bytes": 3041280,
+          "max_bond": 120,
+          "peak_mib": 53.23046875,
+          "fidelity_floor": 0.9999851174004105
+        }
+      ],
+      "state_bytes": 3041280,
+      "max_bond": 120,
+      "peak_mib": 53.23046875,
+      "fidelity_floor": 0.9999851174004105,
+      "retired_left_z_final_right_x": -1.0408340855860843E-17,
+      "splits": 101,
+      "wall_s": 0.1990125929878559
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      4,
+      "shuffle",
+      9037
+    ],
+    "run": {
+      "status": "deadline",
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008790124004008248,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.828125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.23081834099139087,
+          "state_bytes": 6030976,
+          "max_bond": 243,
+          "peak_mib": 66.4296875,
+          "fidelity_floor": 0.9999965238686612
+        },
+        {
+          "bridge": 16,
+          "window": 4,
+          "seconds": 4.481989089996205,
+          "state_bytes": 30911488,
+          "max_bond": 463,
+          "peak_mib": 311.08203125,
+          "fidelity_floor": 0.9999468675025589
+        },
+        {
+          "bridge": 24,
+          "window": 8,
+          "seconds": 9.253438404004555,
+          "state_bytes": 53024000,
+          "max_bond": 484,
+          "peak_mib": 402.25390625,
+          "fidelity_floor": 0.999809634235738
+        }
+      ],
+      "wall_s": 10.010892955004238
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      4,
+      "shuffle",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 7.837397623996367,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008596096988185309,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 35.70703125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.21131713700015098,
+          "state_bytes": 7108864,
+          "max_bond": 236,
+          "peak_mib": 68.171875,
+          "fidelity_floor": 0.9999864942714047
+        },
+        {
+          "bridge": 16,
+          "window": 4,
+          "seconds": 0.9446858820010675,
+          "state_bytes": 11286528,
+          "max_bond": 236,
+          "peak_mib": 101.96875,
+          "fidelity_floor": 0.9999295391949873
+        },
+        {
+          "bridge": 24,
+          "window": 8,
+          "seconds": 1.5444320929964306,
+          "state_bytes": 16645248,
+          "max_bond": 250,
+          "peak_mib": 141.87890625,
+          "fidelity_floor": 0.9998295289701701
+        },
+        {
+          "bridge": 32,
+          "window": 9,
+          "seconds": 7.00726727899746,
+          "state_bytes": 61598400,
+          "max_bond": 789,
+          "peak_mib": 305.703125,
+          "fidelity_floor": 0.9995622552803093
+        }
+      ],
+      "state_bytes": 61598400,
+      "max_bond": 789,
+      "peak_mib": 305.703125,
+      "fidelity_floor": 0.9995622552803093,
+      "retired_left_z_final_right_x": -1.259409243559162E-15,
+      "splits": 139,
+      "wall_s": 7.898583591988427
+    }
+  }
+]

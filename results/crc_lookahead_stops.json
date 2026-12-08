@@ -1,0 +1,6063 @@
+{
+  "streams_per_cohort": 8192,
+  "horizon": 128,
+  "side_rng_seed": 85194,
+  "cohorts": [
+    {
+      "primary_rng_seed": 19374,
+      "methods": [
+        {
+          "lookahead": 2,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5727,
+              "mean_bits_per_write_if_reached": 1.5671381176881438
+            },
+            {
+              "writes": 2,
+              "reach": 4385,
+              "mean_bits_per_write_if_reached": 1.6599771949828963
+            },
+            {
+              "writes": 4,
+              "reach": 2726,
+              "mean_bits_per_write_if_reached": 1.7047872340425532
+            },
+            {
+              "writes": 8,
+              "reach": 1056,
+              "mean_bits_per_write_if_reached": 1.7329545454545454
+            },
+            {
+              "writes": 16,
+              "reach": 154,
+              "mean_bits_per_write_if_reached": 1.7800324675324675
+            },
+            {
+              "writes": 32,
+              "reach": 5,
+              "mean_bits_per_write_if_reached": 1.55625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26395,
+          "verified_side_bits": 45320,
+          "mean_length": 3.2220458984375,
+          "median_length": 2.0,
+          "max_observed": 39,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.5322265625,
+          "positive_side_traces": 3895,
+          "bits_per_emitted_write": 1.716991854517901,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 5665,
+              "writes": 39,
+              "side_bits": 35,
+              "accepted_tail": [
+                {
+                  "write": 36,
+                  "byte": "94",
+                  "low": "ac3cc",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 37,
+                  "byte": "e9",
+                  "low": "1d95c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "9a",
+                  "low": "3b117",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 39,
+                  "byte": "a6",
+                  "low": "9e15c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 40,
+                "byte": "1d",
+                "crc_before": "c319",
+                "crc_after": "33b3",
+                "chosen_low": "9e15c",
+                "targets": [
+                  "18aee",
+                  "6cdc4",
+                  "c47a5"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "9e15c": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 39
+            },
+            {
+              "stream": 2966,
+              "writes": 38,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "9b",
+                  "low": "72b2c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "55",
+                  "low": "2cb66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ad",
+                  "low": "aa363",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 38,
+                  "byte": "38",
+                  "low": "8bca3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "1c",
+                "crc_before": "877d",
+                "crc_after": "4fd2",
+                "chosen_low": "8bca3",
+                "targets": [
+                  "22bd6",
+                  "75c13",
+                  "ccab4"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "8bca3": [
+                    12,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 1163,
+              "writes": 33,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 30,
+                  "byte": "61",
+                  "low": "5e545",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "a8",
+                  "low": "7b505",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 32,
+                  "byte": "2a",
+                  "low": "fb608",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "27",
+                  "low": "4e699",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 34,
+                "byte": "ce",
+                "crc_before": "d264",
+                "crc_after": "b7bd",
+                "chosen_low": "4e699",
+                "targets": [
+                  "45fa2",
+                  "9aa4b",
+                  "f1709"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "4e699": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 33
+            },
+            {
+              "stream": 1493,
+              "writes": 32,
+              "side_bits": 76,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "09",
+                  "low": "b0fc8",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "61",
+                  "low": "d4ba4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "4a",
+                  "low": "bc8d4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "69",
+                  "low": "f8cc2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "d8",
+                "crc_before": "c8cc",
+                "crc_after": "de31",
+                "chosen_low": "f8cc2",
+                "targets": [
+                  "529cd",
+                  "a716c"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  14
+                ],
+                "reachable_distances": {
+                  "f8cc2": [
+                    10,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 4840,
+              "writes": 32,
+              "side_bits": 35,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "96",
+                  "low": "9cb2a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "bf",
+                  "low": "3da16",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "19",
+                  "low": "1e93a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "5f",
+                  "low": "9e5a2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "2b",
+                "crc_before": "c439",
+                "crc_after": "35c1",
+                "chosen_low": "9e5a2",
+                "targets": [
+                  "196e9",
+                  "6d70a",
+                  "c516b"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "4a5bc": [
+                    10,
+                    10,
+                    12
+                  ],
+                  "9e5a2": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            }
+          ],
+          "offline_bits_per_same_write": 1.8148134116309906,
+          "fraction_of_offline_bits": 0.9460982839964929,
+          "paired_gain_in_writes": 0.0,
+          "paired_gain_se": 0.0
+        },
+        {
+          "lookahead": 3,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5727,
+              "mean_bits_per_write_if_reached": 1.5508992491705955
+            },
+            {
+              "writes": 2,
+              "reach": 4385,
+              "mean_bits_per_write_if_reached": 1.638084378563284
+            },
+            {
+              "writes": 4,
+              "reach": 2772,
+              "mean_bits_per_write_if_reached": 1.6757756132756132
+            },
+            {
+              "writes": 8,
+              "reach": 1128,
+              "mean_bits_per_write_if_reached": 1.70489804964539
+            },
+            {
+              "writes": 16,
+              "reach": 192,
+              "mean_bits_per_write_if_reached": 1.7379557291666667
+            },
+            {
+              "writes": 32,
+              "reach": 7,
+              "mean_bits_per_write_if_reached": 1.5669642857142858
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27323,
+          "verified_side_bits": 46143,
+          "mean_length": 3.3353271484375,
+          "median_length": 2.0,
+          "max_observed": 39,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.6326904296875,
+          "positive_side_traces": 3884,
+          "bits_per_emitted_write": 1.688796984225744,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 5665,
+              "writes": 39,
+              "side_bits": 50,
+              "accepted_tail": [
+                {
+                  "write": 36,
+                  "byte": "94",
+                  "low": "ac3cc",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 37,
+                  "byte": "e9",
+                  "low": "1d95c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "9a",
+                  "low": "3b117",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 39,
+                  "byte": "a6",
+                  "low": "9e15c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 40,
+                "byte": "1d",
+                "crc_before": "c319",
+                "crc_after": "33b3",
+                "chosen_low": "9e15c",
+                "targets": [
+                  "18aee",
+                  "6cdc4",
+                  "c47a5"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "9e15c": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 39
+            },
+            {
+              "stream": 2966,
+              "writes": 38,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "9b",
+                  "low": "72b2c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "55",
+                  "low": "2cb66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ad",
+                  "low": "aa363",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 38,
+                  "byte": "38",
+                  "low": "8bca3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "1c",
+                "crc_before": "877d",
+                "crc_after": "4fd2",
+                "chosen_low": "8bca3",
+                "targets": [
+                  "22bd6",
+                  "75c13",
+                  "ccab4"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "8bca3": [
+                    12,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 5820,
+              "writes": 34,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "f7",
+                  "low": "ac7e0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "36",
+                  "low": "8eb70",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "a5",
+                  "low": "5b760",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "d3",
+                  "low": "037cd",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "8c",
+                "crc_before": "028d",
+                "crc_after": "fd46",
+                "chosen_low": "037cd",
+                "targets": [
+                  "5b968",
+                  "b10f6"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "037cd": [
+                    10,
+                    12
+                  ],
+                  "5d313": [
+                    10,
+                    12
+                  ],
+                  "b27a1": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 8035,
+              "writes": 34,
+              "side_bits": 47,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "30",
+                  "low": "729e4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "fb",
+                  "low": "7c06d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "a1",
+                  "low": "fa80d",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 34,
+                  "byte": "e2",
+                  "low": "e144f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "96",
+                "crc_before": "89ac",
+                "crc_after": "4fde",
+                "chosen_low": "e144f",
+                "targets": [
+                  "22bf4",
+                  "75c31",
+                  "ccae1"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "e144f": [
+                    14,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 1163,
+              "writes": 33,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 30,
+                  "byte": "61",
+                  "low": "5e545",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "a8",
+                  "low": "7b505",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 32,
+                  "byte": "2a",
+                  "low": "fb608",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "27",
+                  "low": "4e699",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 34,
+                "byte": "ce",
+                "crc_before": "d264",
+                "crc_after": "b7bd",
+                "chosen_low": "4e699",
+                "targets": [
+                  "45fa2",
+                  "9aa4b",
+                  "f1709"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "4e699": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 33
+            }
+          ],
+          "offline_bits_per_same_write": 1.775610291695641,
+          "fraction_of_offline_bits": 0.9511079047717201,
+          "paired_gain_in_writes": 0.11328125,
+          "paired_gain_se": 0.011242344681826517
+        },
+        {
+          "lookahead": 4,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5727,
+              "mean_bits_per_write_if_reached": 1.5474070193818754
+            },
+            {
+              "writes": 2,
+              "reach": 4385,
+              "mean_bits_per_write_if_reached": 1.629418472063854
+            },
+            {
+              "writes": 4,
+              "reach": 2772,
+              "mean_bits_per_write_if_reached": 1.6611652236652237
+            },
+            {
+              "writes": 8,
+              "reach": 1153,
+              "mean_bits_per_write_if_reached": 1.6990459670424978
+            },
+            {
+              "writes": 16,
+              "reach": 200,
+              "mean_bits_per_write_if_reached": 1.719375
+            },
+            {
+              "writes": 32,
+              "reach": 9,
+              "mean_bits_per_write_if_reached": 1.5659722222222223
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27676,
+          "verified_side_bits": 46475,
+          "mean_length": 3.37841796875,
+          "median_length": 2.0,
+          "max_observed": 45,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.6732177734375,
+          "positive_side_traces": 3882,
+          "bits_per_emitted_write": 1.6792527821939587,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 8024,
+              "writes": 45,
+              "side_bits": 75,
+              "accepted_tail": [
+                {
+                  "write": 42,
+                  "byte": "96",
+                  "low": "8f703",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 43,
+                  "byte": "63",
+                  "low": "47547",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 44,
+                  "byte": "13",
+                  "low": "a2177",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 45,
+                  "byte": "e7",
+                  "low": "868be",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 46,
+                "byte": "0e",
+                "crc_before": "7709",
+                "crc_after": "e6be",
+                "chosen_low": "868be",
+                "targets": [
+                  "551e9",
+                  "a9b68"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  12
+                ],
+                "reachable_distances": {
+                  "868be": [
+                    12,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 45
+            },
+            {
+              "stream": 5665,
+              "writes": 39,
+              "side_bits": 50,
+              "accepted_tail": [
+                {
+                  "write": 36,
+                  "byte": "94",
+                  "low": "ac3cc",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 37,
+                  "byte": "e9",
+                  "low": "1d95c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "9a",
+                  "low": "3b117",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 39,
+                  "byte": "a6",
+                  "low": "9e15c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 40,
+                "byte": "1d",
+                "crc_before": "c319",
+                "crc_after": "33b3",
+                "chosen_low": "9e15c",
+                "targets": [
+                  "18aee",
+                  "6cdc4",
+                  "c47a5"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "9e15c": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 39
+            },
+            {
+              "stream": 2966,
+              "writes": 38,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "9b",
+                  "low": "72b2c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "55",
+                  "low": "2cb66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ad",
+                  "low": "aa363",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 38,
+                  "byte": "38",
+                  "low": "8bca3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "1c",
+                "crc_before": "877d",
+                "crc_after": "4fd2",
+                "chosen_low": "8bca3",
+                "targets": [
+                  "22bd6",
+                  "75c13",
+                  "ccab4"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "8bca3": [
+                    12,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 7592,
+              "writes": 38,
+              "side_bits": 50,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "2c",
+                  "low": "15bb4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "4d",
+                  "low": "0df13",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "b8",
+                  "low": "4f570",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "12",
+                  "low": "1d8f2",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "47",
+                "crc_before": "43ab",
+                "crc_after": "eb84",
+                "chosen_low": "1d8f2",
+                "targets": [
+                  "56693",
+                  "ab133"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "1d8f2": [
+                    10,
+                    10
+                  ],
+                  "c936c": [
+                    16,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 5820,
+              "writes": 34,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "f7",
+                  "low": "ac7e0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "36",
+                  "low": "8eb70",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "a5",
+                  "low": "5b760",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "d3",
+                  "low": "037cd",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "8c",
+                "crc_before": "028d",
+                "crc_after": "fd46",
+                "chosen_low": "037cd",
+                "targets": [
+                  "5b968",
+                  "b10f6"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "037cd": [
+                    10,
+                    12
+                  ],
+                  "5d313": [
+                    10,
+                    12
+                  ],
+                  "b27a1": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 8035,
+              "writes": 34,
+              "side_bits": 47,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "30",
+                  "low": "729e4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "fb",
+                  "low": "7c06d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "a1",
+                  "low": "fa80d",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 34,
+                  "byte": "e2",
+                  "low": "e144f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "96",
+                "crc_before": "89ac",
+                "crc_after": "4fde",
+                "chosen_low": "e144f",
+                "targets": [
+                  "22bf4",
+                  "75c31",
+                  "ccae1"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "e144f": [
+                    14,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            }
+          ],
+          "offline_bits_per_same_write": 1.761128775834658,
+          "fraction_of_offline_bits": 0.9535093658316407,
+          "paired_gain_in_writes": 0.1563720703125,
+          "paired_gain_se": 0.013747000964549021
+        }
+      ],
+      "winner_comparisons": [
+        {
+          "stream": 8024,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 5,
+              "first_loss_of_depth": {
+                "write": 2,
+                "crc": "33fd",
+                "chosen": "18cbd",
+                "alternatives": {
+                  "18cbd": 5,
+                  "6cf30": 45,
+                  "c4997": 2
+                }
+              }
+            },
+            {
+              "lookahead": 3,
+              "length": 5,
+              "first_loss_of_depth": {
+                "write": 2,
+                "crc": "33fd",
+                "chosen": "18cbd",
+                "alternatives": {
+                  "18cbd": 5,
+                  "6cf30": 45,
+                  "c4997": 2
+                }
+              }
+            },
+            {
+              "lookahead": 4,
+              "length": 45,
+              "first_loss_of_depth": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primary_rng_seed": 19375,
+      "methods": [
+        {
+          "lookahead": 2,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5731,
+              "mean_bits_per_write_if_reached": 1.5906473564822894
+            },
+            {
+              "writes": 2,
+              "reach": 4333,
+              "mean_bits_per_write_if_reached": 1.6502423263327948
+            },
+            {
+              "writes": 4,
+              "reach": 2674,
+              "mean_bits_per_write_if_reached": 1.6909124906507105
+            },
+            {
+              "writes": 8,
+              "reach": 1027,
+              "mean_bits_per_write_if_reached": 1.7273612463485881
+            },
+            {
+              "writes": 16,
+              "reach": 168,
+              "mean_bits_per_write_if_reached": 1.7797619047619047
+            },
+            {
+              "writes": 32,
+              "reach": 2,
+              "mean_bits_per_write_if_reached": 1.8125
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26156,
+          "verified_side_bits": 45260,
+          "mean_length": 3.19287109375,
+          "median_length": 2.0,
+          "max_observed": 38,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.52490234375,
+          "positive_side_traces": 3844,
+          "bits_per_emitted_write": 1.7303869093133506,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 4230,
+              "writes": 38,
+              "side_bits": 76,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "da",
+                  "low": "d652a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "12",
+                  "low": "9f660",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ec",
+                  "low": "8dc27",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "de",
+                  "low": "cde60",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "24",
+                "crc_before": "53f5",
+                "crc_after": "fb70",
+                "chosen_low": "cde60",
+                "targets": [
+                  "5b193",
+                  "b08dd"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  14
+                ],
+                "reachable_distances": {
+                  "7724c": [
+                    12,
+                    10
+                  ],
+                  "cde60": [
+                    14,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 3714,
+              "writes": 34,
+              "side_bits": 45,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "3b",
+                  "low": "2c9d3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "2a",
+                  "low": "a98d5",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "52",
+                  "low": "a961e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "f9",
+                  "low": "8d6b1",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "bf",
+                "crc_before": "8cbd",
+                "crc_after": "bb30",
+                "chosen_low": "8d6b1",
+                "targets": [
+                  "471f2",
+                  "9b962",
+                  "f28e2"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "8d6b1": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 5784,
+              "writes": 31,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "de",
+                  "low": "d12b9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "0c",
+                  "low": "9e4a9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "20",
+                  "low": "6e4a5",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 31,
+                  "byte": "07",
+                  "low": "e18a7",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "26",
+                "crc_before": "8abc",
+                "crc_after": "c866",
+                "chosen_low": "e18a7",
+                "targets": [
+                  "4b7d0",
+                  "a07d5",
+                  "f8a68"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "e18a7": [
+                    14,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 2497,
+              "writes": 30,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "d0",
+                  "low": "546d3",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 28,
+                  "byte": "c5",
+                  "low": "872c7",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "72",
+                  "low": "ad1cc",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "12",
+                  "low": "395e1",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "a9",
+                "crc_before": "962e",
+                "crc_after": "e9bc",
+                "chosen_low": "395e1",
+                "targets": [
+                  "55e0e",
+                  "aa947"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10
+                ],
+                "reachable_distances": {
+                  "395e1": [
+                    14,
+                    10
+                  ],
+                  "e4cd8": [
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            },
+            {
+              "stream": 7886,
+              "writes": 29,
+              "side_bits": 68,
+              "accepted_tail": [
+                {
+                  "write": 26,
+                  "byte": "40",
+                  "low": "5ea19",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 27,
+                  "byte": "be",
+                  "low": "5e90b",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 28,
+                  "byte": "af",
+                  "low": "4f991",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 29,
+                  "byte": "61",
+                  "low": "639b1",
+                  "low_flips": 4,
+                  "side_bits": 7
+                }
+              ],
+              "stopped_at": {
+                "write": 30,
+                "byte": "04",
+                "crc_before": "143c",
+                "crc_after": "2e31",
+                "chosen_low": "639b1",
+                "targets": [
+                  "16bc9",
+                  "6b346",
+                  "c2d4b"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "639b1": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 29
+            }
+          ],
+          "offline_bits_per_same_write": 1.830746291481878,
+          "fraction_of_offline_bits": 0.9451811632035084,
+          "paired_gain_in_writes": 0.0,
+          "paired_gain_se": 0.0
+        },
+        {
+          "lookahead": 3,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5731,
+              "mean_bits_per_write_if_reached": 1.5857616471819926
+            },
+            {
+              "writes": 2,
+              "reach": 4333,
+              "mean_bits_per_write_if_reached": 1.6322409416108932
+            },
+            {
+              "writes": 4,
+              "reach": 2702,
+              "mean_bits_per_write_if_reached": 1.659418948926721
+            },
+            {
+              "writes": 8,
+              "reach": 1109,
+              "mean_bits_per_write_if_reached": 1.69285392245266
+            },
+            {
+              "writes": 16,
+              "reach": 198,
+              "mean_bits_per_write_if_reached": 1.7894570707070707
+            },
+            {
+              "writes": 32,
+              "reach": 2,
+              "mean_bits_per_write_if_reached": 1.8125
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27135,
+          "verified_side_bits": 46341,
+          "mean_length": 3.3123779296875,
+          "median_length": 2.0,
+          "max_observed": 38,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.6568603515625,
+          "positive_side_traces": 3847,
+          "bits_per_emitted_write": 1.7077943615257047,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 4230,
+              "writes": 38,
+              "side_bits": 76,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "da",
+                  "low": "d652a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "12",
+                  "low": "9f660",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ec",
+                  "low": "8dc27",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "de",
+                  "low": "cde60",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "24",
+                "crc_before": "53f5",
+                "crc_after": "fb70",
+                "chosen_low": "cde60",
+                "targets": [
+                  "5b193",
+                  "b08dd"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  14
+                ],
+                "reachable_distances": {
+                  "7724c": [
+                    12,
+                    10
+                  ],
+                  "cde60": [
+                    14,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 3714,
+              "writes": 34,
+              "side_bits": 45,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "3b",
+                  "low": "2c9d3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "2a",
+                  "low": "a98d5",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "52",
+                  "low": "a961e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "f9",
+                  "low": "8d6b1",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "bf",
+                "crc_before": "8cbd",
+                "crc_after": "bb30",
+                "chosen_low": "8d6b1",
+                "targets": [
+                  "471f2",
+                  "9b962",
+                  "f28e2"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "8d6b1": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 2167,
+              "writes": 31,
+              "side_bits": 71,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "1e",
+                  "low": "57c62",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "42",
+                  "low": "57878",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 30,
+                  "byte": "fa",
+                  "low": "51baa",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "a1",
+                  "low": "749f0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "cd",
+                "crc_before": "4bdd",
+                "crc_after": "2c4e",
+                "chosen_low": "749f0",
+                "targets": [
+                  "162b7",
+                  "6ab0b",
+                  "c24b7"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  12
+                ],
+                "reachable_distances": {
+                  "749f0": [
+                    10,
+                    12,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 5784,
+              "writes": 31,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "de",
+                  "low": "d12b9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "0c",
+                  "low": "9e4a9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "20",
+                  "low": "6e4a5",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 31,
+                  "byte": "07",
+                  "low": "e18a7",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "26",
+                "crc_before": "8abc",
+                "crc_after": "c866",
+                "chosen_low": "e18a7",
+                "targets": [
+                  "4b7d0",
+                  "a07d5",
+                  "f8a68"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "e18a7": [
+                    14,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 2497,
+              "writes": 30,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "d0",
+                  "low": "546d3",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 28,
+                  "byte": "c5",
+                  "low": "872c7",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "72",
+                  "low": "ad1cc",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "12",
+                  "low": "395e1",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "a9",
+                "crc_before": "962e",
+                "crc_after": "e9bc",
+                "chosen_low": "395e1",
+                "targets": [
+                  "55e0e",
+                  "aa947"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10
+                ],
+                "reachable_distances": {
+                  "395e1": [
+                    14,
+                    10
+                  ],
+                  "e4cd8": [
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            },
+            {
+              "stream": 4771,
+              "writes": 30,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "32",
+                  "low": "d87c1",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 28,
+                  "byte": "fc",
+                  "low": "39ac5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "0e",
+                  "low": "85f45",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "a0",
+                  "low": "0876f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "a3",
+                "crc_before": "0bd8",
+                "crc_after": "ece2",
+                "chosen_low": "0876f",
+                "targets": [
+                  "56c36",
+                  "ab686"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "0876f": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            }
+          ],
+          "offline_bits_per_same_write": 1.7962041643633684,
+          "fraction_of_offline_bits": 0.950779647107099,
+          "paired_gain_in_writes": 0.1195068359375,
+          "paired_gain_se": 0.011323660417429616
+        },
+        {
+          "lookahead": 4,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5731,
+              "mean_bits_per_write_if_reached": 1.5866340952713314
+            },
+            {
+              "writes": 2,
+              "reach": 4333,
+              "mean_bits_per_write_if_reached": 1.6279713824140318
+            },
+            {
+              "writes": 4,
+              "reach": 2702,
+              "mean_bits_per_write_if_reached": 1.644337527757217
+            },
+            {
+              "writes": 8,
+              "reach": 1131,
+              "mean_bits_per_write_if_reached": 1.6904288240495138
+            },
+            {
+              "writes": 16,
+              "reach": 205,
+              "mean_bits_per_write_if_reached": 1.8030487804878048
+            },
+            {
+              "writes": 32,
+              "reach": 5,
+              "mean_bits_per_write_if_reached": 2.025
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27398,
+          "verified_side_bits": 46561,
+          "mean_length": 3.344482421875,
+          "median_length": 2.0,
+          "max_observed": 49,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.6837158203125,
+          "positive_side_traces": 3843,
+          "bits_per_emitted_write": 1.699430615373385,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 2551,
+              "writes": 49,
+              "side_bits": 101,
+              "accepted_tail": [
+                {
+                  "write": 46,
+                  "byte": "b7",
+                  "low": "8b1f2",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 47,
+                  "byte": "a0",
+                  "low": "99966",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 48,
+                  "byte": "78",
+                  "low": "8dc87",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 49,
+                  "byte": "dd",
+                  "low": "cc1d5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 50,
+                "byte": "16",
+                "crc_before": "4d96",
+                "crc_after": "7d9e",
+                "chosen_low": "cc1d5",
+                "targets": [
+                  "31f8a",
+                  "88cfa",
+                  "dba0c"
+                ],
+                "distances_from_chosen": [
+                  16,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "cc1d5": [
+                    16,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 49
+            },
+            {
+              "stream": 4230,
+              "writes": 38,
+              "side_bits": 76,
+              "accepted_tail": [
+                {
+                  "write": 35,
+                  "byte": "da",
+                  "low": "d652a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "12",
+                  "low": "9f660",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "ec",
+                  "low": "8dc27",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 38,
+                  "byte": "de",
+                  "low": "cde60",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 39,
+                "byte": "24",
+                "crc_before": "53f5",
+                "crc_after": "fb70",
+                "chosen_low": "cde60",
+                "targets": [
+                  "5b193",
+                  "b08dd"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  14
+                ],
+                "reachable_distances": {
+                  "7724c": [
+                    12,
+                    10
+                  ],
+                  "cde60": [
+                    14,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 38
+            },
+            {
+              "stream": 6962,
+              "writes": 35,
+              "side_bits": 66,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "1f",
+                  "low": "c82b7",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "d6",
+                  "low": "59731",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "fb",
+                  "low": "3bc38",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "a8",
+                  "low": "3a0f3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "be",
+                "crc_before": "9895",
+                "crc_after": "d1a4",
+                "chosen_low": "3a0f3",
+                "targets": [
+                  "4e3a5",
+                  "a3762",
+                  "ff420"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "3a0f3": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 3714,
+              "writes": 34,
+              "side_bits": 45,
+              "accepted_tail": [
+                {
+                  "write": 31,
+                  "byte": "3b",
+                  "low": "2c9d3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "2a",
+                  "low": "a98d5",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "52",
+                  "low": "a961e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "f9",
+                  "low": "8d6b1",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 35,
+                "byte": "bf",
+                "crc_before": "8cbd",
+                "crc_after": "bb30",
+                "chosen_low": "8d6b1",
+                "targets": [
+                  "471f2",
+                  "9b962",
+                  "f28e2"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "8d6b1": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 34
+            },
+            {
+              "stream": 5065,
+              "writes": 32,
+              "side_bits": 56,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "30",
+                  "low": "5704f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "be",
+                  "low": "f7405",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 31,
+                  "byte": "fb",
+                  "low": "71a47",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "e7",
+                  "low": "73703",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "69",
+                "crc_before": "482c",
+                "crc_after": "1843",
+                "chosen_low": "73703",
+                "targets": [
+                  "0dea3",
+                  "64e35",
+                  "b9598"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "73703": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            }
+          ],
+          "offline_bits_per_same_write": 1.783451346813636,
+          "fraction_of_offline_bits": 0.9528886887829237,
+          "paired_gain_in_writes": 0.151611328125,
+          "paired_gain_se": 0.013636528138925186
+        }
+      ],
+      "winner_comparisons": [
+        {
+          "stream": 2551,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 9,
+              "first_loss_of_depth": {
+                "write": 6,
+                "crc": "fe3d",
+                "chosen": "5c0ed",
+                "alternatives": {
+                  "5c0ed": 9,
+                  "b1527": 49
+                }
+              }
+            },
+            {
+              "lookahead": 3,
+              "length": 9,
+              "first_loss_of_depth": {
+                "write": 6,
+                "crc": "fe3d",
+                "chosen": "5c0ed",
+                "alternatives": {
+                  "5c0ed": 9,
+                  "b1527": 49
+                }
+              }
+            },
+            {
+              "lookahead": 4,
+              "length": 49,
+              "first_loss_of_depth": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primary_rng_seed": 19376,
+      "methods": [
+        {
+          "lookahead": 2,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5690,
+              "mean_bits_per_write_if_reached": 1.5713532513181019
+            },
+            {
+              "writes": 2,
+              "reach": 4311,
+              "mean_bits_per_write_if_reached": 1.6553003943400604
+            },
+            {
+              "writes": 4,
+              "reach": 2663,
+              "mean_bits_per_write_if_reached": 1.7095381149079985
+            },
+            {
+              "writes": 8,
+              "reach": 1016,
+              "mean_bits_per_write_if_reached": 1.75246062992126
+            },
+            {
+              "writes": 16,
+              "reach": 135,
+              "mean_bits_per_write_if_reached": 1.738888888888889
+            },
+            {
+              "writes": 32,
+              "reach": 3,
+              "mean_bits_per_write_if_reached": 1.8854166666666667
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 25898,
+          "verified_side_bits": 45102,
+          "mean_length": 3.161376953125,
+          "median_length": 2.0,
+          "max_observed": 37,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.505615234375,
+          "positive_side_traces": 3875,
+          "bits_per_emitted_write": 1.7415244420418565,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 4613,
+              "writes": 37,
+              "side_bits": 27,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "e3",
+                  "low": "5b570",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "73",
+                  "low": "63e54",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "f0",
+                  "low": "a161f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "cc",
+                  "low": "ab227",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "4b",
+                "crc_before": "ebc6",
+                "crc_after": "73ea",
+                "chosen_low": "ab227",
+                "targets": [
+                  "2e8d3",
+                  "8587d",
+                  "d8786"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab227": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 2124,
+              "writes": 32,
+              "side_bits": 73,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "d9",
+                  "low": "929f2",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 30,
+                  "byte": "47",
+                  "low": "ce8e4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "50",
+                  "low": "d93e0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "9c",
+                  "low": "91f25",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "43",
+                "crc_before": "9a64",
+                "crc_after": "3e54",
+                "chosen_low": "91f25",
+                "targets": [
+                  "1be4a",
+                  "70c6e",
+                  "c761c"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "91f25": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 5191,
+              "writes": 32,
+              "side_bits": 86,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "e0",
+                  "low": "a2e6c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "a6",
+                  "low": "84fc9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "7c",
+                  "low": "d6698",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "3ce94",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "7a",
+                "crc_before": "a2a6",
+                "crc_after": "ec75",
+                "chosen_low": "3ce94",
+                "targets": [
+                  "56a69",
+                  "ab4b8"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "3ce94": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 1231,
+              "writes": 31,
+              "side_bits": 66,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "6f",
+                  "low": "0f876",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "9f",
+                  "low": "6f232",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 30,
+                  "byte": "07",
+                  "low": "6b296",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 31,
+                  "byte": "88",
+                  "low": "65b16",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "33",
+                "crc_before": "1b4f",
+                "crc_after": "ea6a",
+                "chosen_low": "65b16",
+                "targets": [
+                  "5625d",
+                  "aabb0"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "65b16": [
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 1395,
+              "writes": 31,
+              "side_bits": 30,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "1a",
+                  "low": "d812f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "f0",
+                  "low": "b134b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "5d",
+                  "low": "899e3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "58",
+                  "low": "9ca8b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "59",
+                "crc_before": "be85",
+                "crc_after": "08c9",
+                "chosen_low": "9ca8b",
+                "targets": [
+                  "0726f",
+                  "5f40d",
+                  "b45e1"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "9ca8b": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 4274,
+              "writes": 31,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "b1",
+                  "low": "6fd04",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "0a",
+                  "low": "751a6",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "99",
+                  "low": "bc03e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "32",
+                  "low": "bae28",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "60",
+                "crc_before": "1cee",
+                "crc_after": "511b",
+                "chosen_low": "bae28",
+                "targets": [
+                  "233d5",
+                  "76332",
+                  "cd0e3"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  14
+                ],
+                "reachable_distances": {
+                  "bae28": [
+                    14,
+                    10,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            }
+          ],
+          "offline_bits_per_same_write": 1.8414163255849874,
+          "fraction_of_offline_bits": 0.9457526892994191,
+          "paired_gain_in_writes": 0.0,
+          "paired_gain_se": 0.0
+        },
+        {
+          "lookahead": 3,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5690,
+              "mean_bits_per_write_if_reached": 1.567311072056239
+            },
+            {
+              "writes": 2,
+              "reach": 4311,
+              "mean_bits_per_write_if_reached": 1.6403386685223846
+            },
+            {
+              "writes": 4,
+              "reach": 2690,
+              "mean_bits_per_write_if_reached": 1.6925650557620817
+            },
+            {
+              "writes": 8,
+              "reach": 1100,
+              "mean_bits_per_write_if_reached": 1.7314772727272727
+            },
+            {
+              "writes": 16,
+              "reach": 160,
+              "mean_bits_per_write_if_reached": 1.746875
+            },
+            {
+              "writes": 32,
+              "reach": 5,
+              "mean_bits_per_write_if_reached": 1.73125
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26746,
+          "verified_side_bits": 46112,
+          "mean_length": 3.264892578125,
+          "median_length": 2.0,
+          "max_observed": 41,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.62890625,
+          "positive_side_traces": 3877,
+          "bits_per_emitted_write": 1.7240708891049128,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 4578,
+              "writes": 41,
+              "side_bits": 69,
+              "accepted_tail": [
+                {
+                  "write": 38,
+                  "byte": "0b",
+                  "low": "1ec1e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 39,
+                  "byte": "a0",
+                  "low": "2cf16",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 40,
+                  "byte": "f2",
+                  "low": "7d056",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 41,
+                  "byte": "38",
+                  "low": "ed344",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 42,
+                "byte": "36",
+                "crc_before": "ae79",
+                "crc_after": "7bb1",
+                "chosen_low": "ed344",
+                "targets": [
+                  "31759",
+                  "87c69",
+                  "daca2"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "ed344": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 41
+            },
+            {
+              "stream": 4613,
+              "writes": 37,
+              "side_bits": 32,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "e3",
+                  "low": "5b570",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "73",
+                  "low": "63e54",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "f0",
+                  "low": "a161f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "cc",
+                  "low": "ab227",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "4b",
+                "crc_before": "ebc6",
+                "crc_after": "73ea",
+                "chosen_low": "ab227",
+                "targets": [
+                  "2e8d3",
+                  "8587d",
+                  "d8786"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab227": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 1316,
+              "writes": 32,
+              "side_bits": 37,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "cb",
+                  "low": "2b24f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "2a",
+                  "low": "2aee4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "3a",
+                  "low": "a88fc",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 32,
+                  "byte": "af",
+                  "low": "496ec",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "03",
+                "crc_before": "c169",
+                "crc_after": "900e",
+                "chosen_low": "496ec",
+                "targets": [
+                  "3754c",
+                  "8e5a5",
+                  "e3037"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "496ec": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 2124,
+              "writes": 32,
+              "side_bits": 73,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "d9",
+                  "low": "929f2",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 30,
+                  "byte": "47",
+                  "low": "ce8e4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "50",
+                  "low": "d93e0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "9c",
+                  "low": "91f25",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "43",
+                "crc_before": "9a64",
+                "crc_after": "3e54",
+                "chosen_low": "91f25",
+                "targets": [
+                  "1be4a",
+                  "70c6e",
+                  "c761c"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "91f25": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 5191,
+              "writes": 32,
+              "side_bits": 86,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "e0",
+                  "low": "a2e6c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "a6",
+                  "low": "84fc9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "7c",
+                  "low": "d6698",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "3ce94",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "7a",
+                "crc_before": "a2a6",
+                "crc_after": "ec75",
+                "chosen_low": "3ce94",
+                "targets": [
+                  "56a69",
+                  "ab4b8"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "3ce94": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            }
+          ],
+          "offline_bits_per_same_write": 1.8108502205937336,
+          "fraction_of_offline_bits": 0.9520781285487168,
+          "paired_gain_in_writes": 0.103515625,
+          "paired_gain_se": 0.01142990753506013
+        },
+        {
+          "lookahead": 4,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5690,
+              "mean_bits_per_write_if_reached": 1.5608084358523726
+            },
+            {
+              "writes": 2,
+              "reach": 4311,
+              "mean_bits_per_write_if_reached": 1.6345395499884017
+            },
+            {
+              "writes": 4,
+              "reach": 2690,
+              "mean_bits_per_write_if_reached": 1.679460966542751
+            },
+            {
+              "writes": 8,
+              "reach": 1134,
+              "mean_bits_per_write_if_reached": 1.7142857142857142
+            },
+            {
+              "writes": 16,
+              "reach": 175,
+              "mean_bits_per_write_if_reached": 1.7157142857142857
+            },
+            {
+              "writes": 32,
+              "reach": 5,
+              "mean_bits_per_write_if_reached": 1.66875
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27113,
+          "verified_side_bits": 46448,
+          "mean_length": 3.3096923828125,
+          "median_length": 2.0,
+          "max_observed": 41,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.669921875,
+          "positive_side_traces": 3877,
+          "bits_per_emitted_write": 1.7131265444620662,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 4578,
+              "writes": 41,
+              "side_bits": 59,
+              "accepted_tail": [
+                {
+                  "write": 38,
+                  "byte": "0b",
+                  "low": "1ec1e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 39,
+                  "byte": "a0",
+                  "low": "2cf16",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 40,
+                  "byte": "f2",
+                  "low": "7d056",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 41,
+                  "byte": "38",
+                  "low": "ed344",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 42,
+                "byte": "36",
+                "crc_before": "ae79",
+                "crc_after": "7bb1",
+                "chosen_low": "ed344",
+                "targets": [
+                  "31759",
+                  "87c69",
+                  "daca2"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "ed344": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 41
+            },
+            {
+              "stream": 4613,
+              "writes": 37,
+              "side_bits": 32,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "e3",
+                  "low": "5b570",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "73",
+                  "low": "63e54",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "f0",
+                  "low": "a161f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "cc",
+                  "low": "ab227",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "4b",
+                "crc_before": "ebc6",
+                "crc_after": "73ea",
+                "chosen_low": "ab227",
+                "targets": [
+                  "2e8d3",
+                  "8587d",
+                  "d8786"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab227": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 1316,
+              "writes": 32,
+              "side_bits": 37,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "cb",
+                  "low": "2b24f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "2a",
+                  "low": "2aee4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "3a",
+                  "low": "a88fc",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 32,
+                  "byte": "af",
+                  "low": "496ec",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "03",
+                "crc_before": "c169",
+                "crc_after": "900e",
+                "chosen_low": "496ec",
+                "targets": [
+                  "3754c",
+                  "8e5a5",
+                  "e3037"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "496ec": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 2124,
+              "writes": 32,
+              "side_bits": 73,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "d9",
+                  "low": "929f2",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 30,
+                  "byte": "47",
+                  "low": "ce8e4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "50",
+                  "low": "d93e0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "9c",
+                  "low": "91f25",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "43",
+                "crc_before": "9a64",
+                "crc_after": "3e54",
+                "chosen_low": "91f25",
+                "targets": [
+                  "1be4a",
+                  "70c6e",
+                  "c761c"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "91f25": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 5191,
+              "writes": 32,
+              "side_bits": 86,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "e0",
+                  "low": "a2e6c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "a6",
+                  "low": "84fc9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "7c",
+                  "low": "d6698",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "3ce94",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "7a",
+                "crc_before": "a2a6",
+                "crc_after": "ec75",
+                "chosen_low": "3ce94",
+                "targets": [
+                  "56a69",
+                  "ab4b8"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "3ce94": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            }
+          ],
+          "offline_bits_per_same_write": 1.7971452808615793,
+          "fraction_of_offline_bits": 0.9532487788860157,
+          "paired_gain_in_writes": 0.1483154296875,
+          "paired_gain_se": 0.012918802133793404
+        }
+      ],
+      "winner_comparisons": [
+        {
+          "stream": 4578,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 6,
+              "first_loss_of_depth": {
+                "write": 4,
+                "crc": "7750",
+                "chosen": "2f730",
+                "alternatives": {
+                  "2f730": 6,
+                  "d9625": 41
+                }
+              }
+            },
+            {
+              "lookahead": 3,
+              "length": 41,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 4,
+              "length": 41,
+              "first_loss_of_depth": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primary_rng_seed": 19377,
+      "methods": [
+        {
+          "lookahead": 2,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5661,
+              "mean_bits_per_write_if_reached": 1.614555732202791
+            },
+            {
+              "writes": 2,
+              "reach": 4299,
+              "mean_bits_per_write_if_reached": 1.6855082577343568
+            },
+            {
+              "writes": 4,
+              "reach": 2628,
+              "mean_bits_per_write_if_reached": 1.718226788432268
+            },
+            {
+              "writes": 8,
+              "reach": 976,
+              "mean_bits_per_write_if_reached": 1.7457735655737705
+            },
+            {
+              "writes": 16,
+              "reach": 134,
+              "mean_bits_per_write_if_reached": 1.763526119402985
+            },
+            {
+              "writes": 32,
+              "reach": 3,
+              "mean_bits_per_write_if_reached": 1.5520833333333333
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 25436,
+          "verified_side_bits": 44196,
+          "mean_length": 3.10498046875,
+          "median_length": 2.0,
+          "max_observed": 37,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.39501953125,
+          "positive_side_traces": 3828,
+          "bits_per_emitted_write": 1.7375373486397232,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 2495,
+              "writes": 37,
+              "side_bits": 57,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "8c",
+                  "low": "6cc55",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "fe",
+                  "low": "72cc6",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "bb",
+                  "low": "57943",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "5d",
+                  "low": "ceb42",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "83",
+                "crc_before": "5699",
+                "crc_after": "02d8",
+                "chosen_low": "ceb42",
+                "targets": [
+                  "03aee",
+                  "5d45a",
+                  "b292e"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ceb42": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 6147,
+              "writes": 35,
+              "side_bits": 60,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "d813e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "18",
+                  "low": "931ce",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "8d",
+                  "low": "b14e9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "1c",
+                  "low": "ab4a3",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "b6",
+                "crc_before": "ec6c",
+                "crc_after": "97bf",
+                "chosen_low": "ab4a3",
+                "targets": [
+                  "39c4e",
+                  "9134f",
+                  "e541d"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab4a3": [
+                    10,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 8118,
+              "writes": 32,
+              "side_bits": 42,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "8d",
+                  "low": "25c57",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "0e",
+                  "low": "b9436",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "cf",
+                  "low": "396e2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 32,
+                  "byte": "9b",
+                  "low": "3d84b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "74",
+                "crc_before": "a4ad",
+                "crc_after": "667d",
+                "chosen_low": "3d84b",
+                "targets": [
+                  "2ab66",
+                  "7e18c",
+                  "d40b7"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "3d84b": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 4314,
+              "writes": 29,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 26,
+                  "byte": "52",
+                  "low": "ea21d",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 27,
+                  "byte": "81",
+                  "low": "c855b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "05",
+                  "low": "3b513",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "2e",
+                  "low": "59c56",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 30,
+                "byte": "fc",
+                "crc_before": "f6b8",
+                "crc_after": "194a",
+                "chosen_low": "59c56",
+                "targets": [
+                  "0e5ba",
+                  "6532d",
+                  "b9a91"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  14,
+                  10
+                ],
+                "reachable_distances": {
+                  "59c56": [
+                    12,
+                    14,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 29
+            },
+            {
+              "stream": 6231,
+              "writes": 28,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 25,
+                  "byte": "da",
+                  "low": "0d38f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 26,
+                  "byte": "91",
+                  "low": "00aff",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 27,
+                  "byte": "9c",
+                  "low": "21dd3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "e7",
+                  "low": "62ed2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 29,
+                "byte": "9a",
+                "crc_before": "11c3",
+                "crc_after": "e3e3",
+                "chosen_low": "62ed2",
+                "targets": [
+                  "544e7",
+                  "a8f31"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "0b87b": [
+                    12,
+                    10
+                  ],
+                  "62ed2": [
+                    10,
+                    10
+                  ],
+                  "b71c2": [
+                    10,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 28
+            },
+            {
+              "stream": 6568,
+              "writes": 28,
+              "side_bits": 71,
+              "accepted_tail": [
+                {
+                  "write": 25,
+                  "byte": "36",
+                  "low": "3d21e",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 26,
+                  "byte": "55",
+                  "low": "a741b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 27,
+                  "byte": "2f",
+                  "low": "6913b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "8f",
+                  "low": "6592b",
+                  "low_flips": 4,
+                  "side_bits": 7
+                }
+              ],
+              "stopped_at": {
+                "write": 29,
+                "byte": "94",
+                "crc_before": "1ac3",
+                "crc_after": "b346",
+                "chosen_low": "6592b",
+                "targets": [
+                  "4479e",
+                  "996aa",
+                  "f045b"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "6592b": [
+                    10,
+                    12,
+                    10
+                  ],
+                  "ba334": [
+                    12,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 28
+            }
+          ],
+          "offline_bits_per_same_write": 1.8337788960528385,
+          "fraction_of_offline_bits": 0.9475173655775663,
+          "paired_gain_in_writes": 0.0,
+          "paired_gain_se": 0.0
+        },
+        {
+          "lookahead": 3,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5661,
+              "mean_bits_per_write_if_reached": 1.5940646528881823
+            },
+            {
+              "writes": 2,
+              "reach": 4299,
+              "mean_bits_per_write_if_reached": 1.6535240753663643
+            },
+            {
+              "writes": 4,
+              "reach": 2667,
+              "mean_bits_per_write_if_reached": 1.6749156355455568
+            },
+            {
+              "writes": 8,
+              "reach": 1059,
+              "mean_bits_per_write_if_reached": 1.718484419263456
+            },
+            {
+              "writes": 16,
+              "reach": 160,
+              "mean_bits_per_write_if_reached": 1.740625
+            },
+            {
+              "writes": 32,
+              "reach": 4,
+              "mean_bits_per_write_if_reached": 1.6640625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26268,
+          "verified_side_bits": 44831,
+          "mean_length": 3.20654296875,
+          "median_length": 2.0,
+          "max_observed": 37,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.4725341796875,
+          "positive_side_traces": 3817,
+          "bits_per_emitted_write": 1.7066773260240597,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 2495,
+              "writes": 37,
+              "side_bits": 57,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "8c",
+                  "low": "6cc55",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "fe",
+                  "low": "72cc6",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "bb",
+                  "low": "57943",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "5d",
+                  "low": "ceb42",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "83",
+                "crc_before": "5699",
+                "crc_after": "02d8",
+                "chosen_low": "ceb42",
+                "targets": [
+                  "03aee",
+                  "5d45a",
+                  "b292e"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ceb42": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 5766,
+              "writes": 37,
+              "side_bits": 57,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "69",
+                  "low": "a50dd",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "da",
+                  "low": "d825d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "68",
+                  "low": "1c6b5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "e1",
+                  "low": "76594",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "71",
+                "crc_before": "51b3",
+                "crc_after": "9762",
+                "chosen_low": "76594",
+                "targets": [
+                  "39ab1",
+                  "90fa6",
+                  "e528b"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "76594": [
+                    12,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 6147,
+              "writes": 35,
+              "side_bits": 67,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "d813e",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "18",
+                  "low": "931ce",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "8d",
+                  "low": "b14e9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "1c",
+                  "low": "ab4a3",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "b6",
+                "crc_before": "ec6c",
+                "crc_after": "97bf",
+                "chosen_low": "ab4a3",
+                "targets": [
+                  "39c4e",
+                  "9134f",
+                  "e541d"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab4a3": [
+                    10,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 8118,
+              "writes": 32,
+              "side_bits": 42,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "8d",
+                  "low": "25c57",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "0e",
+                  "low": "b9436",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "cf",
+                  "low": "396e2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 32,
+                  "byte": "9b",
+                  "low": "3d84b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "74",
+                "crc_before": "a4ad",
+                "crc_after": "667d",
+                "chosen_low": "3d84b",
+                "targets": [
+                  "2ab66",
+                  "7e18c",
+                  "d40b7"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "3d84b": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 6390,
+              "writes": 31,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "97",
+                  "low": "1b5ac",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "87",
+                  "low": "bf920",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "3b",
+                  "low": "2e734",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "4a",
+                  "low": "6f690",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "ea",
+                "crc_before": "3b7a",
+                "crc_after": "a15c",
+                "chosen_low": "6f690",
+                "targets": [
+                  "3c987",
+                  "941db",
+                  "e8aaa"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  14,
+                  10
+                ],
+                "reachable_distances": {
+                  "6f690": [
+                    12,
+                    14,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            }
+          ],
+          "offline_bits_per_same_write": 1.7924090147708238,
+          "fraction_of_offline_bits": 0.9521695728819319,
+          "paired_gain_in_writes": 0.1015625,
+          "paired_gain_se": 0.009906744039251951
+        },
+        {
+          "lookahead": 4,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5661,
+              "mean_bits_per_write_if_reached": 1.5937113584172409
+            },
+            {
+              "writes": 2,
+              "reach": 4299,
+              "mean_bits_per_write_if_reached": 1.6511979530123284
+            },
+            {
+              "writes": 4,
+              "reach": 2667,
+              "mean_bits_per_write_if_reached": 1.6611361079865017
+            },
+            {
+              "writes": 8,
+              "reach": 1083,
+              "mean_bits_per_write_if_reached": 1.7116805170821792
+            },
+            {
+              "writes": 16,
+              "reach": 170,
+              "mean_bits_per_write_if_reached": 1.7279411764705883
+            },
+            {
+              "writes": 32,
+              "reach": 4,
+              "mean_bits_per_write_if_reached": 1.6640625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26547,
+          "verified_side_bits": 45086,
+          "mean_length": 3.2406005859375,
+          "median_length": 2.0,
+          "max_observed": 37,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.503662109375,
+          "positive_side_traces": 3815,
+          "bits_per_emitted_write": 1.69834632915207,
+          "past_39": 0,
+          "longest_traces": [
+            {
+              "stream": 2495,
+              "writes": 37,
+              "side_bits": 57,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "8c",
+                  "low": "6cc55",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "fe",
+                  "low": "72cc6",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "bb",
+                  "low": "57943",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "5d",
+                  "low": "ceb42",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "83",
+                "crc_before": "5699",
+                "crc_after": "02d8",
+                "chosen_low": "ceb42",
+                "targets": [
+                  "03aee",
+                  "5d45a",
+                  "b292e"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "ceb42": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 5766,
+              "writes": 37,
+              "side_bits": 57,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "69",
+                  "low": "a50dd",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "da",
+                  "low": "d825d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "68",
+                  "low": "1c6b5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "e1",
+                  "low": "76594",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "71",
+                "crc_before": "51b3",
+                "crc_after": "9762",
+                "chosen_low": "76594",
+                "targets": [
+                  "39ab1",
+                  "90fa6",
+                  "e528b"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "76594": [
+                    12,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 6147,
+              "writes": 35,
+              "side_bits": 67,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "0e",
+                  "low": "d813e",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 33,
+                  "byte": "18",
+                  "low": "931ce",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "8d",
+                  "low": "b14e9",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "1c",
+                  "low": "ab4a3",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "b6",
+                "crc_before": "ec6c",
+                "crc_after": "97bf",
+                "chosen_low": "ab4a3",
+                "targets": [
+                  "39c4e",
+                  "9134f",
+                  "e541d"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "ab4a3": [
+                    10,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 8118,
+              "writes": 32,
+              "side_bits": 42,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "8d",
+                  "low": "25c57",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "0e",
+                  "low": "b9436",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "cf",
+                  "low": "396e2",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 32,
+                  "byte": "9b",
+                  "low": "3d84b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "74",
+                "crc_before": "a4ad",
+                "crc_after": "667d",
+                "chosen_low": "3d84b",
+                "targets": [
+                  "2ab66",
+                  "7e18c",
+                  "d40b7"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  12
+                ],
+                "reachable_distances": {
+                  "3d84b": [
+                    10,
+                    10,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            },
+            {
+              "stream": 6390,
+              "writes": 31,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "97",
+                  "low": "1b5ac",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "87",
+                  "low": "bf920",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "3b",
+                  "low": "2e734",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "4a",
+                  "low": "6f690",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "ea",
+                "crc_before": "3b7a",
+                "crc_after": "a15c",
+                "chosen_low": "6f690",
+                "targets": [
+                  "3c987",
+                  "941db",
+                  "e8aaa"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  14,
+                  10
+                ],
+                "reachable_distances": {
+                  "6f690": [
+                    12,
+                    14,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            },
+            {
+              "stream": 7465,
+              "writes": 31,
+              "side_bits": 58,
+              "accepted_tail": [
+                {
+                  "write": 28,
+                  "byte": "e2",
+                  "low": "6912f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "10",
+                  "low": "d522d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "e7",
+                  "low": "4f274",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "e2",
+                  "low": "d3172",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 32,
+                "byte": "a2",
+                "crc_before": "63b4",
+                "crc_after": "7d6d",
+                "chosen_low": "d3172",
+                "targets": [
+                  "31ecc",
+                  "88bb9",
+                  "db88c"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "d3172": [
+                    14,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 31
+            }
+          ],
+          "offline_bits_per_same_write": 1.7787320601197876,
+          "fraction_of_offline_bits": 0.9548072850487082,
+          "paired_gain_in_writes": 0.1356201171875,
+          "paired_gain_se": 0.011751420150329598
+        }
+      ],
+      "winner_comparisons": [
+        {
+          "stream": 2495,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 37,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 3,
+              "length": 37,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 4,
+              "length": 37,
+              "first_loss_of_depth": null
+            }
+          ]
+        },
+        {
+          "stream": 5766,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 27,
+              "first_loss_of_depth": {
+                "write": 25,
+                "crc": "bd15",
+                "chosen": "479a9",
+                "alternatives": {
+                  "479a9": 27,
+                  "f3425": 37
+                }
+              }
+            },
+            {
+              "lookahead": 3,
+              "length": 37,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 4,
+              "length": 37,
+              "first_loss_of_depth": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "primary_rng_seed": 19378,
+      "methods": [
+        {
+          "lookahead": 2,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5769,
+              "mean_bits_per_write_if_reached": 1.6143179060495754
+            },
+            {
+              "writes": 2,
+              "reach": 4392,
+              "mean_bits_per_write_if_reached": 1.6276183970856102
+            },
+            {
+              "writes": 4,
+              "reach": 2719,
+              "mean_bits_per_write_if_reached": 1.6610886355277676
+            },
+            {
+              "writes": 8,
+              "reach": 1078,
+              "mean_bits_per_write_if_reached": 1.739795918367347
+            },
+            {
+              "writes": 16,
+              "reach": 159,
+              "mean_bits_per_write_if_reached": 1.7063679245283019
+            },
+            {
+              "writes": 32,
+              "reach": 2,
+              "mean_bits_per_write_if_reached": 2.15625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 26560,
+          "verified_side_bits": 45797,
+          "mean_length": 3.2421875,
+          "median_length": 2.0,
+          "max_observed": 42,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.5904541015625,
+          "positive_side_traces": 3943,
+          "bits_per_emitted_write": 1.7242846385542168,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 1526,
+              "writes": 42,
+              "side_bits": 111,
+              "accepted_tail": [
+                {
+                  "write": 39,
+                  "byte": "79",
+                  "low": "99b58",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 40,
+                  "byte": "62",
+                  "low": "52fd0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 41,
+                  "byte": "41",
+                  "low": "50fa9",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 42,
+                  "byte": "d0",
+                  "low": "54eb8",
+                  "low_flips": 4,
+                  "side_bits": 7
+                }
+              ],
+              "stopped_at": {
+                "write": 43,
+                "byte": "9f",
+                "crc_before": "e629",
+                "crc_after": "c6be",
+                "chosen_low": "54eb8",
+                "targets": [
+                  "4b15b",
+                  "9f425",
+                  "f830b"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  12,
+                  12
+                ],
+                "reachable_distances": {
+                  "54eb8": [
+                    14,
+                    12,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 42
+            },
+            {
+              "stream": 5268,
+              "writes": 36,
+              "side_bits": 59,
+              "accepted_tail": [
+                {
+                  "write": 33,
+                  "byte": "bf",
+                  "low": "943ba",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "ac",
+                  "low": "866e3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "d2",
+                  "low": "25e66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "93",
+                  "low": "05dd5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 37,
+                "byte": "37",
+                "crc_before": "0627",
+                "crc_after": "0172",
+                "chosen_low": "05dd5",
+                "targets": [
+                  "02bbe",
+                  "5ce0b",
+                  "b2369"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "05dd5": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 36
+            },
+            {
+              "stream": 4582,
+              "writes": 30,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "6b",
+                  "low": "56c56",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "4a",
+                  "low": "6e8ca",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "af",
+                  "low": "4d99a",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 30,
+                  "byte": "22",
+                  "low": "cdb48",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "5b",
+                "crc_before": "5383",
+                "crc_after": "0208",
+                "chosen_low": "cdb48",
+                "targets": [
+                  "032fb",
+                  "5d136",
+                  "b25b2"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  16
+                ],
+                "reachable_distances": {
+                  "cdb48": [
+                    12,
+                    10,
+                    16
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            },
+            {
+              "stream": 3070,
+              "writes": 29,
+              "side_bits": 76,
+              "accepted_tail": [
+                {
+                  "write": 26,
+                  "byte": "83",
+                  "low": "ac365",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 27,
+                  "byte": "04",
+                  "low": "2173d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "f6",
+                  "low": "23f61",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 29,
+                  "byte": "a9",
+                  "low": "b156a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 30,
+                "byte": "e9",
+                "crc_before": "fe55",
+                "crc_after": "37d6",
+                "chosen_low": "b156a",
+                "targets": [
+                  "19fc1",
+                  "6e2b4",
+                  "c59c3"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  16,
+                  10
+                ],
+                "reachable_distances": {
+                  "b156a": [
+                    10,
+                    16,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 29
+            },
+            {
+              "stream": 1045,
+              "writes": 28,
+              "side_bits": 49,
+              "accepted_tail": [
+                {
+                  "write": 25,
+                  "byte": "7a",
+                  "low": "63cb4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 26,
+                  "byte": "f9",
+                  "low": "c781d",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 27,
+                  "byte": "1f",
+                  "low": "e4d2c",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "6d",
+                  "low": "6655a",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 29,
+                "byte": "15",
+                "crc_before": "1d74",
+                "crc_after": "f508",
+                "chosen_low": "6655a",
+                "targets": [
+                  "5958d",
+                  "adf02"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "0f7c1": [
+                    8,
+                    8
+                  ],
+                  "6655a": [
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 33
+            },
+            {
+              "stream": 7152,
+              "writes": 28,
+              "side_bits": 35,
+              "accepted_tail": [
+                {
+                  "write": 25,
+                  "byte": "24",
+                  "low": "ae447",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 26,
+                  "byte": "32",
+                  "low": "33cc3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 27,
+                  "byte": "e6",
+                  "low": "ad8d2",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "d6",
+                  "low": "b3c51",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 29,
+                "byte": "99",
+                "crc_before": "0720",
+                "crc_after": "4277",
+                "chosen_low": "b3c51",
+                "targets": [
+                  "1d3e4",
+                  "71d86",
+                  "c8dc9"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "b3c51": [
+                    14,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 28
+            }
+          ],
+          "offline_bits_per_same_write": 1.8221762048192771,
+          "fraction_of_offline_bits": 0.9462776618385437,
+          "paired_gain_in_writes": 0.0,
+          "paired_gain_se": 0.0
+        },
+        {
+          "lookahead": 3,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5769,
+              "mean_bits_per_write_if_reached": 1.6082509967065348
+            },
+            {
+              "writes": 2,
+              "reach": 4392,
+              "mean_bits_per_write_if_reached": 1.6072404371584699
+            },
+            {
+              "writes": 4,
+              "reach": 2760,
+              "mean_bits_per_write_if_reached": 1.6315217391304349
+            },
+            {
+              "writes": 8,
+              "reach": 1153,
+              "mean_bits_per_write_if_reached": 1.6986123156981787
+            },
+            {
+              "writes": 16,
+              "reach": 201,
+              "mean_bits_per_write_if_reached": 1.7083333333333333
+            },
+            {
+              "writes": 32,
+              "reach": 4,
+              "mean_bits_per_write_if_reached": 1.90625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27575,
+          "verified_side_bits": 46875,
+          "mean_length": 3.3660888671875,
+          "median_length": 2.0,
+          "max_observed": 42,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.7220458984375,
+          "positive_side_traces": 3950,
+          "bits_per_emitted_write": 1.699909338168631,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 1526,
+              "writes": 42,
+              "side_bits": 113,
+              "accepted_tail": [
+                {
+                  "write": 39,
+                  "byte": "79",
+                  "low": "99b58",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 40,
+                  "byte": "62",
+                  "low": "52fd0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 41,
+                  "byte": "41",
+                  "low": "50fa9",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 42,
+                  "byte": "d0",
+                  "low": "54eb8",
+                  "low_flips": 4,
+                  "side_bits": 7
+                }
+              ],
+              "stopped_at": {
+                "write": 43,
+                "byte": "9f",
+                "crc_before": "e629",
+                "crc_after": "c6be",
+                "chosen_low": "54eb8",
+                "targets": [
+                  "4b15b",
+                  "9f425",
+                  "f830b"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  12,
+                  12
+                ],
+                "reachable_distances": {
+                  "54eb8": [
+                    14,
+                    12,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 42
+            },
+            {
+              "stream": 8038,
+              "writes": 37,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "7c",
+                  "low": "95a3c",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 35,
+                  "byte": "26",
+                  "low": "13dac",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "c8",
+                  "low": "38fc8",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "2e",
+                  "low": "a9ac9",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "82",
+                "crc_before": "e691",
+                "crc_after": "bd22",
+                "chosen_low": "a9ac9",
+                "targets": [
+                  "479d1",
+                  "9c51d",
+                  "f344a"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "a9ac9": [
+                    10,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 5268,
+              "writes": 36,
+              "side_bits": 64,
+              "accepted_tail": [
+                {
+                  "write": 33,
+                  "byte": "bf",
+                  "low": "943ba",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "ac",
+                  "low": "866e3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "d2",
+                  "low": "25e66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "93",
+                  "low": "05dd5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 37,
+                "byte": "37",
+                "crc_before": "0627",
+                "crc_after": "0172",
+                "chosen_low": "05dd5",
+                "targets": [
+                  "02bbe",
+                  "5ce0b",
+                  "b2369"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "05dd5": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 36
+            },
+            {
+              "stream": 3701,
+              "writes": 35,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "a7",
+                  "low": "c66b4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "b1",
+                  "low": "e6447",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "63",
+                  "low": "e7107",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 35,
+                  "byte": "bc",
+                  "low": "5d20f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "21",
+                "crc_before": "0243",
+                "crc_after": "5701",
+                "chosen_low": "5d20f",
+                "targets": [
+                  "257e8",
+                  "78761",
+                  "cee14"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "5d20f": [
+                    12,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 4582,
+              "writes": 30,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "6b",
+                  "low": "56c56",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "4a",
+                  "low": "6e8ca",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 29,
+                  "byte": "af",
+                  "low": "4d99a",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 30,
+                  "byte": "22",
+                  "low": "cdb48",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "5b",
+                "crc_before": "5383",
+                "crc_after": "0208",
+                "chosen_low": "cdb48",
+                "targets": [
+                  "032fb",
+                  "5d136",
+                  "b25b2"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  16
+                ],
+                "reachable_distances": {
+                  "cdb48": [
+                    12,
+                    10,
+                    16
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            },
+            {
+              "stream": 7435,
+              "writes": 30,
+              "side_bits": 40,
+              "accepted_tail": [
+                {
+                  "write": 27,
+                  "byte": "45",
+                  "low": "5eb30",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 28,
+                  "byte": "00",
+                  "low": "66f60",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 29,
+                  "byte": "5e",
+                  "low": "f4724",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 30,
+                  "byte": "2d",
+                  "low": "1e768",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 31,
+                "byte": "da",
+                "crc_before": "46fb",
+                "crc_after": "b935",
+                "chosen_low": "1e768",
+                "targets": [
+                  "4695b",
+                  "9b10f",
+                  "f208f"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  14
+                ],
+                "reachable_distances": {
+                  "1e768": [
+                    10,
+                    10,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 30
+            }
+          ],
+          "offline_bits_per_same_write": 1.785675430643699,
+          "fraction_of_offline_bits": 0.9519699431356621,
+          "paired_gain_in_writes": 0.1239013671875,
+          "paired_gain_se": 0.012206091655439304
+        },
+        {
+          "lookahead": 4,
+          "rows": [
+            {
+              "writes": 1,
+              "reach": 5769,
+              "mean_bits_per_write_if_reached": 1.6027041081643265
+            },
+            {
+              "writes": 2,
+              "reach": 4392,
+              "mean_bits_per_write_if_reached": 1.598360655737705
+            },
+            {
+              "writes": 4,
+              "reach": 2760,
+              "mean_bits_per_write_if_reached": 1.6189311594202898
+            },
+            {
+              "writes": 8,
+              "reach": 1171,
+              "mean_bits_per_write_if_reached": 1.6842442356959864
+            },
+            {
+              "writes": 16,
+              "reach": 210,
+              "mean_bits_per_write_if_reached": 1.7154761904761904
+            },
+            {
+              "writes": 32,
+              "reach": 5,
+              "mean_bits_per_write_if_reached": 1.85625
+            },
+            {
+              "writes": 64,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            },
+            {
+              "writes": 128,
+              "reach": 0,
+              "mean_bits_per_write_if_reached": null
+            }
+          ],
+          "verified_writes": 27812,
+          "verified_side_bits": 47036,
+          "mean_length": 3.39501953125,
+          "median_length": 2.0,
+          "max_observed": 42,
+          "full_frames": 0,
+          "mean_bits_per_trace": 5.74169921875,
+          "positive_side_traces": 3947,
+          "bits_per_emitted_write": 1.6912124262908097,
+          "past_39": 1,
+          "longest_traces": [
+            {
+              "stream": 1526,
+              "writes": 42,
+              "side_bits": 113,
+              "accepted_tail": [
+                {
+                  "write": 39,
+                  "byte": "79",
+                  "low": "99b58",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 40,
+                  "byte": "62",
+                  "low": "52fd0",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 41,
+                  "byte": "41",
+                  "low": "50fa9",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 42,
+                  "byte": "d0",
+                  "low": "54eb8",
+                  "low_flips": 4,
+                  "side_bits": 7
+                }
+              ],
+              "stopped_at": {
+                "write": 43,
+                "byte": "9f",
+                "crc_before": "e629",
+                "crc_after": "c6be",
+                "chosen_low": "54eb8",
+                "targets": [
+                  "4b15b",
+                  "9f425",
+                  "f830b"
+                ],
+                "distances_from_chosen": [
+                  14,
+                  12,
+                  12
+                ],
+                "reachable_distances": {
+                  "54eb8": [
+                    14,
+                    12,
+                    12
+                  ]
+                }
+              },
+              "exact_longest_from_start": 42
+            },
+            {
+              "stream": 8038,
+              "writes": 37,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 34,
+                  "byte": "7c",
+                  "low": "95a3c",
+                  "low_flips": 6,
+                  "side_bits": 5
+                },
+                {
+                  "write": 35,
+                  "byte": "26",
+                  "low": "13dac",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "c8",
+                  "low": "38fc8",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 37,
+                  "byte": "2e",
+                  "low": "a9ac9",
+                  "low_flips": 6,
+                  "side_bits": 5
+                }
+              ],
+              "stopped_at": {
+                "write": 38,
+                "byte": "82",
+                "crc_before": "e691",
+                "crc_after": "bd22",
+                "chosen_low": "a9ac9",
+                "targets": [
+                  "479d1",
+                  "9c51d",
+                  "f344a"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  10
+                ],
+                "reachable_distances": {
+                  "a9ac9": [
+                    10,
+                    12,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 37
+            },
+            {
+              "stream": 5268,
+              "writes": 36,
+              "side_bits": 62,
+              "accepted_tail": [
+                {
+                  "write": 33,
+                  "byte": "bf",
+                  "low": "943ba",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "ac",
+                  "low": "866e3",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 35,
+                  "byte": "d2",
+                  "low": "25e66",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 36,
+                  "byte": "93",
+                  "low": "05dd5",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 37,
+                "byte": "37",
+                "crc_before": "0627",
+                "crc_after": "0172",
+                "chosen_low": "05dd5",
+                "targets": [
+                  "02bbe",
+                  "5ce0b",
+                  "b2369"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  12,
+                  14
+                ],
+                "reachable_distances": {
+                  "05dd5": [
+                    10,
+                    12,
+                    14
+                  ]
+                }
+              },
+              "exact_longest_from_start": 36
+            },
+            {
+              "stream": 3701,
+              "writes": 35,
+              "side_bits": 54,
+              "accepted_tail": [
+                {
+                  "write": 32,
+                  "byte": "a7",
+                  "low": "c66b4",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 33,
+                  "byte": "b1",
+                  "low": "e6447",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 34,
+                  "byte": "63",
+                  "low": "e7107",
+                  "low_flips": 4,
+                  "side_bits": 7
+                },
+                {
+                  "write": 35,
+                  "byte": "bc",
+                  "low": "5d20f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 36,
+                "byte": "21",
+                "crc_before": "0243",
+                "crc_after": "5701",
+                "chosen_low": "5d20f",
+                "targets": [
+                  "257e8",
+                  "78761",
+                  "cee14"
+                ],
+                "distances_from_chosen": [
+                  12,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "5d20f": [
+                    12,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 35
+            },
+            {
+              "stream": 5248,
+              "writes": 32,
+              "side_bits": 55,
+              "accepted_tail": [
+                {
+                  "write": 29,
+                  "byte": "36",
+                  "low": "637a2",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 30,
+                  "byte": "6d",
+                  "low": "25e2b",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 31,
+                  "byte": "de",
+                  "low": "9622f",
+                  "low_flips": 8,
+                  "side_bits": 0
+                },
+                {
+                  "write": 32,
+                  "byte": "56",
+                  "low": "c86ad",
+                  "low_flips": 8,
+                  "side_bits": 0
+                }
+              ],
+              "stopped_at": {
+                "write": 33,
+                "byte": "8a",
+                "crc_before": "40d1",
+                "crc_after": "a906",
+                "chosen_low": "c86ad",
+                "targets": [
+                  "3f02d",
+                  "9651d",
+                  "eb145"
+                ],
+                "distances_from_chosen": [
+                  10,
+                  10,
+                  10
+                ],
+                "reachable_distances": {
+                  "1cccb": [
+                    10,
+                    10,
+                    14
+                  ],
+                  "c86ad": [
+                    10,
+                    10,
+                    10
+                  ]
+                }
+              },
+              "exact_longest_from_start": 32
+            }
+          ],
+          "offline_bits_per_same_write": 1.7726520926218898,
+          "fraction_of_offline_bits": 0.9540577270237927,
+          "paired_gain_in_writes": 0.15283203125,
+          "paired_gain_se": 0.013237786619344423
+        }
+      ],
+      "winner_comparisons": [
+        {
+          "stream": 1526,
+          "replays": [
+            {
+              "lookahead": 2,
+              "length": 42,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 3,
+              "length": 42,
+              "first_loss_of_depth": null
+            },
+            {
+              "lookahead": 4,
+              "length": 42,
+              "first_loss_of_depth": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

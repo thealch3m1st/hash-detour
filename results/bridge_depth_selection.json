@@ -1,0 +1,3458 @@
+{
+  "train": [
+    {
+      "job": [
+        24,
+        8,
+        "1",
+        4471
+      ],
+      "methods": {
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.000750494588562859,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0020477450016187504,
+          "stored_amplitudes": 8208,
+          "peak_mib": 35.83984375,
+          "worker_wall_s": 0.059215291010332294
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.0179349810059648,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.0007504945885629604,
+          "tile": 2048,
+          "peak_mib": 38.88671875,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 0.07540611100557726
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.0007504945885627584,
+          "seconds": 0.0019455279980320483,
+          "peak_mib": 35.83203125,
+          "worker_wall_s": 0.06081252500007395
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.000750494588562689,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.0022208789887372404,
+          "stored_amplitudes": 8208,
+          "peak_mib": 36.46875,
+          "worker_wall_s": 0.06110007400275208
+        }
+      }
+    },
+    {
+      "job": [
+        24,
+        16,
+        "3",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05675004499789793
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.01429899390687479,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0027360550011508167,
+          "stored_amplitudes": 12288,
+          "peak_mib": 35.9375,
+          "worker_wall_s": 0.06014323799172416
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 1.0368991839932278,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            30,
+            32,
+            32,
+            59,
+            55,
+            55,
+            53,
+            54,
+            55,
+            56,
+            55,
+            56
+          ],
+          "endpoint_x": -0.014200431153544753,
+          "tile": 2048,
+          "peak_mib": 77.65625,
+          "fidelity_floor": 0.9967466946931256,
+          "worker_wall_s": 1.0985014750040136
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.014298993906874884,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.002943035011412576,
+          "stored_amplitudes": 12288,
+          "peak_mib": 37.03125,
+          "worker_wall_s": 0.06106333500065375
+        }
+      }
+    },
+    {
+      "job": [
+        24,
+        6,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.019979102418971023,
+          "seconds": 0.01618634699843824,
+          "peak_mib": 36.375,
+          "worker_wall_s": 0.07394503100658767
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.08252735999121796,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.01997910241897094,
+          "tile": 2048,
+          "peak_mib": 61.98046875,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 0.1410046350065386
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.057161463002557866
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.019979102418971016,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            64,
+            32
+          ],
+          "seconds": 1.3850649879896082,
+          "stored_amplitudes": 8394752,
+          "peak_mib": 175.2734375,
+          "worker_wall_s": 1.4565639159991406
+        }
+      }
+    },
+    {
+      "job": [
+        24,
+        8,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05593163600133266
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.7071776410011807,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            124,
+            239
+          ],
+          "endpoint_x": -0.04701029644716533,
+          "tile": 2048,
+          "peak_mib": 141.75,
+          "fidelity_floor": 0.9996863018582458,
+          "worker_wall_s": 0.7673074369959068
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.04699985818105976,
+          "seconds": 0.9045806619978976,
+          "peak_mib": 42.01171875,
+          "worker_wall_s": 0.962562758999411
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.046999858181059714,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 3.7495588890014915,
+          "stored_amplitudes": 16777728,
+          "peak_mib": 302.99609375,
+          "worker_wall_s": 3.8104196630010847
+        }
+      }
+    },
+    {
+      "job": [
+        30,
+        8,
+        "1",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.23819277719569443,
+          "seconds": 0.020456712998566218,
+          "peak_mib": 39.19140625,
+          "worker_wall_s": 0.078194796005846
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.11974921500950586,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.2381927771956967,
+          "tile": 2048,
+          "peak_mib": 47.69140625,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 0.1778548900038004
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.23819277719569476,
+          "fidelity_floor": 1.0,
+          "seconds": 0.017988367995712906,
+          "stored_amplitudes": 65552,
+          "peak_mib": 40.078125,
+          "worker_wall_s": 0.07589059400197584
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.23819277719569468,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.020068072000867687,
+          "stored_amplitudes": 65552,
+          "peak_mib": 40.9375,
+          "worker_wall_s": 0.07987054499972146
+        }
+      }
+    },
+    {
+      "job": [
+        30,
+        16,
+        "3",
+        4471
+      ],
+      "methods": {
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.030141546157689714,
+          "fidelity_floor": 1.0,
+          "seconds": 0.019344534011906944,
+          "stored_amplitudes": 69632,
+          "peak_mib": 39.96484375,
+          "worker_wall_s": 0.07639385900984053
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05592768000497017
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 8.2197288210009,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            30,
+            32,
+            31,
+            58,
+            58,
+            59,
+            58,
+            59,
+            60,
+            59,
+            58,
+            59
+          ],
+          "endpoint_x": -0.030001896920381986,
+          "tile": 2048,
+          "peak_mib": 237.23046875,
+          "fidelity_floor": 0.9963788800061171,
+          "worker_wall_s": 8.282122356002219
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.03014154615768974,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.02062919200398028,
+          "stored_amplitudes": 69632,
+          "peak_mib": 40.65234375,
+          "worker_wall_s": 0.07869066500279587
+        }
+      }
+    },
+    {
+      "job": [
+        30,
+        6,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05710639500466641
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.015208276550930513,
+          "seconds": 0.032249473995761946,
+          "peak_mib": 39.578125,
+          "worker_wall_s": 0.09086603600007948
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.5172836630081292,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.015208276550930475,
+          "tile": 2048,
+          "peak_mib": 151.6328125,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 0.5786772459978238
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.015208276550930551,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            32
+          ],
+          "seconds": 0.4065013880026527,
+          "stored_amplitudes": 2121728,
+          "peak_mib": 81.96484375,
+          "worker_wall_s": 0.46780871000373736
+        }
+      }
+    },
+    {
+      "job": [
+        30,
+        8,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.0064581997325234945,
+          "seconds": 0.7118939969950588,
+          "peak_mib": 44.5,
+          "worker_wall_s": 0.7708027439948637
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 4.673814805006259,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            121,
+            230
+          ],
+          "endpoint_x": 0.006459793815402136,
+          "tile": 2048,
+          "peak_mib": 468.51171875,
+          "fidelity_floor": 0.9996361960717387,
+          "worker_wall_s": 4.73538162499608
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05761848700058181
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.06193163100397214
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        16,
+        "1",
+        4471
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.9343165320024127,
+          "stored_terms": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.4187606522663098,
+          "tile": 2048,
+          "peak_mib": 80.7578125,
+          "fidelity_floor": 0.9998678063655237,
+          "worker_wall_s": 0.9926508959906641
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.41836751013935347,
+          "seconds": 0.09128486800182145,
+          "peak_mib": 46.6328125,
+          "worker_wall_s": 0.15126820899604354
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.4183675101393534,
+          "fidelity_floor": 1.0,
+          "seconds": 0.09246025099128019,
+          "stored_amplitudes": 262160,
+          "peak_mib": 54.890625,
+          "worker_wall_s": 0.15373055200325325
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.41836751013935325,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.09970082200015895,
+          "stored_amplitudes": 262160,
+          "peak_mib": 53.77734375,
+          "worker_wall_s": 0.16116947600676212
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        16,
+        "4",
+        4471
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            56,
+            62
+          ],
+          "worker_wall_s": 5.267331759998342
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.0562885940016713
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.003450987813588235,
+          "fidelity_floor": 1.0,
+          "seconds": 0.10184881299210247,
+          "stored_amplitudes": 327680,
+          "peak_mib": 54.62890625,
+          "worker_wall_s": 0.15954657700785901
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.003450987813588323,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            8
+          ],
+          "seconds": 0.10226016599335708,
+          "stored_amplitudes": 229376,
+          "peak_mib": 53.48828125,
+          "worker_wall_s": 0.1644613800017396
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        6,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.07176672248750189,
+          "seconds": 0.11921399299171753,
+          "peak_mib": 48.76171875,
+          "worker_wall_s": 0.17814119200920686
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05691930899047293
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 2.11320298499777,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": -0.07176672248750182,
+          "tile": 2048,
+          "peak_mib": 391.6796875,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 2.174173631006852
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.07176672248750189,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            64,
+            32
+          ],
+          "seconds": 0.7817085720016621,
+          "stored_amplitudes": 8585216,
+          "peak_mib": 185.9765625,
+          "worker_wall_s": 0.8441557869955432
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "fresh",
+        4471
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.2038852669938933
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.0050848476648696185,
+          "seconds": 0.8385470530047314,
+          "peak_mib": 50.5859375,
+          "worker_wall_s": 0.8975004480016651
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05866992300434504
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.05791431599936914
+        }
+      }
+    },
+    {
+      "job": [
+        24,
+        7,
+        "neighbor",
+        4471
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.07845834835099685,
+          "seconds": 0.08279660399421118,
+          "peak_mib": 38.13671875,
+          "worker_wall_s": 0.14078764400619548
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.07845834835099691,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.06359992400393821,
+          "stored_amplitudes": 262400,
+          "peak_mib": 51.33203125,
+          "worker_wall_s": 0.1227420370123582
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.24947649199748412,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63,
+            117
+          ],
+          "endpoint_x": 0.07849337671977638,
+          "tile": 2048,
+          "peak_mib": 84.2890625,
+          "fidelity_floor": 0.9996812500431425,
+          "worker_wall_s": 0.3092097970074974
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05775849299971014
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        7,
+        "neighbor",
+        4471
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.06054735399084166
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.2836126389884157
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.06879438174775249,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.13422452799568418,
+          "stored_amplitudes": 270336,
+          "peak_mib": 61.625,
+          "worker_wall_s": 0.19439910900837276
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.06879438174775225,
+          "seconds": 0.19251584699668456,
+          "peak_mib": 47.796875,
+          "worker_wall_s": 0.2548859750095289
+        }
+      }
+    },
+    {
+      "job": [
+        34,
+        9,
+        "neighbor",
+        4471
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.1284512569982326
+        },
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.012369886011584
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05752738899900578
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.04252199743529608,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.7550601499970071,
+          "stored_amplitudes": 4196352,
+          "peak_mib": 123.453125,
+          "worker_wall_s": 0.8161172269901726
+        }
+      }
+    }
+  ],
+  "test": [
+    {
+      "job": [
+        16,
+        12,
+        "3",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.043670286002452485,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            15,
+            25,
+            40,
+            44,
+            52,
+            49,
+            48,
+            49,
+            46
+          ],
+          "endpoint_x": 0.005770794977214348,
+          "tile": 64,
+          "peak_mib": 41.74609375,
+          "fidelity_floor": 0.9948869327023776,
+          "verified_fidelity": 0.9995491557721954,
+          "worker_wall_s": 0.19909643300343305
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.005379874069709721,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0010473430011188611,
+          "stored_amplitudes": 4608,
+          "peak_mib": 35.7578125,
+          "reconstruction_error": 9.608684373006924E-16,
+          "worker_wall_s": 0.17997045900847297
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05958749100682326
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.005379874069709915,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.0012753650080412626,
+          "stored_amplitudes": 4608,
+          "peak_mib": 36.40234375,
+          "reconstruction_error": 1.946063837820216E-15,
+          "worker_wall_s": 0.1701418150041718
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.0011643820034805685,
+        "endpoint": 0.00019234699720982462
+      }
+    },
+    {
+      "job": [
+        16,
+        12,
+        "3",
+        5171
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.056218582001747563
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.1301947391076184,
+          "fidelity_floor": 1.0,
+          "seconds": 0.001116739003919065,
+          "stored_amplitudes": 4608,
+          "peak_mib": 35.75390625,
+          "reconstruction_error": 1.0103092202899054E-15,
+          "worker_wall_s": 0.16638639899611007
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.023584956987178884,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            16,
+            24,
+            31,
+            30,
+            32,
+            32,
+            32,
+            32
+          ],
+          "endpoint_x": -0.1298059593425861,
+          "tile": 64,
+          "peak_mib": 39.5,
+          "fidelity_floor": 0.9996839876660333,
+          "verified_fidelity": 0.9998777468697713,
+          "worker_wall_s": 0.16115042800083756
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.1301947391076185,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            4
+          ],
+          "seconds": 0.0010862399940378964,
+          "stored_amplitudes": 2432,
+          "peak_mib": 36.5859375,
+          "reconstruction_error": 1.4380577054579822E-15,
+          "worker_wall_s": 0.17570181499468163
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00015794500359334052,
+        "endpoint": 0.00013927699183113873
+      }
+    },
+    {
+      "job": [
+        16,
+        12,
+        "3",
+        6311
+      ],
+      "methods": {
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.008962676299675459,
+          "fidelity_floor": 1.0,
+          "seconds": 0.001074457002687268,
+          "stored_amplitudes": 4608,
+          "peak_mib": 35.54296875,
+          "reconstruction_error": 9.737337060124472E-16,
+          "worker_wall_s": 0.1670931459957501
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.055297236001933925
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.0530875999975251,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            30,
+            51,
+            50,
+            54,
+            59,
+            53,
+            54,
+            56
+          ],
+          "endpoint_x": 0.008831755643119386,
+          "tile": 64,
+          "peak_mib": 43.39453125,
+          "fidelity_floor": 0.996336343839493,
+          "verified_fidelity": 0.999508452677038,
+          "worker_wall_s": 0.14586334599880502
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.00896267629967548,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.0012462050071917474,
+          "stored_amplitudes": 4608,
+          "peak_mib": 36.4765625,
+          "reconstruction_error": 1.5882778385838699E-15,
+          "worker_wall_s": 0.16967025899793953
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00013168099394533783,
+        "endpoint": 0.00012426100147422403
+      }
+    },
+    {
+      "job": [
+        16,
+        8,
+        "fresh",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.05350409999664407,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63,
+            117,
+            202
+          ],
+          "endpoint_x": -0.1990132183169804,
+          "tile": 64,
+          "peak_mib": 52.13671875,
+          "fidelity_floor": 0.9992289936335258,
+          "verified_fidelity": 0.9997388540440291,
+          "worker_wall_s": 0.1383415329910349
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.19898948675772263,
+          "seconds": 0.9514268110069679,
+          "peak_mib": 41.23828125,
+          "dense_readout_error": 1.1102230246251565E-16,
+          "worker_wall_s": 1.067117890008376
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.19898948675772232,
+          "fidelity_floor": 1.0,
+          "seconds": 0.030005885011632927,
+          "stored_amplitudes": 65538,
+          "peak_mib": 41.46484375,
+          "reconstruction_error": 8.412538326778007E-16,
+          "worker_wall_s": 0.1498289279988967
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.19898948675772274,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            1,
+            1
+          ],
+          "seconds": 0.032811390003189445,
+          "stored_amplitudes": 65538,
+          "peak_mib": 41.7734375,
+          "reconstruction_error": 7.164018172124827E-16,
+          "worker_wall_s": 0.1797571759962011
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00011301400081720203,
+        "endpoint": 0.00011834899487439543
+      }
+    },
+    {
+      "job": [
+        16,
+        8,
+        "fresh",
+        5171
+      ],
+      "methods": {
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.15951115547288489,
+          "fidelity_floor": 1.0,
+          "seconds": 0.02984342099807691,
+          "stored_amplitudes": 65538,
+          "peak_mib": 41.2265625,
+          "reconstruction_error": 8.076672902752724E-16,
+          "worker_wall_s": 0.15059440000914037
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.15951115547288477,
+          "seconds": 0.9489221499970881,
+          "peak_mib": 41.24609375,
+          "dense_readout_error": 1.942890293094024E-16,
+          "worker_wall_s": 1.0638555610057665
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.05180321299121715,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            60,
+            114,
+            194
+          ],
+          "endpoint_x": 0.15952783561568992,
+          "tile": 64,
+          "peak_mib": 51.83203125,
+          "fidelity_floor": 0.9992201673586336,
+          "verified_fidelity": 0.9997412016099463,
+          "worker_wall_s": 0.136879843994393
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.1595111554728848,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            1,
+            1
+          ],
+          "seconds": 0.03271647299698088,
+          "stored_amplitudes": 65538,
+          "peak_mib": 41.640625,
+          "reconstruction_error": 8.830521996578019E-16,
+          "worker_wall_s": 0.18044082200503908
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00011292099952697754,
+        "endpoint": 0.00011915800860151649
+      }
+    },
+    {
+      "job": [
+        16,
+        8,
+        "fresh",
+        6311
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.03872762780250685,
+          "seconds": 0.9312148650060408,
+          "peak_mib": 41.3359375,
+          "dense_readout_error": 3.469446951953614E-17,
+          "worker_wall_s": 1.0486313400033396
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.038727627802506825,
+          "fidelity_floor": 1.0,
+          "seconds": 0.029965657988213934,
+          "stored_amplitudes": 65538,
+          "peak_mib": 40.89453125,
+          "reconstruction_error": 7.602154208835594E-16,
+          "worker_wall_s": 0.15194740300648846
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.05743859200447332,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            124,
+            222
+          ],
+          "endpoint_x": -0.03874941586546871,
+          "tile": 64,
+          "peak_mib": 53.34375,
+          "fidelity_floor": 0.9996133690103399,
+          "verified_fidelity": 0.9998060889629153,
+          "worker_wall_s": 0.14284997098729946
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.03872762780250684,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            1,
+            1
+          ],
+          "seconds": 0.032030525006121024,
+          "stored_amplitudes": 65538,
+          "peak_mib": 41.5,
+          "reconstruction_error": 7.215593295039118E-16,
+          "worker_wall_s": 0.17641634099709336
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00013863699859939516,
+        "endpoint": 0.00011606400948949158
+      }
+    },
+    {
+      "job": [
+        30,
+        16,
+        "4",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "deadline",
+          "in_progress_at_stop": 10,
+          "worker_wall_s": 10.01180087600369
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.06702055835961362,
+          "fidelity_floor": 1.0,
+          "seconds": 0.04064746499352623,
+          "stored_amplitudes": 131072,
+          "peak_mib": 43.375,
+          "worker_wall_s": 0.09901146199263167
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05669733599643223
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.0670205583596136,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.049915798008441925,
+          "stored_amplitudes": 131072,
+          "peak_mib": 42.77734375,
+          "worker_wall_s": 0.11018216398952063
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00014860800001770258,
+        "endpoint": 0.00014507399464491755
+      }
+    },
+    {
+      "job": [
+        30,
+        16,
+        "4",
+        5171
+      ],
+      "methods": {
+        "tiled": {
+          "status": "deadline",
+          "in_progress_at_stop": 12,
+          "worker_wall_s": 10.006955862991163
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05952275299932808
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.2461994721073816,
+          "fidelity_floor": 1.0,
+          "seconds": 0.03877285300404765,
+          "stored_amplitudes": 131072,
+          "peak_mib": 43.05859375,
+          "worker_wall_s": 0.09611755999503657
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.2461994721073812,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.04750156600493938,
+          "stored_amplitudes": 131072,
+          "peak_mib": 43.34765625,
+          "worker_wall_s": 0.10813021499780007
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.0001470340066589415,
+        "endpoint": 0.0001475040044169873
+      }
+    },
+    {
+      "job": [
+        30,
+        16,
+        "4",
+        6311
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.059100407001096755
+        },
+        "tiled": {
+          "status": "deadline",
+          "in_progress_at_stop": 11,
+          "worker_wall_s": 10.006121364000137
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.010290941424270669,
+          "fidelity_floor": 1.0,
+          "seconds": 0.04079776199068874,
+          "stored_amplitudes": 131072,
+          "peak_mib": 43.5390625,
+          "worker_wall_s": 0.09930219499801751
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.010290941424270662,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.048905679999734275,
+          "stored_amplitudes": 131072,
+          "peak_mib": 43.05078125,
+          "worker_wall_s": 0.11006921900843736
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00014712900156155229,
+        "endpoint": 0.0001449190021958202
+      }
+    },
+    {
+      "job": [
+        30,
+        7,
+        "fresh",
+        4927
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05665975800366141
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 1.8831928280123975,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            126
+          ],
+          "endpoint_x": -0.0036034921866184987,
+          "tile": 2048,
+          "peak_mib": 240.546875,
+          "fidelity_floor": 0.9999095461603695,
+          "worker_wall_s": 1.942300676004379
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.003601750912447745,
+          "seconds": 0.09895898499235045,
+          "peak_mib": 40.08984375,
+          "worker_wall_s": 0.15805898800317664
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "worker_wall_s": 0.05985578600666486
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00010834999557118863,
+        "endpoint": 0.00011756499588955194
+      }
+    },
+    {
+      "job": [
+        30,
+        7,
+        "fresh",
+        5171
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.057601063992478885
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 1.8528499380045105,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            126
+          ],
+          "endpoint_x": -0.013452705454897627,
+          "tile": 2048,
+          "peak_mib": 240.5859375,
+          "fidelity_floor": 0.9999061897801819,
+          "worker_wall_s": 1.9160288220009534
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.013454968787279293,
+          "seconds": 0.0985259619919816,
+          "peak_mib": 40.21484375,
+          "worker_wall_s": 0.15748348599299788
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.01345496878727931,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            64,
+            32
+          ],
+          "seconds": 6.963760611994076,
+          "stored_amplitudes": 33579008,
+          "peak_mib": 563.06640625,
+          "worker_wall_s": 7.0239950220129685
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.0001284159952774644,
+        "endpoint": 0.00013113199383951724
+      }
+    },
+    {
+      "job": [
+        30,
+        7,
+        "fresh",
+        6311
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.059892354998737574
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 1.851103056993452,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            127
+          ],
+          "endpoint_x": 0.10073881113154187,
+          "tile": 2048,
+          "peak_mib": 241.36328125,
+          "fidelity_floor": 0.9999366952330969,
+          "worker_wall_s": 1.9114540870068595
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.10071910697877873,
+          "seconds": 0.10430419800104573,
+          "peak_mib": 40.2109375,
+          "worker_wall_s": 0.16159847300150432
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.10071910697877884,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            32,
+            32
+          ],
+          "seconds": 3.530442369010416,
+          "stored_amplitudes": 16793600,
+          "peak_mib": 306.50390625,
+          "worker_wall_s": 3.5913156060123583
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.0001145330024883151,
+        "endpoint": 0.0001250729983439669
+      }
+    },
+    {
+      "job": [
+        30,
+        8,
+        "fresh",
+        4927
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.15022531883931534,
+          "seconds": 0.7444223780039465,
+          "peak_mib": 44.546875,
+          "worker_wall_s": 0.8029883069975767
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 5.19414906098973,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            126,
+            241
+          ],
+          "endpoint_x": 0.15025783603672774,
+          "tile": 2048,
+          "peak_mib": 477.04296875,
+          "fidelity_floor": 0.9996300750717698,
+          "worker_wall_s": 5.258302628993988
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05872580500727054
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "worker_wall_s": 0.05759643801138736
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011218000145163387,
+        "endpoint": 0.00012748100562021136
+      }
+    },
+    {
+      "job": [
+        30,
+        8,
+        "fresh",
+        5171
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.058530570997390896
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.15111332041156378,
+          "seconds": 0.7400146380095975,
+          "peak_mib": 44.515625,
+          "worker_wall_s": 0.8005268959968816
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 5.290307752002263,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            126,
+            246
+          ],
+          "endpoint_x": 0.15114476682520628,
+          "tile": 2048,
+          "peak_mib": 482.4765625,
+          "fidelity_floor": 0.9996485523976705,
+          "worker_wall_s": 5.355637493004906
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.05618830899766181
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011496500519569963,
+        "endpoint": 0.00012404000153765082
+      }
+    },
+    {
+      "job": [
+        30,
+        8,
+        "fresh",
+        6311
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 5.177699406005559,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64,
+            127,
+            249
+          ],
+          "endpoint_x": 0.005049477250442564,
+          "tile": 2048,
+          "peak_mib": 487.5078125,
+          "fidelity_floor": 0.9996854262674321,
+          "worker_wall_s": 5.241615343009471
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.00504862315216565,
+          "seconds": 0.7188737510005012,
+          "peak_mib": 45.0625,
+          "worker_wall_s": 0.7772826700092992
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05712543099070899
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.05755106499418616
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011027901200577617,
+        "endpoint": 0.0001222889986820519
+      }
+    },
+    {
+      "job": [
+        34,
+        64,
+        "1",
+        4927
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.4410044009747108,
+          "seconds": 0.09618526199483313,
+          "peak_mib": 46.97265625,
+          "worker_wall_s": 0.15590512700146064
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.44100440097471005,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.09020406199852005,
+          "stored_amplitudes": 262160,
+          "peak_mib": 55.1875,
+          "worker_wall_s": 0.15245971200056374
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 3.9720871449972037,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.4410044009747096,
+          "tile": 2048,
+          "peak_mib": 87.8203125,
+          "fidelity_floor": 1.0,
+          "worker_wall_s": 4.032311055998434
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.44100440097470933,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.09806567600753624,
+          "stored_amplitudes": 262160,
+          "peak_mib": 53.78125,
+          "worker_wall_s": 0.1596040809963597
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00023084301210474223,
+        "endpoint": 0.0002452389890095219
+      }
+    },
+    {
+      "job": [
+        34,
+        64,
+        "1",
+        5171
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 3.886147480996442,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            4
+          ],
+          "endpoint_x": 0.4553306626723656,
+          "tile": 2048,
+          "peak_mib": 88.23828125,
+          "fidelity_floor": 0.9999981226388457,
+          "worker_wall_s": 3.9457272110012127
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.4553272552612919,
+          "seconds": 0.09113482899556402,
+          "peak_mib": 46.69140625,
+          "worker_wall_s": 0.1488335579924751
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.45532725526129236,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.08933261899801437,
+          "stored_amplitudes": 262160,
+          "peak_mib": 52.9765625,
+          "worker_wall_s": 0.14813260700611863
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.4553272552612913,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.0902709119982319,
+          "stored_amplitudes": 262160,
+          "peak_mib": 51.58203125,
+          "worker_wall_s": 0.1527249490027316
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00022930600971449167,
+        "endpoint": 0.00023262998729478568
+      }
+    },
+    {
+      "job": [
+        34,
+        64,
+        "1",
+        6311
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 3.841819523993763,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.05161697546762394,
+          "tile": 2048,
+          "peak_mib": 88.13671875,
+          "fidelity_floor": 0.9999983552054232,
+          "worker_wall_s": 3.903971683990676
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.05161676433344996,
+          "seconds": 0.09262976099853404,
+          "peak_mib": 47.0859375,
+          "worker_wall_s": 0.15524307799933013
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.05161676433344911,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.09111123099864926,
+          "stored_amplitudes": 262160,
+          "peak_mib": 55.05859375,
+          "worker_wall_s": 0.15245184500236064
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.051616764333448736,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            2,
+            2
+          ],
+          "seconds": 0.09854142098629382,
+          "stored_amplitudes": 262160,
+          "peak_mib": 54.08984375,
+          "worker_wall_s": 0.15831505101232324
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.0002628219954203814,
+        "endpoint": 0.00023626598704140633
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "3",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            57
+          ],
+          "worker_wall_s": 1.9556603530072607
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.03500794275933479,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.09155081400240306,
+          "stored_amplitudes": 266240,
+          "peak_mib": 54.8515625,
+          "worker_wall_s": 0.15002187099889852
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.056472042997484095
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.03500794275933484,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.09941690700361505,
+          "stored_amplitudes": 266240,
+          "peak_mib": 53.78125,
+          "worker_wall_s": 0.16189648400177248
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00018544199701864272,
+        "endpoint": 0.00017662601021584123
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "3",
+        5171
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.058577725998475216
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.12604522651216518,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.0935127340053441,
+          "stored_amplitudes": 266240,
+          "peak_mib": 54.875,
+          "worker_wall_s": 0.15618600499874447
+        },
+        "tiled": {
+          "status": "deadline",
+          "in_progress_at_stop": 10,
+          "worker_wall_s": 10.01012682399596
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.1260452265121652,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.09403490700060502,
+          "stored_amplitudes": 266240,
+          "peak_mib": 53.984375,
+          "worker_wall_s": 0.1558919090020936
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00017875799676403403,
+        "endpoint": 0.000177091991645284
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "3",
+        6311
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05860085799940862
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            60
+          ],
+          "worker_wall_s": 2.133649377996335
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.04509690436352666,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.09803822600224521,
+          "stored_amplitudes": 266240,
+          "peak_mib": 55.0859375,
+          "worker_wall_s": 0.16042934800498188
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.04509690436352684,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            8,
+            8
+          ],
+          "seconds": 0.09967839599994477,
+          "stored_amplitudes": 266240,
+          "peak_mib": 53.9921875,
+          "worker_wall_s": 0.16178055500495248
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00018266700499225408,
+        "endpoint": 0.00017777600442059338
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "4",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.0873516260035103
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.06415547899827703,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.11092976400686894,
+          "stored_amplitudes": 327680,
+          "peak_mib": 55.453125,
+          "worker_wall_s": 0.17030255899589974
+        },
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05701217500609346
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.06415547899827706,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.1157448019948788,
+          "stored_amplitudes": 327680,
+          "peak_mib": 54.015625,
+          "worker_wall_s": 0.17797990300459787
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00017691700486466289,
+        "endpoint": 0.00017240000306628644
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "4",
+        5171
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.055802262999350205
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.013405569058841578,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.1065405660046963,
+          "stored_amplitudes": 327680,
+          "peak_mib": 55.0390625,
+          "worker_wall_s": 0.16452217500773259
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.0974483210011385
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.013405569058841566,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.10781118400336709,
+          "stored_amplitudes": 327680,
+          "peak_mib": 53.72265625,
+          "worker_wall_s": 0.16821801700280048
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00017993099754676223,
+        "endpoint": 0.00017992500215768814
+      }
+    },
+    {
+      "job": [
+        34,
+        32,
+        "4",
+        6311
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "unsupported topology",
+          "worker_wall_s": 0.05623475699394476
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "worker_wall_s": 2.2239251590071945
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": 0.015462417761732107,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.10502286101109348,
+          "stored_amplitudes": 327680,
+          "peak_mib": 55.1953125,
+          "worker_wall_s": 0.1638545339956181
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.015462417761732156,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            16,
+            16
+          ],
+          "seconds": 0.1087356680072844,
+          "stored_amplitudes": 327680,
+          "peak_mib": 53.65625,
+          "worker_wall_s": 0.16763264499604702
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.0001796930009732023,
+        "endpoint": 0.00017938000382855535
+      }
+    },
+    {
+      "job": [
+        34,
+        7,
+        "fresh",
+        4927
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.1632391919993097
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.06422423318869001,
+          "seconds": 0.17852840000705328,
+          "peak_mib": 47.94140625,
+          "worker_wall_s": 0.2377997310104547
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05790578399319202
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.06422423318869014,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            64,
+            32
+          ],
+          "seconds": 3.452842819999205,
+          "stored_amplitudes": 33652736,
+          "peak_mib": 569.61328125,
+          "worker_wall_s": 3.514627893004217
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00013117199705448002,
+        "endpoint": 0.0001373269915347919
+      }
+    },
+    {
+      "job": [
+        34,
+        7,
+        "fresh",
+        5171
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.059045590009191073
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.01036461887272343,
+          "seconds": 0.1790201120020356,
+          "peak_mib": 48.0703125,
+          "worker_wall_s": 0.23789083999872673
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.1845530169957783
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "worker_wall_s": 0.060289211993222125
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011571199866011739,
+        "endpoint": 0.00012064600014127791
+      }
+    },
+    {
+      "job": [
+        34,
+        7,
+        "fresh",
+        6311
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.0027368837724666122,
+          "seconds": 0.17876091699872632,
+          "peak_mib": 47.66015625,
+          "worker_wall_s": 0.23922712499916088
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05995231099950615
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.2102086700033396
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.00273688377246662,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            32,
+            32
+          ],
+          "seconds": 1.752596385005745,
+          "stored_amplitudes": 16842752,
+          "peak_mib": 312.1484375,
+          "worker_wall_s": 1.8126685930037638
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.0001209359907079488,
+        "endpoint": 0.00014385000395122916
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "fresh",
+        4927
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.0580633210047381
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.1478372709971154
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.050804144613115956,
+          "seconds": 0.7721605929982616,
+          "peak_mib": 50.70703125,
+          "worker_wall_s": 0.8312596029863926
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.05773976299678907
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011627200001385063,
+        "endpoint": 0.00012020599388051778
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "fresh",
+        5171
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.236050213003182
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.2646430564275443,
+          "seconds": 0.7771474540058989,
+          "peak_mib": 50.93359375,
+          "worker_wall_s": 0.8371282029984286
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.056414371996652335
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "worker_wall_s": 0.05692459500278346
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011741500929929316,
+        "endpoint": 0.0001312770036747679
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "fresh",
+        6311
+      ],
+      "methods": {
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.056749843002762645
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.0035824098544244972,
+          "seconds": 0.7774888290005038,
+          "peak_mib": 50.69140625,
+          "worker_wall_s": 0.8356143769924529
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "worker_wall_s": 2.1071128890034743
+        },
+        "spectral": {
+          "status": "workspace estimate",
+          "first_unfinished": 8,
+          "worker_wall_s": 0.05851248500403017
+        }
+      },
+      "selected": {
+        "state": "tiled",
+        "endpoint": "endpoint"
+      },
+      "routing_seconds": {
+        "state": 0.00011826200352516025,
+        "endpoint": 0.0001302150049014017
+      }
+    },
+    {
+      "job": [
+        16,
+        6,
+        "neighbor",
+        4927
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.002169881285964648,
+          "seconds": 0.01481170899933204,
+          "peak_mib": 36.703125,
+          "dense_readout_error": 1.5265566588595902E-16,
+          "worker_wall_s": 0.14748863400018308
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.007938566996017471,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            60
+          ],
+          "endpoint_x": -0.0021601792036895235,
+          "tile": 64,
+          "peak_mib": 38.48828125,
+          "fidelity_floor": 0.999688853653841,
+          "verified_fidelity": 0.9998439540775014,
+          "worker_wall_s": 0.13577732900739647
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.0021698812859646966,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.014034791995072737,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.453125,
+          "reconstruction_error": 2.264619280479164E-15,
+          "worker_wall_s": 0.1512827849946916
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.002169881285964641,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.009024951999890618,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.3125,
+          "reconstruction_error": 7.476864512161789E-16,
+          "worker_wall_s": 0.13894541500485502
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00014423299580812454,
+        "endpoint": 0.00011659800657071173
+      }
+    },
+    {
+      "job": [
+        16,
+        6,
+        "neighbor",
+        5171
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.0060592416855572645,
+          "seconds": 0.013818788997014053,
+          "peak_mib": 36.25,
+          "dense_readout_error": 1.9081958235744878E-17,
+          "worker_wall_s": 0.14386288401146885
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.0060592416855572324,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.009167390002403408,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.09765625,
+          "reconstruction_error": 8.165301277590466E-16,
+          "worker_wall_s": 0.14250549700227566
+        },
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.00826445099664852,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            61
+          ],
+          "endpoint_x": -0.006081127568489581,
+          "tile": 64,
+          "peak_mib": 38.91015625,
+          "fidelity_floor": 0.9999146564475919,
+          "verified_fidelity": 0.9999146564475937,
+          "worker_wall_s": 0.13828910900338087
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.006059241685557275,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.013297185010742396,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.42578125,
+          "reconstruction_error": 1.2109531825466137E-15,
+          "worker_wall_s": 0.15061200899071991
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00010613100312184542,
+        "endpoint": 0.0001135320053435862
+      }
+    },
+    {
+      "job": [
+        16,
+        6,
+        "neighbor",
+        6311
+      ],
+      "methods": {
+        "tiled": {
+          "status": "ok",
+          "seconds": 0.008476014001644216,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "endpoint_x": -0.027566711471270027,
+          "tile": 64,
+          "peak_mib": 39.25,
+          "fidelity_floor": 0.9999157313962591,
+          "verified_fidelity": 0.99991573139626,
+          "worker_wall_s": 0.14124614000320435
+        },
+        "active": {
+          "status": "ok",
+          "endpoint_x": -0.027567269535797915,
+          "fidelity_floor": 1,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.009001231999718584,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.16015625,
+          "reconstruction_error": 8.44671237212358E-16,
+          "worker_wall_s": 0.14383015500789043
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.027567269535797807,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.013482690003002062,
+          "stored_amplitudes": 65568,
+          "peak_mib": 40.6796875,
+          "reconstruction_error": 1.1380667378484233E-15,
+          "worker_wall_s": 0.1489955160068348
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.027567269535797995,
+          "seconds": 0.014610967991757207,
+          "peak_mib": 36.38671875,
+          "dense_readout_error": 4.5102810375396984E-17,
+          "worker_wall_s": 0.14662071800557896
+        }
+      },
+      "selected": {
+        "state": "active",
+        "endpoint": "active"
+      },
+      "routing_seconds": {
+        "state": 0.00010293400555383414,
+        "endpoint": 0.00011631900270003825
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "neighbor",
+        4927
+      ],
+      "methods": {
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.04349077303656242,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.2599712380033452,
+          "stored_amplitudes": 1052672,
+          "peak_mib": 73.46484375,
+          "worker_wall_s": 0.31941675700363703
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.057376961995032616
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.0972879299952183
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.043490773036562076,
+          "seconds": 0.7938069939991692,
+          "peak_mib": 50.7421875,
+          "worker_wall_s": 0.8542263300041668
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.0001274599926546216,
+        "endpoint": 0.0001297330018132925
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "neighbor",
+        5171
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.2149301519966684
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.2694335977679284,
+          "seconds": 0.7897043699922506,
+          "peak_mib": 50.6796875,
+          "worker_wall_s": 0.8497379339969484
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.2694335977679292,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.2628205170040019,
+          "stored_amplitudes": 1052672,
+          "peak_mib": 71.73828125,
+          "worker_wall_s": 0.3226249529980123
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05734488301095553
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00012555799912661314,
+        "endpoint": 0.00014516100054606795
+      }
+    },
+    {
+      "job": [
+        34,
+        8,
+        "neighbor",
+        6311
+      ],
+      "methods": {
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.007891836918767662,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.2579360739910044,
+          "stored_amplitudes": 1052672,
+          "peak_mib": 73.5,
+          "worker_wall_s": 0.31684783000673633
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05756826599827036
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": 0.00789183691876771,
+          "seconds": 0.7939140680100536,
+          "peak_mib": 50.5078125,
+          "worker_wall_s": 0.8536285129957832
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "worker_wall_s": 2.223926214996027
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.0001255999959539622,
+        "endpoint": 0.00013481300265993923
+      }
+    },
+    {
+      "job": [
+        34,
+        9,
+        "neighbor",
+        4927
+      ],
+      "methods": {
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.056080787862791644,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.7443566519941669,
+          "stored_amplitudes": 4196352,
+          "peak_mib": 123.20703125,
+          "worker_wall_s": 0.8060038289986551
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.057094839998171665
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.211085696995724
+        },
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.00495474600757
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00012911800877191126,
+        "endpoint": 0.00013739500718656927
+      }
+    },
+    {
+      "job": [
+        34,
+        9,
+        "neighbor",
+        5171
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.080698810998001
+        },
+        "endpoint": {
+          "status": "ok",
+          "endpoint_x": -0.14166847962563894,
+          "seconds": 9.506374824006343,
+          "peak_mib": 67.94921875,
+          "worker_wall_s": 9.56765419000294
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.056568141997558996
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.1416684796256403,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.745672827004455,
+          "stored_amplitudes": 4196352,
+          "peak_mib": 122.7890625,
+          "worker_wall_s": 0.8057426430023042
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.0001298040006076917,
+        "endpoint": 0.00013461700291372836
+      }
+    },
+    {
+      "job": [
+        34,
+        9,
+        "neighbor",
+        6311
+      ],
+      "methods": {
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "worker_wall_s": 2.099097732992959
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.006700460659139086,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 0.7626434139965568,
+          "stored_amplitudes": 4196352,
+          "peak_mib": 124.31640625,
+          "worker_wall_s": 0.8230837269948097
+        },
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.012404270004481
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.057925499000702985
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00013394400593824685,
+        "endpoint": 0.00013483599468600005
+      }
+    },
+    {
+      "job": [
+        34,
+        10,
+        "neighbor",
+        4927
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.011898374010343
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.05732409001211636
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.205419598001754
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.02270753723287512,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 2.747319368994795,
+          "stored_amplitudes": 16778240,
+          "peak_mib": 312.875,
+          "worker_wall_s": 2.8074685809988296
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00013068699627183378,
+        "endpoint": 0.000141914002597332
+      }
+    },
+    {
+      "job": [
+        34,
+        10,
+        "neighbor",
+        5171
+      ],
+      "methods": {
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.013452938990667
+        },
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": -0.18228477786433628,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 2.7175573940039612,
+          "stored_amplitudes": 16778240,
+          "peak_mib": 310.88671875,
+          "worker_wall_s": 2.7779649080039235
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.056690665005589835
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "worker_wall_s": 2.176502376998542
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00012897899432573467,
+        "endpoint": 0.00014014999032951891
+      }
+    },
+    {
+      "job": [
+        34,
+        10,
+        "neighbor",
+        6311
+      ],
+      "methods": {
+        "spectral": {
+          "status": "ok",
+          "endpoint_x": 0.026833876033483035,
+          "fidelity_floor": 1.0,
+          "spectator_dimensions": [
+            4,
+            4
+          ],
+          "seconds": 2.76422528999683,
+          "stored_amplitudes": 16778240,
+          "peak_mib": 312.87890625,
+          "worker_wall_s": 2.8246082230034517
+        },
+        "tiled": {
+          "status": "workspace estimate",
+          "first_unfinished": 7,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "worker_wall_s": 2.1612114159943303
+        },
+        "active": {
+          "status": "workspace estimate",
+          "first_unfinished": 6,
+          "worker_wall_s": 0.058280422003008425
+        },
+        "endpoint": {
+          "status": "deadline",
+          "worker_wall_s": 10.01252485299483
+        }
+      },
+      "selected": {
+        "state": "spectral",
+        "endpoint": "spectral"
+      },
+      "routing_seconds": {
+        "state": 0.00013021599443163723,
+        "endpoint": 0.0001374749990645796
+      }
+    }
+  ],
+  "memory_mib": 768,
+  "deadline": 10,
+  "target_fidelity": 0.99
+}

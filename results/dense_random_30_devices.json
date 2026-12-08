@@ -1,0 +1,18 @@
+[
+  {
+    "qubits": 16,
+    "cpu_threads": 12,
+    "cpu_seconds": 0.001876185997389257,
+    "gpu_seconds": 0.7665758759976598,
+    "probed_amplitudes": 65536,
+    "relative_l2_error": 7.411819638036832e-07
+  },
+  {
+    "qubits": 30,
+    "cpu_threads": 12,
+    "cpu_seconds": 124.37333942299301,
+    "gpu_seconds": 9.299265256006038,
+    "probed_amplitudes": 65536,
+    "relative_l2_error": 1.0257053872919641e-06
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "streams": 8192,
+  "horizon": 128,
+  "workloads": {
+    "walk": [
+      {
+        "lookahead": 1,
+        "mean_length": 122.530029296875,
+        "full_frames": 7643,
+        "max_observed": 128,
+        "positive_side_traces": 8156,
+        "verified_writes": 1003766,
+        "verified_side_bits": 8046227,
+        "bits_per_emitted_write": 8.01603859863753
+      },
+      {
+        "lookahead": 2,
+        "mean_length": 122.7261962890625,
+        "full_frames": 7670,
+        "max_observed": 128,
+        "positive_side_traces": 8156,
+        "verified_writes": 1005373,
+        "verified_side_bits": 8079216,
+        "bits_per_emitted_write": 8.036038365860232
+      }
+    ],
+    "crc": [
+      {
+        "lookahead": 1,
+        "mean_length": 2.6492919921875,
+        "full_frames": 0,
+        "max_observed": 32,
+        "positive_side_traces": 4278,
+        "verified_writes": 21703,
+        "verified_side_bits": 41482,
+        "bits_per_emitted_write": 1.911348661475372
+      },
+      {
+        "lookahead": 2,
+        "mean_length": 2.8555908203125,
+        "full_frames": 0,
+        "max_observed": 32,
+        "positive_side_traces": 4208,
+        "verified_writes": 23393,
+        "verified_side_bits": 43455,
+        "bits_per_emitted_write": 1.8576069764459453
+      }
+    ]
+  }
+}

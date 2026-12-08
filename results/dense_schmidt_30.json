@@ -1,0 +1,46 @@
+[
+  {
+    "qubits": 16,
+    "cycles": 1,
+    "cut_dimension": 256,
+    "purity": 0.6196418999191264,
+    "evolution_seconds": 0.5511596010037465,
+    "minimum_rank_bound_at_99_percent": 2,
+    "actual_rank_at_99_percent": 5
+  },
+  {
+    "qubits": 16,
+    "cycles": 3,
+    "cut_dimension": 256,
+    "purity": 0.11491681303243728,
+    "evolution_seconds": 0.12171020699315704,
+    "minimum_rank_bound_at_99_percent": 9,
+    "actual_rank_at_99_percent": 30
+  },
+  {
+    "qubits": 16,
+    "cycles": 6,
+    "cut_dimension": 256,
+    "purity": 0.017258691527246114,
+    "evolution_seconds": 0.07358874900091905,
+    "minimum_rank_bound_at_99_percent": 57,
+    "actual_rank_at_99_percent": 169
+  },
+  {
+    "qubits": 16,
+    "cycles": 12,
+    "cut_dimension": 256,
+    "purity": 0.007855544153719803,
+    "evolution_seconds": 0.036248674005037174,
+    "minimum_rank_bound_at_99_percent": 125,
+    "actual_rank_at_99_percent": 197
+  },
+  {
+    "qubits": 30,
+    "cycles": 12,
+    "cut_dimension": 32768,
+    "purity": 6.10603275587199e-05,
+    "evolution_seconds": 9.285248309999588,
+    "minimum_rank_bound_at_99_percent": 16052
+  }
+]

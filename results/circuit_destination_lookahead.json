@@ -1,0 +1,106 @@
+[
+  {
+    "qubits": 64,
+    "streams": 8192,
+    "writes_requested": 128,
+    "parent_gate_seed": 40064,
+    "methods": [
+      {
+        "lookahead": 0,
+        "verified_full_rank_writes": 396154,
+        "side_bits_by_limb": [
+          2498810,
+          2785599
+        ],
+        "mean_writes": 48.358642578125,
+        "full_128": 1733,
+        "side_bits_per_rank_write": 13.339279674066146
+      },
+      {
+        "lookahead": 6,
+        "verified_full_rank_writes": 514075,
+        "side_bits_by_limb": [
+          3225190,
+          3617670
+        ],
+        "mean_writes": 62.7532958984375,
+        "full_128": 2794,
+        "side_bits_per_rank_write": 13.311014929728152
+      },
+      {
+        "lookahead": 7,
+        "verified_full_rank_writes": 522562,
+        "side_bits_by_limb": [
+          3278413,
+          3677594
+        ],
+        "mean_writes": 63.789306640625,
+        "full_128": 2874,
+        "side_bits_per_rank_write": 13.311352528503795
+      },
+      {
+        "lookahead": 8,
+        "verified_full_rank_writes": 531923,
+        "side_bits_by_limb": [
+          3335745,
+          3743656
+        ],
+        "mean_writes": 64.9320068359375,
+        "full_128": 2964,
+        "side_bits_per_rank_write": 13.309071049757202
+      }
+    ]
+  },
+  {
+    "qubits": 512,
+    "streams": 8192,
+    "writes_requested": 128,
+    "parent_gate_seed": 40512,
+    "methods": [
+      {
+        "lookahead": 0,
+        "verified_full_rank_writes": 940334,
+        "side_bits_by_limb": [
+          6534246,
+          6586008
+        ],
+        "mean_writes": 114.786865234375,
+        "full_128": 6647,
+        "side_bits_per_rank_write": 13.952759338703057
+      },
+      {
+        "lookahead": 6,
+        "verified_full_rank_writes": 957735,
+        "side_bits_by_limb": [
+          6652118,
+          6708228
+        ],
+        "mean_writes": 116.9110107421875,
+        "full_128": 6887,
+        "side_bits_per_rank_write": 13.949940223548268
+      },
+      {
+        "lookahead": 7,
+        "verified_full_rank_writes": 958026,
+        "side_bits_by_limb": [
+          6653980,
+          6710274
+        ],
+        "mean_writes": 116.946533203125,
+        "full_128": 6890,
+        "side_bits_per_rank_write": 13.949782156225405
+      },
+      {
+        "lookahead": 8,
+        "verified_full_rank_writes": 958423,
+        "side_bits_by_limb": [
+          6656486,
+          6713077
+        ],
+        "mean_writes": 116.9949951171875,
+        "full_128": 6893,
+        "side_bits_per_rank_write": 13.949543155788206
+      }
+    ]
+  }
+]

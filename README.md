@@ -42,3 +42,22 @@ For the independent-set circuit, the CPU enumerates feasible assignments and the
 | Full-precision random 2,048-bit input | A separate explicit sparse CPU experiment stopped at stage 24 of 4,096 with 16,777,216 live residues. It produced no complete shot or factor. |
 
 The wide circuit benefits from its small feasible subspace. The Shor capacity experiment uses a direct amplitude simulator with a memory-sized semiprime and an independently chosen coprime base. These are classical simulations, and their timings depend on hardware, representation and workload. Machine-readable observations are in [results](results/).
+
+## Follow the experiments
+
+| Question | Experiment | Recorded evidence |
+|---|---|---|
+| How much of a second message survives as a constrained write stream grows? | [Side bits per write](experiments/streaming_side_bits.py) | [CRC lookahead replays and stopping writes](results/crc_record_twelve.json) |
+| Can the simulator identify a smaller reachable space? | [Learning a basis for allowed flips](experiments/learn_flip_subspace.py) | [Packed and dense amplitude comparison](results/learned_flip_subspace.json) |
+| Which representation fits a memory limit and still supports the requested readout? | [Bridge-depth selector](experiments/bridge_depth_selector.py) | [Held-out choices](results/bridge_depth_selection.json) and [live depth limits](results/bridge_depth_limits.json) |
+| What happens to correlations when the active qubits move? | [Moving-window simulator](experiments/moving_bridge_window.py) | [Fixed-window controls](results/moving_bridge_controls.json) and [retired-site measurements](results/moving_bridge_probes.json) |
+
+![Stored state size and runtime as an eight-pair window moves across two rings](figures/moving_bridge_window.png)
+
+To replay a small moving-window circuit and check its full state against dense evolution, use the CPU image built above. The arguments specify 16 total qubits, a four-pair window, a one-pair shift, ordered visits, and a random seed.
+
+```sh
+docker run --rm --network none --cpus=1 --memory=768m --memory-swap=768m \
+  -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 hash-detour \
+  python experiments/moving_bridge_window.py case 16 4 1 scan 9037
+```

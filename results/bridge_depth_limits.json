@@ -1,0 +1,92 @@
+[
+  {
+    "qubits": 16,
+    "split": 16,
+    "total": 32,
+    "basis_error": 0.0,
+    "core_error": 0.0
+  },
+  {
+    "qubits": 34,
+    "split": 16,
+    "total": 32,
+    "basis_error": 0.0,
+    "core_error": 0.0
+  },
+  {
+    "job": [
+      34,
+      512,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": 0.000889271676479383,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 8.101726271997904,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 72.1796875,
+      "selected": "spectral",
+      "worker_wall_s": 8.168312411013176
+    }
+  },
+  {
+    "job": [
+      34,
+      512,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": 0.0010781137673551689,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 7.841262374000507,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 74.01171875,
+      "selected": "spectral",
+      "worker_wall_s": 7.906266573991161
+    }
+  },
+  {
+    "job": [
+      34,
+      1024,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "deadline",
+      "selected": "spectral",
+      "in_progress_at_stop": 632,
+      "worker_wall_s": 10.00386235199403
+    }
+  },
+  {
+    "job": [
+      34,
+      1024,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "deadline",
+      "selected": "spectral",
+      "in_progress_at_stop": 652,
+      "worker_wall_s": 10.003963398004998
+    }
+  }
+]

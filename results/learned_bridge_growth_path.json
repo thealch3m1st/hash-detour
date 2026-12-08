@@ -1,0 +1,939 @@
+{
+  "train_seed_start": 10000,
+  "train_schedules": 160,
+  "test_seed_start": 30000,
+  "test_schedules": 48,
+  "preparations": [
+    "ring evolution",
+    "tilted product",
+    "near basis"
+  ],
+  "bridges": 8,
+  "path_span": 4,
+  "paths": 210,
+  "slot_bytes": 2056,
+  "per_bridge_discarded_weight_limit": 0.0001,
+  "grow_cost": 8.0,
+  "emergency_cost": 8.0,
+  "policies": {
+    "direct": {
+      "resizes": 542,
+      "unplanned": 542,
+      "guard_retries": 0,
+      "mean_active": 8.817708333333334,
+      "mean_capacity": 11.422743055555555,
+      "mean_peak_capacity": 27.520833333333332,
+      "score_per_bridge": 18.950520833333332,
+      "median_ms": 1.2571574989124201,
+      "total_ms": 223.74550095992163,
+      "min_fidelity": 0.9993911021078667,
+      "max_discarded": 0.00009988437368568803,
+      "total_plans": 0,
+      "nonconstant_plans": 0
+    },
+    "reactive": {
+      "resizes": 542,
+      "unplanned": 542,
+      "guard_retries": 799,
+      "mean_active": 8.85329861111111,
+      "mean_capacity": 11.422743055555555,
+      "mean_peak_capacity": 27.520833333333332,
+      "score_per_bridge": 18.950520833333332,
+      "median_ms": 1.575524998770561,
+      "total_ms": 278.7338978378102,
+      "min_fidelity": 0.9993935239328116,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 0,
+      "nonconstant_plans": 0
+    },
+    "legacy rank": {
+      "resizes": 550,
+      "unplanned": 48,
+      "guard_retries": 67,
+      "mean_active": 8.82986111111111,
+      "mean_capacity": 12.319444444444445,
+      "mean_peak_capacity": 28.82638888888889,
+      "score_per_bridge": 16.47222222222222,
+      "median_ms": 1.8638149995240383,
+      "total_ms": 314.9339910305571,
+      "min_fidelity": 0.9993977499780106,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 0,
+      "nonconstant_plans": 0
+    },
+    "one": {
+      "resizes": 542,
+      "unplanned": 542,
+      "guard_retries": 799,
+      "mean_active": 8.85329861111111,
+      "mean_capacity": 11.422743055555555,
+      "mean_peak_capacity": 27.520833333333332,
+      "score_per_bridge": 18.950520833333332,
+      "median_ms": 2.153072004148271,
+      "total_ms": 361.6255841043312,
+      "min_fidelity": 0.9993935239328116,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 1152,
+      "nonconstant_plans": 0
+    },
+    "four flat": {
+      "resizes": 441,
+      "unplanned": 378,
+      "guard_retries": 563,
+      "mean_active": 8.85329861111111,
+      "mean_capacity": 11.89670138888889,
+      "mean_peak_capacity": 27.520833333333332,
+      "score_per_bridge": 17.58420138888889,
+      "median_ms": 1.7370439963997342,
+      "total_ms": 298.33240309380926,
+      "min_fidelity": 0.9993935239328116,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 288,
+      "nonconstant_plans": 0
+    },
+    "four": {
+      "resizes": 454,
+      "unplanned": 386,
+      "guard_retries": 567,
+      "mean_active": 8.85329861111111,
+      "mean_capacity": 11.855034722222221,
+      "mean_peak_capacity": 27.57638888888889,
+      "score_per_bridge": 17.688368055555557,
+      "median_ms": 1.745697998558171,
+      "total_ms": 299.58638503740076,
+      "min_fidelity": 0.9993935239328116,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 288,
+      "nonconstant_plans": 30
+    },
+    "max": {
+      "resizes": 144,
+      "unplanned": 0,
+      "guard_retries": 0,
+      "mean_active": 8.817708333333334,
+      "mean_capacity": 64.0,
+      "mean_peak_capacity": 64.0,
+      "score_per_bridge": 65.0,
+      "median_ms": 1.2857049950980581,
+      "total_ms": 228.70299815258477,
+      "min_fidelity": 0.9993911021078667,
+      "max_discarded": 0.00009988437368613212,
+      "total_plans": 0,
+      "nonconstant_plans": 0
+    }
+  },
+  "example_paths": {
+    "repeated": {
+      "one": {
+        "seed": 30000,
+        "kind": "ring evolution",
+        "fidelity": 0.9999999999999996,
+        "ms": 1.2499239965109155,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 4.440892098500626E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 4.440892098500626E-16
+          }
+        ],
+        "plans": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ]
+      },
+      "four": {
+        "seed": 30000,
+        "kind": "ring evolution",
+        "fidelity": 0.9999999999999996,
+        "ms": 0.8880790119292215,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 4.440892098500626E-16
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 2,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 4.440892098500626E-16
+          }
+        ],
+        "plans": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    "distinct": {
+      "one": {
+        "seed": 30001,
+        "kind": "ring evolution",
+        "fidelity": 0.9996832030929971,
+        "ms": 2.1554410050157458,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 4,
+            "planned": 2,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 4,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 14,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.000051335035741173485
+          },
+          {
+            "rank": 13,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0000763487204683555
+          },
+          {
+            "rank": 12,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008438516047992728
+          },
+          {
+            "rank": 13,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008714064455006554
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00009922538292994609
+          }
+        ],
+        "plans": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ]
+        ]
+      },
+      "four": {
+        "seed": 30001,
+        "kind": "ring evolution",
+        "fidelity": 0.9996832030929971,
+        "ms": 1.744768989738077,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 4,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 14,
+            "capacity": 16,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.000051335035741173485
+          },
+          {
+            "rank": 13,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0000763487204683555
+          },
+          {
+            "rank": 12,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008438516047992728
+          },
+          {
+            "rank": 13,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008714064455006554
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00009922538292994609
+          }
+        ],
+        "plans": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            16,
+            16,
+            16,
+            16
+          ]
+        ]
+      }
+    },
+    "repeated with mixing": {
+      "one": {
+        "seed": 30002,
+        "kind": "ring evolution",
+        "fidelity": 0.9995440337061753,
+        "ms": 4.140129007282667,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 4,
+            "planned": 2,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 6,
+            "capacity": 8,
+            "planned": 4,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.00008802073699709645
+          },
+          {
+            "rank": 11,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0000327454441233499
+          },
+          {
+            "rank": 17,
+            "capacity": 32,
+            "planned": 16,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.00008283324304159123
+          },
+          {
+            "rank": 24,
+            "capacity": 32,
+            "planned": 32,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008812883828090978
+          },
+          {
+            "rank": 36,
+            "capacity": 64,
+            "planned": 32,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.00008874258953339709
+          },
+          {
+            "rank": 41,
+            "capacity": 64,
+            "planned": 64,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008546308006651682
+          }
+        ],
+        "plans": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ],
+          [
+            16
+          ],
+          [
+            32
+          ],
+          [
+            32
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      "four": {
+        "seed": 30002,
+        "kind": "ring evolution",
+        "fidelity": 0.9995440337061753,
+        "ms": 3.6234669969417155,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 8,
+            "planned": 8,
+            "grows": 1,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 6,
+            "capacity": 8,
+            "planned": 8,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008802073699709645
+          },
+          {
+            "rank": 11,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0000327454441233499
+          },
+          {
+            "rank": 17,
+            "capacity": 32,
+            "planned": 16,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.00008283324304159123
+          },
+          {
+            "rank": 24,
+            "capacity": 32,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008812883828090978
+          },
+          {
+            "rank": 36,
+            "capacity": 64,
+            "planned": 16,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.00008874258953339709
+          },
+          {
+            "rank": 41,
+            "capacity": 64,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00008546308006651682
+          }
+        ],
+        "plans": [
+          [
+            1,
+            8,
+            8,
+            8
+          ],
+          [
+            16,
+            16,
+            16,
+            16
+          ]
+        ]
+      }
+    },
+    "mixed": {
+      "one": {
+        "seed": 30003,
+        "kind": "ring evolution",
+        "fidelity": 0.9997611699222867,
+        "ms": 2.5933470024028793,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 2,
+            "planned": 1,
+            "grows": 1,
+            "miss": 1,
+            "retries": 1,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 4,
+            "planned": 2,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 4,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 8,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-15
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.00007471362095434753
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00002365639854429169
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 16,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.000020733815854656612
+          },
+          {
+            "rank": 27,
+            "capacity": 32,
+            "planned": 16,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.00006161067270959997
+          }
+        ],
+        "plans": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ],
+          [
+            16
+          ]
+        ]
+      },
+      "four": {
+        "seed": 30003,
+        "kind": "ring evolution",
+        "fidelity": 0.9997611699222867,
+        "ms": 2.1681630023522303,
+        "trace": [
+          {
+            "rank": 2,
+            "capacity": 4,
+            "planned": 4,
+            "grows": 1,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 4,
+            "capacity": 4,
+            "planned": 4,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 4,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.0
+          },
+          {
+            "rank": 8,
+            "capacity": 8,
+            "planned": 4,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 1.1102230246251565E-15
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.00007471362095434753
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.00002365639854429169
+          },
+          {
+            "rank": 15,
+            "capacity": 16,
+            "planned": 8,
+            "grows": 0,
+            "miss": 0,
+            "retries": 0,
+            "loss": 0.000020733815854656612
+          },
+          {
+            "rank": 27,
+            "capacity": 32,
+            "planned": 8,
+            "grows": 1,
+            "miss": 1,
+            "retries": 2,
+            "loss": 0.00006161067270959997
+          }
+        ],
+        "plans": [
+          [
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            8,
+            8,
+            8,
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "four_minus_one_score_ci95": [
+    -1.612847222222222,
+    -0.902777777777778
+  ]
+}

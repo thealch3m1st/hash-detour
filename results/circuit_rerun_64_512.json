@@ -1,0 +1,69 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "numpy": "2.2.6",
+  "triton": "3.5.1",
+  "replay_seed": 140314,
+  "cases": [
+    {
+      "qubits": 64,
+      "groups": 8,
+      "width": 8,
+      "compatibility": 0.77,
+      "seed": 681,
+      "depth": 512,
+      "edges": 668,
+      "feasible": 292288,
+      "mixer_gates": 32768,
+      "pair_rotations": 795184640,
+      "optimum": 37,
+      "expected_score": 16.56383349369441,
+      "optimum_probability": 2.5024119634960236e-06,
+      "basis_seconds": 0.06989195999631193,
+      "prepare_seconds": 3.2354080969962524,
+      "first_seconds": 3.3061524449876742,
+      "hybrid_seconds": [
+        0.0710559699946316,
+        0.07061079700361006,
+        0.07094170899654273
+      ],
+      "hybrid_median": 0.07094170899654273,
+      "cpu_evolve_seconds": 1.0253071549959714,
+      "torch_peak_allocated_bytes": 31151616,
+      "norm_error": 1.3344880755994382e-13,
+      "max_amplitude_error": 1.065593696994827e-15,
+      "nonzero_amplitudes": 292288,
+      "seed_log_sha256": "849fdff4e854bcecf655475e2970471baeca1a9aa43f248284b356d76b0c9718"
+    },
+    {
+      "qubits": 512,
+      "groups": 4,
+      "width": 128,
+      "compatibility": 0.31,
+      "seed": 683,
+      "depth": 1024,
+      "edges": 100300,
+      "feasible": 517393,
+      "mixer_gates": 524288,
+      "pair_rotations": 1799205888,
+      "optimum": 20,
+      "expected_score": 10.362026426524517,
+      "optimum_probability": 0.0008839346148159483,
+      "basis_seconds": 0.1925501189980423,
+      "prepare_seconds": 0.33619409998937044,
+      "first_seconds": 0.9373025269887876,
+      "hybrid_seconds": [
+        0.6005356859968742,
+        0.6012071329896571,
+        0.5995397460064851
+      ],
+      "hybrid_median": 0.6005356859968742,
+      "cpu_evolve_seconds": 4.116472028006683,
+      "torch_peak_allocated_bytes": 47297536,
+      "norm_error": 1.6853185513809876e-13,
+      "max_amplitude_error": 3.5061058300445165e-17,
+      "nonzero_amplitudes": 517393,
+      "seed_log_sha256": "29b0e21795d2d2b597fe270c53dea1cb6a9ce6a4b720d3c2545af4f5824b9817"
+    }
+  ]
+}

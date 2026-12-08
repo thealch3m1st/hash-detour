@@ -1,0 +1,41 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "cases": [
+    {
+      "qubits": 64,
+      "groups": 8,
+      "width": 8,
+      "compatibility": 0.77,
+      "seed": 681,
+      "depth": 512,
+      "edges": 668,
+      "feasible": 292288,
+      "mixer_gates": 32768,
+      "pair_rotations": 795184640,
+      "optimum": 37,
+      "expected_score": 16.56383349369441,
+      "optimum_probability": 2.5024119634960236e-06,
+      "basis_seconds": 0.06896955300180707,
+      "prepare_seconds": 3.249146358008147,
+      "first_seconds": 3.3198288590065204,
+      "hybrid_seconds": [
+        0.07055890299670864,
+        0.07046391299809329,
+        0.0708768170006806
+      ],
+      "hybrid_median": 0.07055890299670864,
+      "cpu_evolve_seconds": 1.028999685004237,
+      "torch_peak_allocated_bytes": 31151616,
+      "norm_error": 1.3344880755994382e-13,
+      "max_amplitude_error": 1.065593696994827e-15,
+      "nonzero_amplitudes": 292288,
+      "seed_log_sha256": "849fdff4e854bcecf655475e2970471baeca1a9aa43f248284b356d76b0c9718",
+      "cpu_warm_seconds": [
+        1.0343172529974254,
+        1.031117431994062,
+        1.0350690659979591
+      ],
+      "cpu_warm_median": 1.0343172529974254
+    }
+  ]
+}

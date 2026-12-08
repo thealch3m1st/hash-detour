@@ -1,0 +1,2233 @@
+{
+  "memory_mib": 768,
+  "deadline_seconds": 10,
+  "bridges": 6,
+  "threads": "1",
+  "pilot_seed": 751,
+  "held_seeds": [
+    812,
+    918,
+    1037
+  ],
+  "max_loss_per_compression": 0.0001,
+  "results": [
+    {
+      "qubits": 16,
+      "family": "repeated",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.001267913990886882,
+          "peak_mib": 36.2890625,
+          "endpoint_x": 0.09382866509241132,
+          "verified_fidelity": 1.0000000000000002
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0010864100040635094,
+          "peak_mib": 36.0625,
+          "endpoint_x": 0.09382866509241075,
+          "verified_fidelity": 1.0000000000000004
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            4,
+            4
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0016493470029672608,
+          "peak_mib": 37.1640625,
+          "endpoint_x": 0.09382866509241021,
+          "verified_fidelity": 1.0
+        },
+        "dense": {
+          "status": "ok",
+          "fidelity_floor": 1.0,
+          "seconds": 0.06821431400021538,
+          "peak_mib": 40.328125,
+          "endpoint_x": 0.09382866509241078
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0012363899877527729,
+            "peak_mib": 36.265625,
+            "endpoint_x": -0.045897892466725126,
+            "verified_fidelity": 1.0000000000000002
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0011028180015273392,
+            "peak_mib": 36.51171875,
+            "endpoint_x": -0.045897892466725224,
+            "verified_fidelity": 1.0
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0015602950006723404,
+            "peak_mib": 37.04296875,
+            "endpoint_x": -0.045897892466725,
+            "verified_fidelity": 0.9999999999999998
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.06813695200253278,
+            "peak_mib": 40.4140625,
+            "endpoint_x": -0.045897892466724835
+          }
+        },
+        "918": {
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.06511276100354735,
+            "peak_mib": 40.46484375,
+            "endpoint_x": -0.022608409203853173
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              3
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999325240711497,
+            "seconds": 0.0015844369918340817,
+            "peak_mib": 36.9765625,
+            "endpoint_x": -0.02261910849628794,
+            "verified_fidelity": 0.9999325240711487
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999325240711497,
+            "seconds": 0.0012185439991299063,
+            "peak_mib": 36.140625,
+            "endpoint_x": -0.02261910849628756,
+            "verified_fidelity": 0.9999325240711491
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999325240711497,
+            "seconds": 0.0011141319992020726,
+            "peak_mib": 36.234375,
+            "endpoint_x": -0.022619108496288204,
+            "verified_fidelity": 0.9999325240711489
+          }
+        },
+        "1037": {
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.06686411499686074,
+            "peak_mib": 40.55078125,
+            "endpoint_x": -0.009824890120791317
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0011547390022315085,
+            "peak_mib": 35.96484375,
+            "endpoint_x": -0.009824890120789955,
+            "verified_fidelity": 1.0000000000000002
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0016118930070661008,
+            "peak_mib": 37.171875,
+            "endpoint_x": -0.009824890120791721,
+            "verified_fidelity": 1.0
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0012434559903340414,
+            "peak_mib": 36.125,
+            "endpoint_x": -0.009824890120791477,
+            "verified_fidelity": 0.9999999999999993
+          }
+        }
+      }
+    },
+    {
+      "qubits": 16,
+      "family": "spreading",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.004551379999611527,
+          "peak_mib": 38.4765625,
+          "endpoint_x": 0.030140663610835203,
+          "verified_fidelity": 1.0000000000000004
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0042897540115518495,
+          "peak_mib": 38.30859375,
+          "endpoint_x": 0.030140663610835297,
+          "verified_fidelity": 1.0000000000000004
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.004023087996756658,
+          "peak_mib": 38.05859375,
+          "endpoint_x": 0.030140663610835366,
+          "verified_fidelity": 1.0000000000000002
+        },
+        "dense": {
+          "status": "ok",
+          "fidelity_floor": 1.0,
+          "seconds": 0.0731612070085248,
+          "peak_mib": 40.45703125,
+          "endpoint_x": 0.030140663610835207
+        }
+      },
+      "selected": "defer32",
+      "held": {
+        "812": {
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              61
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.999926136928472,
+            "seconds": 0.004655910990550183,
+            "peak_mib": 38.03125,
+            "endpoint_x": -0.0936137378493156,
+            "verified_fidelity": 0.9999261369284718
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              61
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.999926136928472,
+            "seconds": 0.00438659600331448,
+            "peak_mib": 38.15234375,
+            "endpoint_x": -0.0936137378493155,
+            "verified_fidelity": 0.9999261369284715
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              61
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.999926136928472,
+            "seconds": 0.0039804359985282645,
+            "peak_mib": 38.21875,
+            "endpoint_x": -0.09361373784931533,
+            "verified_fidelity": 0.9999261369284715
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.07208866799192037,
+            "peak_mib": 40.3359375,
+            "endpoint_x": -0.09361238919065484
+          }
+        },
+        "918": {
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.07373559499683324,
+            "peak_mib": 40.046875,
+            "endpoint_x": 0.0120394027332283
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.003989368997281417,
+            "peak_mib": 38.328125,
+            "endpoint_x": 0.012039402733228427,
+            "verified_fidelity": 1.0000000000000002
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.00464611999632325,
+            "peak_mib": 38.24609375,
+            "endpoint_x": 0.012039402733228344,
+            "verified_fidelity": 0.9999999999999996
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.004370235008536838,
+            "peak_mib": 38.234375,
+            "endpoint_x": 0.012039402733228434,
+            "verified_fidelity": 1.0000000000000004
+          }
+        },
+        "1037": {
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.0717451000091387,
+            "peak_mib": 40.40234375,
+            "endpoint_x": 0.028509100044353725
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0043312800116837025,
+            "peak_mib": 38.40234375,
+            "endpoint_x": 0.028509100044353697,
+            "verified_fidelity": 0.9999999999999999
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.003904397992300801,
+            "peak_mib": 38.41015625,
+            "endpoint_x": 0.028509100044353725,
+            "verified_fidelity": 1.0000000000000004
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.004563146998407319,
+            "peak_mib": 38.01953125,
+            "endpoint_x": 0.028509100044353752,
+            "verified_fidelity": 1.0
+          }
+        }
+      }
+    },
+    {
+      "qubits": 20,
+      "family": "repeated",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0028593419992830604,
+          "peak_mib": 36.75,
+          "endpoint_x": 0.20172172197601101
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.0026289939996786416,
+          "peak_mib": 36.94921875,
+          "endpoint_x": 0.20172172197601151
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            4,
+            4
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.005426539006293751,
+          "peak_mib": 39.9296875,
+          "endpoint_x": 0.20172172197601168
+        },
+        "dense": {
+          "status": "ok",
+          "fidelity_floor": 1.0,
+          "seconds": 0.703141174002667,
+          "peak_mib": 58.46484375,
+          "endpoint_x": 0.20172172197601135
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              3
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999866133027785,
+            "seconds": 0.005030084997997619,
+            "peak_mib": 40.3515625,
+            "endpoint_x": 0.10507593913231329
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999866133027785,
+            "seconds": 0.0027882379945367575,
+            "peak_mib": 36.828125,
+            "endpoint_x": 0.10507593913231289
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              3
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999866133027785,
+            "seconds": 0.002794112006085925,
+            "peak_mib": 37.40234375,
+            "endpoint_x": 0.10507593913231311
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.7295240539970109,
+            "peak_mib": 57.96484375,
+            "endpoint_x": 0.1050730375180399
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.005147839998244308,
+            "peak_mib": 39.62890625,
+            "endpoint_x": 0.015428756906819729
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.761080676005804,
+            "peak_mib": 58.38671875,
+            "endpoint_x": 0.01542875690681982
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.002643125000759028,
+            "peak_mib": 37.19140625,
+            "endpoint_x": 0.01542875690681943
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0029487930005416274,
+            "peak_mib": 36.8046875,
+            "endpoint_x": 0.015428756906820022
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.005164436995983124,
+            "peak_mib": 40.16796875,
+            "endpoint_x": -0.004146431202616803
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.0029006429977016523,
+            "peak_mib": 37.3671875,
+            "endpoint_x": -0.004146431202616601
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.002810388003126718,
+            "peak_mib": 36.8515625,
+            "endpoint_x": -0.004146431202616874
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.7577839879959356,
+            "peak_mib": 58.6484375,
+            "endpoint_x": -0.0041464312026167445
+          }
+        }
+      }
+    },
+    {
+      "qubits": 20,
+      "family": "spreading",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.013948705003713258,
+          "peak_mib": 44.3046875,
+          "endpoint_x": -0.05293993748520132
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.013795684004435316,
+          "peak_mib": 43.7109375,
+          "endpoint_x": -0.052939937485201476
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.013433523999992758,
+          "peak_mib": 45.11328125,
+          "endpoint_x": -0.0529399374852015
+        },
+        "dense": {
+          "status": "ok",
+          "fidelity_floor": 1.0,
+          "seconds": 0.8086502890073461,
+          "peak_mib": 58.23046875,
+          "endpoint_x": -0.05293993748520156
+        }
+      },
+      "selected": "defer32",
+      "held": {
+        "812": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.01365520799299702,
+            "peak_mib": 45.33203125,
+            "endpoint_x": -0.0043876415369844
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.013979932002257556,
+            "peak_mib": 44.25,
+            "endpoint_x": -0.004387641536984368
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.013911151996580884,
+            "peak_mib": 43.8359375,
+            "endpoint_x": -0.004387641536984414
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.833425228993292,
+            "peak_mib": 58.0234375,
+            "endpoint_x": -0.004387641536984394
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999136007886306,
+            "seconds": 0.014307646997622214,
+            "peak_mib": 45.37890625,
+            "endpoint_x": 0.0067058555141237845
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.8166401859925827,
+            "peak_mib": 57.93359375,
+            "endpoint_x": 0.006701811857281546
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999136007886306,
+            "seconds": 0.013161627008230425,
+            "peak_mib": 44.03125,
+            "endpoint_x": 0.006705855514123733
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999136007886306,
+            "seconds": 0.01369200499902945,
+            "peak_mib": 44.04296875,
+            "endpoint_x": 0.006705855514123779
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999140813981615,
+            "seconds": 0.01389925200783182,
+            "peak_mib": 45.53515625,
+            "endpoint_x": 0.13079274658812595
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999140813981615,
+            "seconds": 0.013481981994118541,
+            "peak_mib": 44.1875,
+            "endpoint_x": 0.13079274658812592
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              63
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999140813981615,
+            "seconds": 0.013911314003053121,
+            "peak_mib": 44.5703125,
+            "endpoint_x": 0.1307927465881259
+          },
+          "dense": {
+            "status": "ok",
+            "fidelity_floor": 1.0,
+            "seconds": 0.7873700630007079,
+            "peak_mib": 58.42578125,
+            "endpoint_x": 0.13077046355150984
+          }
+        }
+      }
+    },
+    {
+      "qubits": 24,
+      "family": "repeated",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.010973999000270851,
+          "peak_mib": 40.70703125,
+          "endpoint_x": 0.09047934775444326
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.00969033500587102,
+          "peak_mib": 40.25,
+          "endpoint_x": 0.09047934775444144
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            4,
+            4
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.02171858500514645,
+          "peak_mib": 51.0859375,
+          "endpoint_x": 0.0904793477544418
+        },
+        "dense": {
+          "status": "deadline"
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "dense": {
+            "status": "deadline"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.010949130009976216,
+            "peak_mib": 40.44140625,
+            "endpoint_x": 0.08165522433093596
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.009606795996660367,
+            "peak_mib": 40.1015625,
+            "endpoint_x": 0.08165522433093625
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.022300707001704723,
+            "peak_mib": 51.13671875,
+            "endpoint_x": 0.08165522433093646
+          }
+        },
+        "918": {
+          "dense": {
+            "status": "deadline"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              2,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999457848512722,
+            "seconds": 0.010085374990012497,
+            "peak_mib": 40.41796875,
+            "endpoint_x": -0.08352434976237456
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              2,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999457848512722,
+            "seconds": 0.008943355991505086,
+            "peak_mib": 40.35546875,
+            "endpoint_x": -0.08352434976237437
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              2,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999457848512722,
+            "seconds": 0.0209401610045461,
+            "peak_mib": 51.33984375,
+            "endpoint_x": -0.08352434976237416
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              2
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999920782288055,
+            "seconds": 0.021980059987981804,
+            "peak_mib": 51.04296875,
+            "endpoint_x": 0.1759967143363617
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999920782288055,
+            "seconds": 0.009933453999110498,
+            "peak_mib": 40.3125,
+            "endpoint_x": 0.17599671433636124
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999920782288055,
+            "seconds": 0.011426041994127445,
+            "peak_mib": 40.52734375,
+            "endpoint_x": 0.17599671433636213
+          },
+          "dense": {
+            "status": "deadline"
+          }
+        }
+      }
+    },
+    {
+      "qubits": 24,
+      "family": "spreading",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.060128295997856185,
+          "peak_mib": 65.0703125,
+          "endpoint_x": -0.029463710231936474
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.05892335200041998,
+          "peak_mib": 65.23828125,
+          "endpoint_x": -0.029463710231936432
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.061325664006290026,
+          "peak_mib": 65.3125,
+          "endpoint_x": -0.02946371023193683
+        },
+        "dense": {
+          "status": "deadline"
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "dense": {
+            "status": "deadline"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.062057397997705266,
+            "peak_mib": 64.97265625,
+            "endpoint_x": 0.04721136225128488
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.060870408997288905,
+            "peak_mib": 65.17578125,
+            "endpoint_x": 0.04721136225128482
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.05775195799651556,
+            "peak_mib": 64.90234375,
+            "endpoint_x": 0.04721136225128489
+          }
+        },
+        "918": {
+          "dense": {
+            "status": "deadline"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              31,
+              59
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9997126496043294,
+            "seconds": 0.05449461500393227,
+            "peak_mib": 64.21484375,
+            "endpoint_x": -0.24429669340113333
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              31,
+              59
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9997126496043294,
+            "seconds": 0.05352516499988269,
+            "peak_mib": 64.5703125,
+            "endpoint_x": -0.24429669340113289
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              31,
+              59
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9997126496043294,
+            "seconds": 0.05390913799055852,
+            "peak_mib": 64.796875,
+            "endpoint_x": -0.24429669340113272
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.05824454499816056,
+            "peak_mib": 65.39453125,
+            "endpoint_x": 0.0853238460317743
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.061946893998538144,
+            "peak_mib": 65.51953125,
+            "endpoint_x": 0.08532384603177423
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.057446646998869255,
+            "peak_mib": 64.77734375,
+            "endpoint_x": 0.08532384603177424
+          },
+          "dense": {
+            "status": "deadline"
+          }
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "repeated",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.24618015899613965,
+          "peak_mib": 95.1328125,
+          "endpoint_x": 0.1643348951741971
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.23949148699466605,
+          "peak_mib": 99.16015625,
+          "endpoint_x": 0.16433489517419678
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            4,
+            4
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 0.4885916510102106,
+          "peak_mib": 278.7890625,
+          "endpoint_x": 0.16433489517419642
+        },
+        "dense": {
+          "status": "dense vector exceeds budget"
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.4858724399964558,
+            "peak_mib": 278.5390625,
+            "endpoint_x": 0.13472406145565746
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.24853197600168642,
+            "peak_mib": 95.42578125,
+            "endpoint_x": 0.1347240614556584
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.22583684101118706,
+            "peak_mib": 99.4453125,
+            "endpoint_x": 0.13472406145565757
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 0.5054273880086839,
+            "peak_mib": 278.8359375,
+            "endpoint_x": -0.16335949671936645
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.2656882330047665,
+            "peak_mib": 95.25,
+            "endpoint_x": -0.1633594967193671
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.24054458299360704,
+            "peak_mib": 98.953125,
+            "endpoint_x": -0.16335949671936736
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              2
+            ],
+            "compressions": 2,
+            "fidelity_floor": 0.9999700952683487,
+            "seconds": 0.49084094299178105,
+            "peak_mib": 278.80859375,
+            "endpoint_x": -0.013925116363398486
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "compressions": 6,
+            "fidelity_floor": 0.9999700952683487,
+            "seconds": 0.2515910070069367,
+            "peak_mib": 94.75390625,
+            "endpoint_x": -0.013925116363398726
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              2
+            ],
+            "compressions": 4,
+            "fidelity_floor": 0.9999700952683487,
+            "seconds": 0.2383187499945052,
+            "peak_mib": 99.12890625,
+            "endpoint_x": -0.013925116363398889
+          }
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "spreading",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            60
+          ],
+          "compressions": 6,
+          "fidelity_floor": 0.9996386961253356,
+          "seconds": 1.7350831479998305,
+          "peak_mib": 473.35546875,
+          "endpoint_x": 0.03446265054463965
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            60
+          ],
+          "compressions": 4,
+          "fidelity_floor": 0.9996386961253356,
+          "seconds": 1.86481863699737,
+          "peak_mib": 473.34375,
+          "endpoint_x": 0.034462650544639394
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            60
+          ],
+          "compressions": 2,
+          "fidelity_floor": 0.9996386961253356,
+          "seconds": 1.6431465460045729,
+          "peak_mib": 473.28125,
+          "endpoint_x": 0.034462650544639574
+        },
+        "dense": {
+          "status": "dense vector exceeds budget"
+        }
+      },
+      "selected": "defer32",
+      "held": {
+        "812": {
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.7603219719894696,
+            "peak_mib": 489.3046875,
+            "endpoint_x": -0.05259608838624687
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 1.9416977179935202,
+            "peak_mib": 489.359375,
+            "endpoint_x": -0.05259608838624652
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 1.8226133130083326,
+            "peak_mib": 489.38671875,
+            "endpoint_x": -0.052596088386246034
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.8242554970056517,
+            "peak_mib": 489.546875,
+            "endpoint_x": 0.08141276556405194
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 1.8818497750035021,
+            "peak_mib": 489.33203125,
+            "endpoint_x": 0.08141276556405208
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 1.9270793000032427,
+            "peak_mib": 489.18359375,
+            "endpoint_x": 0.08141276556405178
+          }
+        },
+        "1037": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.7042386800021632,
+            "peak_mib": 489.32421875,
+            "endpoint_x": -0.0006387237084132039
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 1.9499584260047413,
+            "peak_mib": 489.28125,
+            "endpoint_x": -0.0006387237084132386
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              32,
+              64
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 1.8377509169949917,
+            "peak_mib": 489.26171875,
+            "endpoint_x": -0.0006387237084133079
+          }
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "repeated",
+      "pilot": {
+        "eager": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 6,
+          "fidelity_floor": 1.0,
+          "seconds": 0.6108278509927914,
+          "peak_mib": 154.62890625,
+          "endpoint_x": -0.03500546009648969
+        },
+        "defer8": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "compressions": 4,
+          "fidelity_floor": 1.0,
+          "seconds": 0.5903034929942805,
+          "peak_mib": 160.49609375,
+          "endpoint_x": -0.03500546009648711
+        },
+        "defer32": {
+          "status": "ok",
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            4,
+            4
+          ],
+          "compressions": 2,
+          "fidelity_floor": 1.0,
+          "seconds": 1.1308486969937803,
+          "peak_mib": 504.21875,
+          "endpoint_x": -0.035005460096488084
+        },
+        "dense": {
+          "status": "dense vector exceeds budget"
+        }
+      },
+      "selected": "defer8",
+      "held": {
+        "812": {
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.1466326840018155,
+            "peak_mib": 503.75,
+            "endpoint_x": -0.08843436398599547
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.5913338550017215,
+            "peak_mib": 154.4140625,
+            "endpoint_x": -0.08843436398600141
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.6057112519920338,
+            "peak_mib": 160.2578125,
+            "endpoint_x": -0.08843436398600296
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.2131869059958262,
+            "peak_mib": 503.94140625,
+            "endpoint_x": 0.10085117679979715
+          },
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.578306948998943,
+            "peak_mib": 154.57421875,
+            "endpoint_x": 0.10085117679979819
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.5508974090043921,
+            "peak_mib": 160.25,
+            "endpoint_x": 0.10085117679979705
+          }
+        },
+        "1037": {
+          "eager": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 6,
+            "fidelity_floor": 1.0,
+            "seconds": 0.5733218490058789,
+            "peak_mib": 154.31640625,
+            "endpoint_x": -0.10337694674510257
+          },
+          "defer32": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              8,
+              16,
+              4,
+              4
+            ],
+            "compressions": 2,
+            "fidelity_floor": 1.0,
+            "seconds": 1.2005141300032847,
+            "peak_mib": 503.55078125,
+            "endpoint_x": -0.10337694674510325
+          },
+          "defer8": {
+            "status": "ok",
+            "stored_terms": [
+              2,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "compressions": 4,
+            "fidelity_floor": 1.0,
+            "seconds": 0.5707781620003516,
+            "peak_mib": 160.09765625,
+            "endpoint_x": -0.10337694674510356
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          }
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "spreading",
+      "pilot": {
+        "eager": {
+          "status": "workspace estimate exceeds budget",
+          "stopped_at": 6,
+          "completed_terms": [
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        "defer8": {
+          "status": "workspace estimate exceeds budget",
+          "stopped_at": 6,
+          "completed_terms": [
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        "defer32": {
+          "status": "workspace estimate exceeds budget",
+          "stopped_at": 6,
+          "completed_terms": [
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        },
+        "dense": {
+          "status": "dense vector exceeds budget"
+        }
+      },
+      "selected": null,
+      "held": {
+        "812": {
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer32": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "eager": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "defer8": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          }
+        },
+        "918": {
+          "defer32": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "eager": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          },
+          "defer8": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          }
+        },
+        "1037": {
+          "eager": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "defer32": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "defer8": {
+            "status": "workspace estimate exceeds budget",
+            "stopped_at": 6,
+            "completed_terms": [
+              2,
+              4,
+              8,
+              16,
+              32
+            ]
+          },
+          "dense": {
+            "status": "dense vector exceeds budget"
+          }
+        }
+      }
+    }
+  ]
+}

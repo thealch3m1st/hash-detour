@@ -1,0 +1,346 @@
+{
+  "one": [
+    {
+      "seed": 67329,
+      "endpoints": [
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578
+      ],
+      "final_error": 6.898247592991551e-16,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67330,
+      "endpoints": [
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578
+      ],
+      "final_error": 6.700891455488739e-16,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67331,
+      "endpoints": [
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.7327357519315779
+      ],
+      "final_error": 6.773346575169763e-16,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    }
+  ],
+  "repeated": [
+    {
+      "seed": 67329,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        2,
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.7577446583327163,
+        0.9001242575155148
+      ],
+      "final_error": 1.241864323972695e-15,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67330,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        2,
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.7577446583327165,
+        0.9001242575155147
+      ],
+      "final_error": 1.1939975320741888e-15,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67331,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        2,
+        2
+      ],
+      "best_single_product_fidelity": [
+        0.7327357519315779,
+        0.7577446583327163,
+        0.9001242575155148
+      ],
+      "final_error": 1.4241036159088184e-15,
+      "stored_pair_amplitudes": 256,
+      "dense_pair_amplitudes": 4096
+    }
+  ],
+  "repeated_with_local_evolution": [
+    {
+      "seed": 67329,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": true,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.6192432545623014,
+        0.49016592520090035
+      ],
+      "final_error": 2.6764690050695823e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67330,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": true,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.5532442774255859,
+        0.406552759240315
+      ],
+      "final_error": 1.658301216691628e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67331,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "interleaved": true,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.7327357519315779,
+        0.6968196147144385,
+        0.5503210798933714
+      ],
+      "final_error": 2.9368129889121146e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    }
+  ],
+  "distinct": [
+    {
+      "seed": 67329,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.5390254399335526,
+        0.4146394205534635
+      ],
+      "final_error": 5.5901369946510145e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67330,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.732735751931578,
+        0.618282193685635,
+        0.4606461728156693
+      ],
+      "final_error": 1.1596335803051657e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    },
+    {
+      "seed": 67331,
+      "endpoints": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "interleaved": false,
+      "ranks": [
+        2,
+        4,
+        8
+      ],
+      "best_single_product_fidelity": [
+        0.7327357519315779,
+        0.548816573808674,
+        0.40009829456279933
+      ],
+      "final_error": 6.751549608061744e-15,
+      "stored_pair_amplitudes": 1024,
+      "dense_pair_amplitudes": 4096
+    }
+  ]
+}

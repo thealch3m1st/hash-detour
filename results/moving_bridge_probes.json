@@ -1,0 +1,426 @@
+[
+  {
+    "job": [
+      16,
+      4,
+      1,
+      "scan",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.0317637999978615,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.006369809998432174,
+          "state_bytes": 74240,
+          "max_bond": 16,
+          "peak_mib": 35.640625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 4,
+          "window": 0,
+          "seconds": 0.0074928399990312755,
+          "state_bytes": 107008,
+          "max_bond": 32,
+          "peak_mib": 36.21875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 1,
+          "seconds": 0.011019349010894075,
+          "state_bytes": 156160,
+          "max_bond": 32,
+          "peak_mib": 36.83203125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 12,
+          "window": 2,
+          "seconds": 0.015275362005922943,
+          "state_bytes": 441600,
+          "max_bond": 60,
+          "peak_mib": 37.875,
+          "fidelity_floor": 0.9999854921883083
+        },
+        {
+          "bridge": 16,
+          "window": 3,
+          "seconds": 0.022178201004862785,
+          "state_bytes": 452992,
+          "max_bond": 62,
+          "peak_mib": 39.70703125,
+          "fidelity_floor": 0.999968295773966
+        },
+        {
+          "bridge": 20,
+          "window": 4,
+          "seconds": 0.028944229998160154,
+          "state_bytes": 862080,
+          "max_bond": 97,
+          "peak_mib": 39.71484375,
+          "fidelity_floor": 0.9999105958991464
+        }
+      ],
+      "state_bytes": 862080,
+      "max_bond": 97,
+      "peak_mib": 39.71484375,
+      "fidelity_floor": 0.9999105958991464,
+      "retired_left_z_final_right_x": -8.951173136040325E-16,
+      "splits": 47,
+      "first_left_x": -0.0030141629017055513,
+      "last_right_x": -0.00291411990452297,
+      "first_last_xx": 0.0034192458422867868,
+      "connected_xx": 0.003410462210179452,
+      "retired_tensor_bytes": 416576,
+      "retired_boundary_bond": 97,
+      "dense_fidelity": 0.9999822540315277,
+      "dense_correlation_error": 9.302454639925628E-16,
+      "dense_xx_error": 0.00001212499628841816,
+      "wall_s": 0.1378442389977863
+    }
+  },
+  {
+    "job": [
+      16,
+      4,
+      1,
+      "scan",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 0.034966778999660164,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.006229039005120285,
+          "state_bytes": 74240,
+          "max_bond": 16,
+          "peak_mib": 36.14453125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 4,
+          "window": 0,
+          "seconds": 0.007354768007644452,
+          "state_bytes": 107008,
+          "max_bond": 32,
+          "peak_mib": 36.51953125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 1,
+          "seconds": 0.010886703006690368,
+          "state_bytes": 156160,
+          "max_bond": 32,
+          "peak_mib": 37.2890625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 12,
+          "window": 2,
+          "seconds": 0.015254990998073481,
+          "state_bytes": 478912,
+          "max_bond": 63,
+          "peak_mib": 38.1484375,
+          "fidelity_floor": 0.9999871583796778
+        },
+        {
+          "bridge": 16,
+          "window": 3,
+          "seconds": 0.023231469007441774,
+          "state_bytes": 484864,
+          "max_bond": 64,
+          "peak_mib": 40.3828125,
+          "fidelity_floor": 0.9999871583796778
+        },
+        {
+          "bridge": 20,
+          "window": 4,
+          "seconds": 0.03149294000468217,
+          "state_bytes": 1000704,
+          "max_bond": 109,
+          "peak_mib": 41.171875,
+          "fidelity_floor": 0.9999441508514592
+        }
+      ],
+      "state_bytes": 1000704,
+      "max_bond": 109,
+      "peak_mib": 41.171875,
+      "fidelity_floor": 0.9999441508514592,
+      "retired_left_z_final_right_x": 9.367506770274758E-16,
+      "splits": 47,
+      "first_left_x": 0.0007039095818884315,
+      "last_right_x": -0.04315645850080851,
+      "first_last_xx": 0.06716042656802647,
+      "connected_xx": 0.06719080481268556,
+      "retired_tensor_bytes": 492352,
+      "retired_boundary_bond": 109,
+      "dense_fidelity": 0.999985944458503,
+      "dense_correlation_error": 9.835882108788496E-16,
+      "dense_xx_error": 0.000006330670070400779,
+      "wall_s": 0.14401385698874947
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "scan",
+      9037
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 2.6664966820098925,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.008638553001219407,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 36.19921875,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.013469750003423542,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 37.67578125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.026728509008535184,
+          "state_bytes": 500224,
+          "max_bond": 32,
+          "peak_mib": 39.36328125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 24,
+          "window": 2,
+          "seconds": 0.049573404001421295,
+          "state_bytes": 1630720,
+          "max_bond": 64,
+          "peak_mib": 42.33203125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 32,
+          "window": 3,
+          "seconds": 0.12207550500170328,
+          "state_bytes": 1679872,
+          "max_bond": 64,
+          "peak_mib": 47.58203125,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 40,
+          "window": 4,
+          "seconds": 0.23942448900197633,
+          "state_bytes": 5743104,
+          "max_bond": 128,
+          "peak_mib": 55.515625,
+          "fidelity_floor": 0.999998734216891
+        },
+        {
+          "bridge": 48,
+          "window": 5,
+          "seconds": 0.5190803380100988,
+          "state_bytes": 5829120,
+          "max_bond": 128,
+          "peak_mib": 79.3203125,
+          "fidelity_floor": 0.999998734216891
+        },
+        {
+          "bridge": 56,
+          "window": 6,
+          "seconds": 0.9209027500037337,
+          "state_bytes": 15097792,
+          "max_bond": 251,
+          "peak_mib": 103.7265625,
+          "fidelity_floor": 0.9999799639893482
+        },
+        {
+          "bridge": 64,
+          "window": 7,
+          "seconds": 1.4025252880092012,
+          "state_bytes": 15686912,
+          "max_bond": 251,
+          "peak_mib": 114.8203125,
+          "fidelity_floor": 0.9999660627517147
+        },
+        {
+          "bridge": 72,
+          "window": 8,
+          "seconds": 1.9839384040096775,
+          "state_bytes": 27165056,
+          "max_bond": 389,
+          "peak_mib": 150.07421875,
+          "fidelity_floor": 0.9999155683253662
+        },
+        {
+          "bridge": 80,
+          "window": 9,
+          "seconds": 2.457226882004761,
+          "state_bytes": 27729920,
+          "max_bond": 389,
+          "peak_mib": 150.07421875,
+          "fidelity_floor": 0.999892666293657
+        }
+      ],
+      "state_bytes": 27729920,
+      "max_bond": 389,
+      "peak_mib": 150.07421875,
+      "fidelity_floor": 0.999892666293657,
+      "retired_left_z_final_right_x": 1.9255430583342559E-16,
+      "splits": 143,
+      "first_left_x": 0.0021344743622687167,
+      "last_right_x": -0.19743625810213153,
+      "first_last_xx": 0.0014040504629157938,
+      "connected_xx": 0.0018254730940170628,
+      "retired_tensor_bytes": 19928192,
+      "retired_boundary_bond": 246,
+      "wall_s": 3.0350637449882925
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      1,
+      "scan",
+      9581
+    ],
+    "run": {
+      "status": "ok",
+      "seconds": 2.7992822020023596,
+      "trace": [
+        {
+          "bridge": 1,
+          "window": 0,
+          "seconds": 0.00882606499362737,
+          "state_bytes": 221696,
+          "max_bond": 16,
+          "peak_mib": 36.2734375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 8,
+          "window": 0,
+          "seconds": 0.013809935000608675,
+          "state_bytes": 451072,
+          "max_bond": 32,
+          "peak_mib": 37.390625,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 16,
+          "window": 1,
+          "seconds": 0.029918141997768544,
+          "state_bytes": 500224,
+          "max_bond": 32,
+          "peak_mib": 39.0859375,
+          "fidelity_floor": 1.0
+        },
+        {
+          "bridge": 24,
+          "window": 2,
+          "seconds": 0.053674265000154264,
+          "state_bytes": 1620480,
+          "max_bond": 64,
+          "peak_mib": 41.8046875,
+          "fidelity_floor": 0.9999996942514499
+        },
+        {
+          "bridge": 32,
+          "window": 3,
+          "seconds": 0.12554180499864742,
+          "state_bytes": 1669632,
+          "max_bond": 64,
+          "peak_mib": 46.91015625,
+          "fidelity_floor": 0.9999996942514499
+        },
+        {
+          "bridge": 40,
+          "window": 4,
+          "seconds": 0.24381900399748702,
+          "state_bytes": 5479488,
+          "max_bond": 126,
+          "peak_mib": 55.11328125,
+          "fidelity_floor": 0.9999872655648893
+        },
+        {
+          "bridge": 48,
+          "window": 5,
+          "seconds": 0.5172267299931264,
+          "state_bytes": 5597440,
+          "max_bond": 127,
+          "peak_mib": 78.36328125,
+          "fidelity_floor": 0.9999727662571196
+        },
+        {
+          "bridge": 56,
+          "window": 6,
+          "seconds": 0.9130044769990491,
+          "state_bytes": 14262912,
+          "max_bond": 238,
+          "peak_mib": 104.43359375,
+          "fidelity_floor": 0.999928752595641
+        },
+        {
+          "bridge": 64,
+          "window": 7,
+          "seconds": 1.4304045919998316,
+          "state_bytes": 14782080,
+          "max_bond": 247,
+          "peak_mib": 111.20703125,
+          "fidelity_floor": 0.9999172662437638
+        },
+        {
+          "bridge": 72,
+          "window": 8,
+          "seconds": 2.0621987139893463,
+          "state_bytes": 26625664,
+          "max_bond": 398,
+          "peak_mib": 133.13671875,
+          "fidelity_floor": 0.9998507569443663
+        },
+        {
+          "bridge": 80,
+          "window": 9,
+          "seconds": 2.575928505990305,
+          "state_bytes": 27127360,
+          "max_bond": 398,
+          "peak_mib": 133.13671875,
+          "fidelity_floor": 0.9998344121458752
+        }
+      ],
+      "state_bytes": 27127360,
+      "max_bond": 398,
+      "peak_mib": 133.13671875,
+      "fidelity_floor": 0.9998344121458752,
+      "retired_left_z_final_right_x": 1.214306433183765E-16,
+      "splits": 143,
+      "first_left_x": 0.03848533536357184,
+      "last_right_x": 0.13535190861723484,
+      "first_last_xx": 0.11712584236777329,
+      "connected_xx": 0.11191677877253949,
+      "retired_tensor_bytes": 19230592,
+      "retired_boundary_bond": 245,
+      "wall_s": 3.191973886001506
+    }
+  }
+]

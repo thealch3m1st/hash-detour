@@ -1,0 +1,360 @@
+{
+  "streams": 8192,
+  "horizon": 128,
+  "seed": 19373,
+  "side_seed": 85193,
+  "workloads": {
+    "walk": [
+      {
+        "lookahead": 0,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 8156,
+            "mean_bits_per_write_if_reached": 7.5464688572829814
+          },
+          {
+            "writes": 2,
+            "reach": 8148,
+            "mean_bits_per_write_if_reached": 7.551546391752577
+          },
+          {
+            "writes": 4,
+            "reach": 8120,
+            "mean_bits_per_write_if_reached": 7.552524630541872
+          },
+          {
+            "writes": 8,
+            "reach": 8076,
+            "mean_bits_per_write_if_reached": 7.5597294452699355
+          },
+          {
+            "writes": 16,
+            "reach": 8019,
+            "mean_bits_per_write_if_reached": 7.555321735877292
+          },
+          {
+            "writes": 32,
+            "reach": 7932,
+            "mean_bits_per_write_if_reached": 7.545574886535552
+          },
+          {
+            "writes": 64,
+            "reach": 7818,
+            "mean_bits_per_write_if_reached": 7.536508298158097
+          },
+          {
+            "writes": 128,
+            "reach": 7656,
+            "mean_bits_per_write_if_reached": 7.528466235632184
+          }
+        ],
+        "verified_writes": 1003053,
+        "verified_side_bits": 7557336,
+        "mean_length": 122.4429931640625,
+        "median_length": 128.0,
+        "max_observed": 128,
+        "full_frames": 7656,
+        "mean_bits_per_trace": 922.5263671875,
+        "positive_side_traces": 8156,
+        "bits_per_emitted_write": 7.534333679277167,
+        "offline_bits_per_same_write": 8.279016163652368,
+        "fraction_of_offline_bits": 0.910051814170311,
+        "paired_gain_in_writes": 0.0,
+        "paired_gain_se": 0.0
+      },
+      {
+        "lookahead": 1,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 8156,
+            "mean_bits_per_write_if_reached": 7.545855811672388
+          },
+          {
+            "writes": 2,
+            "reach": 8148,
+            "mean_bits_per_write_if_reached": 7.555105547373588
+          },
+          {
+            "writes": 4,
+            "reach": 8122,
+            "mean_bits_per_write_if_reached": 7.564639251415907
+          },
+          {
+            "writes": 8,
+            "reach": 8087,
+            "mean_bits_per_write_if_reached": 7.574254977123779
+          },
+          {
+            "writes": 16,
+            "reach": 8037,
+            "mean_bits_per_write_if_reached": 7.571722968769441
+          },
+          {
+            "writes": 32,
+            "reach": 7964,
+            "mean_bits_per_write_if_reached": 7.564905355349071
+          },
+          {
+            "writes": 64,
+            "reach": 7853,
+            "mean_bits_per_write_if_reached": 7.560180026741373
+          },
+          {
+            "writes": 128,
+            "reach": 7693,
+            "mean_bits_per_write_if_reached": 7.55602901988821
+          }
+        ],
+        "verified_writes": 1007182,
+        "verified_side_bits": 7614845,
+        "mean_length": 122.947021484375,
+        "median_length": 128.0,
+        "max_observed": 128,
+        "full_frames": 7693,
+        "mean_bits_per_trace": 929.5465087890625,
+        "positive_side_traces": 8156,
+        "bits_per_emitted_write": 7.560545164627644,
+        "offline_bits_per_same_write": 8.278956534171579,
+        "fraction_of_offline_bits": 0.9132244061701886,
+        "paired_gain_in_writes": 0.5040283203125,
+        "paired_gain_se": 0.09764266646964126
+      },
+      {
+        "lookahead": 2,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 8156,
+            "mean_bits_per_write_if_reached": 7.532246199117214
+          },
+          {
+            "writes": 2,
+            "reach": 8148,
+            "mean_bits_per_write_if_reached": 7.5476190476190474
+          },
+          {
+            "writes": 4,
+            "reach": 8122,
+            "mean_bits_per_write_if_reached": 7.562515390297956
+          },
+          {
+            "writes": 8,
+            "reach": 8088,
+            "mean_bits_per_write_if_reached": 7.576502225519288
+          },
+          {
+            "writes": 16,
+            "reach": 8037,
+            "mean_bits_per_write_if_reached": 7.575401269130272
+          },
+          {
+            "writes": 32,
+            "reach": 7969,
+            "mean_bits_per_write_if_reached": 7.571503639101518
+          },
+          {
+            "writes": 64,
+            "reach": 7864,
+            "mean_bits_per_write_if_reached": 7.570266801246185
+          },
+          {
+            "writes": 128,
+            "reach": 7707,
+            "mean_bits_per_write_if_reached": 7.5684331208641495
+          }
+        ],
+        "verified_writes": 1008156,
+        "verified_side_bits": 7634196,
+        "mean_length": 123.06591796875,
+        "median_length": 128.0,
+        "max_observed": 128,
+        "full_frames": 7707,
+        "mean_bits_per_trace": 931.90869140625,
+        "positive_side_traces": 8156,
+        "bits_per_emitted_write": 7.572435218359064,
+        "offline_bits_per_same_write": 8.278915167890684,
+        "fraction_of_offline_bits": 0.914665154165166,
+        "paired_gain_in_writes": 0.6229248046875,
+        "paired_gain_se": 0.10688883991291956
+      }
+    ],
+    "crc": [
+      {
+        "lookahead": 0,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 5727,
+            "mean_bits_per_write_if_reached": 1.7731796752226296
+          },
+          {
+            "writes": 2,
+            "reach": 4036,
+            "mean_bits_per_write_if_reached": 1.8000495540138752
+          },
+          {
+            "writes": 4,
+            "reach": 2020,
+            "mean_bits_per_write_if_reached": 1.7844059405940593
+          },
+          {
+            "writes": 8,
+            "reach": 515,
+            "mean_bits_per_write_if_reached": 1.7762135922330098
+          },
+          {
+            "writes": 16,
+            "reach": 30,
+            "mean_bits_per_write_if_reached": 1.78125
+          },
+          {
+            "writes": 32,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          },
+          {
+            "writes": 64,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          },
+          {
+            "writes": 128,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          }
+        ],
+        "verified_writes": 19472,
+        "verified_side_bits": 34785,
+        "mean_length": 2.376953125,
+        "median_length": 1.0,
+        "max_observed": 26,
+        "full_frames": 0,
+        "mean_bits_per_trace": 4.2462158203125,
+        "positive_side_traces": 3658,
+        "bits_per_emitted_write": 1.786411257189811,
+        "offline_bits_per_same_write": 2.0314811010682003,
+        "fraction_of_offline_bits": 0.8793639558106024,
+        "paired_gain_in_writes": 0.0,
+        "paired_gain_se": 0.0
+      },
+      {
+        "lookahead": 1,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 5727,
+            "mean_bits_per_write_if_reached": 1.6155055002619172
+          },
+          {
+            "writes": 2,
+            "reach": 4385,
+            "mean_bits_per_write_if_reached": 1.7327251995438997
+          },
+          {
+            "writes": 4,
+            "reach": 2550,
+            "mean_bits_per_write_if_reached": 1.7636274509803922
+          },
+          {
+            "writes": 8,
+            "reach": 845,
+            "mean_bits_per_write_if_reached": 1.7775147928994084
+          },
+          {
+            "writes": 16,
+            "reach": 101,
+            "mean_bits_per_write_if_reached": 1.8001237623762376
+          },
+          {
+            "writes": 32,
+            "reach": 1,
+            "mean_bits_per_write_if_reached": 1.09375
+          },
+          {
+            "writes": 64,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          },
+          {
+            "writes": 128,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          }
+        ],
+        "verified_writes": 24047,
+        "verified_side_bits": 42481,
+        "mean_length": 2.9354248046875,
+        "median_length": 2.0,
+        "max_observed": 32,
+        "full_frames": 0,
+        "mean_bits_per_trace": 5.1856689453125,
+        "positive_side_traces": 3877,
+        "bits_per_emitted_write": 1.7665821100345158,
+        "offline_bits_per_same_write": 1.8980330186717678,
+        "fraction_of_offline_bits": 0.9307436133385917,
+        "paired_gain_in_writes": 0.5584716796875,
+        "paired_gain_se": 0.022260367926614354
+      },
+      {
+        "lookahead": 2,
+        "rows": [
+          {
+            "writes": 1,
+            "reach": 5727,
+            "mean_bits_per_write_if_reached": 1.5671381176881438
+          },
+          {
+            "writes": 2,
+            "reach": 4385,
+            "mean_bits_per_write_if_reached": 1.6599771949828963
+          },
+          {
+            "writes": 4,
+            "reach": 2726,
+            "mean_bits_per_write_if_reached": 1.7047872340425532
+          },
+          {
+            "writes": 8,
+            "reach": 1056,
+            "mean_bits_per_write_if_reached": 1.7329545454545454
+          },
+          {
+            "writes": 16,
+            "reach": 154,
+            "mean_bits_per_write_if_reached": 1.7800324675324675
+          },
+          {
+            "writes": 32,
+            "reach": 5,
+            "mean_bits_per_write_if_reached": 1.55625
+          },
+          {
+            "writes": 64,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          },
+          {
+            "writes": 128,
+            "reach": 0,
+            "mean_bits_per_write_if_reached": null
+          }
+        ],
+        "verified_writes": 26395,
+        "verified_side_bits": 45320,
+        "mean_length": 3.2220458984375,
+        "median_length": 2.0,
+        "max_observed": 39,
+        "full_frames": 0,
+        "mean_bits_per_trace": 5.5322265625,
+        "positive_side_traces": 3895,
+        "bits_per_emitted_write": 1.716991854517901,
+        "offline_bits_per_same_write": 1.8148134116309906,
+        "fraction_of_offline_bits": 0.9460982839964929,
+        "paired_gain_in_writes": 0.8450927734375,
+        "paired_gain_se": 0.027578883369262775
+      }
+    ]
+  }
+}

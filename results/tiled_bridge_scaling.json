@@ -1,0 +1,435 @@
+{
+  "tile": 2048,
+  "deadline_seconds": 10,
+  "memory_mib": 768,
+  "results": [
+    {
+      "qubits": 16,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 0.0027499860007083043,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.09382866509241111,
+          "tile": 64,
+          "peak_mib": 35.26953125,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 1.0
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 0.0027904829912586138,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.04589789246672465,
+          "tile": 64,
+          "peak_mib": 35.5,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 0.9999999999999997
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 0.002751763997366652,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            3
+          ],
+          "endpoint_x": -0.022619108496287708,
+          "tile": 64,
+          "peak_mib": 35.80859375,
+          "fidelity_floor": 0.9999325240711497,
+          "verified_fidelity": 0.9999325240711482
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 0.002669151988811791,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.009824890120791586,
+          "tile": 64,
+          "peak_mib": 35.2734375,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 1.0000000000000002
+        }
+      }
+    },
+    {
+      "qubits": 16,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 0.008344850997673348,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.030140663610835214,
+          "tile": 64,
+          "peak_mib": 37.77734375,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 1.0000000000000004
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 0.008613387995865196,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            61
+          ],
+          "endpoint_x": -0.09361373784931562,
+          "tile": 64,
+          "peak_mib": 37.94921875,
+          "fidelity_floor": 0.999926136928472,
+          "verified_fidelity": 0.9999261369284713
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 0.008469572989270091,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.01203940273322834,
+          "tile": 64,
+          "peak_mib": 38.18359375,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 1.0000000000000002
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 0.008611281999037601,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.028509100044353725,
+          "tile": 64,
+          "peak_mib": 37.82421875,
+          "fidelity_floor": 1.0,
+          "verified_fidelity": 1.0
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 0.1853277329937555,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.16433489517419878,
+          "tile": 2048,
+          "peak_mib": 59.140625,
+          "fidelity_floor": 1.0
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 0.18833841501327697,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.13472406145565732,
+          "tile": 2048,
+          "peak_mib": 59.30078125,
+          "fidelity_floor": 1.0
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 0.17770483299682382,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.16335949671936553,
+          "tile": 2048,
+          "peak_mib": 58.74609375,
+          "fidelity_floor": 1.0
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 0.17533376000938006,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            2
+          ],
+          "endpoint_x": -0.013925116363398275,
+          "tile": 2048,
+          "peak_mib": 58.87109375,
+          "fidelity_floor": 0.9999700952683487
+        }
+      }
+    },
+    {
+      "qubits": 32,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 0.9575022570061265,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            31,
+            60
+          ],
+          "endpoint_x": 0.03446265054463942,
+          "tile": 2048,
+          "peak_mib": 255.484375,
+          "fidelity_floor": 0.9996386961253356
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 1.0794168419961352,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": -0.05259608838624645,
+          "tile": 2048,
+          "peak_mib": 222.8984375,
+          "fidelity_floor": 1.0
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 1.0227240339881973,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.08141276556405201,
+          "tile": 2048,
+          "peak_mib": 223.3203125,
+          "fidelity_floor": 1.0
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 1.0501016250054818,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": -0.0006387237084131275,
+          "tile": 2048,
+          "peak_mib": 223.046875,
+          "fidelity_floor": 1.0
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "repeated",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 0.3918116600107169,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.035005460096488576,
+          "tile": 2048,
+          "peak_mib": 83.7265625,
+          "fidelity_floor": 1.0
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 0.3884499209962087,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.08843436398599666,
+          "tile": 2048,
+          "peak_mib": 83.94921875,
+          "fidelity_floor": 1.0
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 0.3903915249975398,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": 0.10085117679979769,
+          "tile": 2048,
+          "peak_mib": 83.7578125,
+          "fidelity_floor": 1.0
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 0.3707677339989459,
+          "stored_terms": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "endpoint_x": -0.10337694674510377,
+          "tile": 2048,
+          "peak_mib": 83.99609375,
+          "fidelity_floor": 1.0
+        }
+      }
+    },
+    {
+      "qubits": 34,
+      "family": "spreading",
+      "cases": {
+        "751": {
+          "status": "ok",
+          "seconds": 2.2181108619988663,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": 0.09281970071109236,
+          "tile": 2048,
+          "peak_mib": 395.125,
+          "fidelity_floor": 1.0
+        },
+        "812": {
+          "status": "ok",
+          "seconds": 2.1266801849997137,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            64
+          ],
+          "endpoint_x": -0.009164713621885121,
+          "tile": 2048,
+          "peak_mib": 394.73046875,
+          "fidelity_floor": 1.0
+        },
+        "918": {
+          "status": "ok",
+          "seconds": 2.106558699000743,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            63
+          ],
+          "endpoint_x": 0.009964573001205445,
+          "tile": 2048,
+          "peak_mib": 391.296875,
+          "fidelity_floor": 0.9999007439816594
+        },
+        "1037": {
+          "status": "ok",
+          "seconds": 2.049007798996172,
+          "stored_terms": [
+            2,
+            4,
+            8,
+            16,
+            32,
+            62
+          ],
+          "endpoint_x": 0.07855810430054679,
+          "tile": 2048,
+          "peak_mib": 387.0234375,
+          "fidelity_floor": 0.9999359511458151
+        }
+      }
+    }
+  ]
+}

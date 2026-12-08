@@ -1,0 +1,244 @@
+{
+  "train_schedules": 160,
+  "test_schedules": 48,
+  "preparations": [
+    "ring evolution",
+    "tilted product",
+    "near basis"
+  ],
+  "span": 4,
+  "train_seconds": 5.406403692002641,
+  "training_windows": 960,
+  "counterfactuals_per_window": 9,
+  "templates": {
+    "even": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "early": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "late": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "middle": [
+      1,
+      3,
+      3,
+      1
+    ],
+    "ends": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "focus 1": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "focus 2": [
+      1,
+      4,
+      1,
+      1
+    ],
+    "focus 3": [
+      1,
+      1,
+      4,
+      1
+    ],
+    "focus 4": [
+      1,
+      1,
+      1,
+      4
+    ]
+  },
+  "trained_constant": "late",
+  "worst_case_fidelity_floor": 0.9936134292522232,
+  "results": {
+    "even": {
+      "mean_rank": 8.817708333333334,
+      "average_peak_rank": 19.916666666666668,
+      "min_fidelity": 0.9993911021078667,
+      "mean_fidelity": 0.999794902430398,
+      "max_single_bridge_loss": 0.00009988437368568803,
+      "median_ms": 0.970713997958228,
+      "chosen_paths": {
+        "even": 288,
+        "early": 0,
+        "late": 0,
+        "middle": 0,
+        "ends": 0,
+        "focus 1": 0,
+        "focus 2": 0,
+        "focus 3": 0,
+        "focus 4": 0
+      }
+    },
+    "trained constant": {
+      "mean_rank": 8.621527777777779,
+      "average_peak_rank": 18.333333333333332,
+      "min_fidelity": 0.9992156464518824,
+      "mean_fidelity": 0.9996785420893965,
+      "max_single_bridge_loss": 0.00025518380717781675,
+      "median_ms": 0.9639850031817332,
+      "chosen_paths": {
+        "even": 0,
+        "early": 0,
+        "late": 288,
+        "middle": 0,
+        "ends": 0,
+        "focus 1": 0,
+        "focus 2": 0,
+        "focus 3": 0,
+        "focus 4": 0
+      }
+    },
+    "learned": {
+      "mean_rank": 8.63107638888889,
+      "average_peak_rank": 19.03472222222222,
+      "min_fidelity": 0.99892309257385,
+      "mean_fidelity": 0.9996277047596567,
+      "max_single_bridge_loss": 0.0005199315479580413,
+      "median_ms": 1.1325800078338943,
+      "chosen_paths": {
+        "even": 15,
+        "early": 17,
+        "late": 70,
+        "middle": 17,
+        "ends": 13,
+        "focus 1": 40,
+        "focus 2": 39,
+        "focus 3": 36,
+        "focus 4": 41
+      }
+    },
+    "local oracle": {
+      "mean_rank": 8.359375,
+      "average_peak_rank": 18.53472222222222,
+      "min_fidelity": 0.9987832615132627,
+      "mean_fidelity": 0.9995225573218909,
+      "max_single_bridge_loss": 0.0005180508497317771,
+      "median_ms": 8.626988499599975,
+      "chosen_paths": {
+        "even": 111,
+        "early": 21,
+        "late": 63,
+        "middle": 12,
+        "ends": 11,
+        "focus 1": 8,
+        "focus 2": 18,
+        "focus 3": 24,
+        "focus 4": 20
+      }
+    }
+  },
+  "saved_mean_rank_ci_vs_even": [
+    0.12065972222222222,
+    0.25436197916666675
+  ],
+  "saved_mean_rank_ci_vs_constant": [
+    -0.06336805555555555,
+    0.04253472222222222
+  ],
+  "most_saved_example": {
+    "seed": 30010,
+    "preparation": "ring evolution",
+    "saved_term_bridges": 12,
+    "policies": {
+      "learned": {
+        "ranks": [
+          2,
+          4,
+          8,
+          10,
+          20,
+          33,
+          39,
+          45
+        ],
+        "term_bridges": 161,
+        "max_loss": 0.00043341905050708895,
+        "fidelity": 0.9991636497184382,
+        "ms": 3.3540549920871854,
+        "paths": [
+          "focus 4",
+          "late"
+        ]
+      },
+      "local oracle": {
+        "ranks": [
+          2,
+          4,
+          8,
+          10,
+          20,
+          33,
+          39,
+          45
+        ],
+        "term_bridges": 161,
+        "max_loss": 0.00043341905050708895,
+        "fidelity": 0.9991636497184382,
+        "ms": 26.971978004439734,
+        "paths": [
+          "focus 4",
+          "late"
+        ]
+      },
+      "even": {
+        "ranks": [
+          2,
+          4,
+          8,
+          13,
+          22,
+          34,
+          41,
+          49
+        ],
+        "term_bridges": 173,
+        "max_loss": 0.00008876463547013991,
+        "fidelity": 0.9996294726460826,
+        "ms": 3.295782007626258,
+        "paths": [
+          "even",
+          "even"
+        ]
+      },
+      "trained constant": {
+        "ranks": [
+          2,
+          4,
+          8,
+          11,
+          22,
+          35,
+          40,
+          45
+        ],
+        "term_bridges": 167,
+        "max_loss": 0.00023523198730168726,
+        "fidelity": 0.9993833676012617,
+        "ms": 3.275349998148158,
+        "paths": [
+          "late",
+          "late"
+        ]
+      }
+    }
+  }
+}

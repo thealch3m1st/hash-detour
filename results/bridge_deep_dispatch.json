@@ -1,0 +1,250 @@
+[
+  {
+    "job": [
+      16,
+      64,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.002112038983781246,
+      "fidelity_floor": 1,
+      "spectator_dimensions": [
+        1,
+        1
+      ],
+      "seconds": 0.23159503300848883,
+      "stored_amplitudes": 65538,
+      "peak_mib": 42.1328125,
+      "reconstruction_error": 1.7809345024357823E-15,
+      "selected": "active",
+      "worker_wall_s": 0.6150782659969991
+    }
+  },
+  {
+    "job": [
+      34,
+      11,
+      "neighbor",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "workspace estimate",
+      "first_unfinished": 7,
+      "stored_terms": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        63
+      ],
+      "selected": "tiled",
+      "worker_wall_s": 2.2154825030011125
+    }
+  },
+  {
+    "job": [
+      34,
+      8,
+      "fresh",
+      7927,
+      "endpoint"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": 0.0865250267892784,
+      "seconds": 0.7942845099896658,
+      "peak_mib": 51.42578125,
+      "selected": "endpoint",
+      "worker_wall_s": 0.8567243629950099
+    }
+  },
+  {
+    "job": [
+      34,
+      32,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.016459197664734575,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 0.6466088449960807,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 72.07421875,
+      "selected": "spectral",
+      "worker_wall_s": 0.7100391929998295
+    }
+  },
+  {
+    "job": [
+      34,
+      32,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.07047769064838355,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 0.6175527320010588,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 73.66796875,
+      "selected": "spectral",
+      "worker_wall_s": 0.6805634589982219
+    }
+  },
+  {
+    "job": [
+      34,
+      64,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": 0.025628835630576455,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 1.098010752000846,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 72.1953125,
+      "selected": "spectral",
+      "worker_wall_s": 1.1629397070064442
+    }
+  },
+  {
+    "job": [
+      34,
+      64,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": 0.028222489283868415,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 1.1063519599993015,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 73.609375,
+      "selected": "spectral",
+      "worker_wall_s": 1.1678899779944913
+    }
+  },
+  {
+    "job": [
+      34,
+      128,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.002461249080499348,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 2.1780466439959127,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 72.4296875,
+      "selected": "spectral",
+      "worker_wall_s": 2.2435014990041964
+    }
+  },
+  {
+    "job": [
+      34,
+      128,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.004005190754217623,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 2.2489352580014383,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 74.0078125,
+      "selected": "spectral",
+      "worker_wall_s": 2.312102359996061
+    }
+  },
+  {
+    "job": [
+      34,
+      256,
+      "loop8",
+      7927,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.0009082292630512614,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 4.297963600009098,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 72.125,
+      "selected": "spectral",
+      "worker_wall_s": 4.365229842995177
+    }
+  },
+  {
+    "job": [
+      34,
+      256,
+      "loop8",
+      8011,
+      "state"
+    ],
+    "run": {
+      "status": "ok",
+      "endpoint_x": -0.0011442906314534113,
+      "fidelity_floor": 1.0,
+      "spectator_dimensions": [
+        4,
+        4
+      ],
+      "seconds": 4.319994094999856,
+      "stored_amplitudes": 1052672,
+      "peak_mib": 73.93359375,
+      "selected": "spectral",
+      "worker_wall_s": 4.388931719004177
+    }
+  }
+]
